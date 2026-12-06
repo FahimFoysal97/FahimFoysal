@@ -71,7 +71,7 @@ main{display:grid;gap:24px;min-width:0}
 .role{color:var(--mint);font-weight:500;min-height:28px;margin-bottom:14px}.role::after{content:"";display:inline-block;width:2px;height:1em;background:var(--gold);margin-left:4px;vertical-align:-3px;animation:bl 1s steps(1) infinite}
 @keyframes bl{50%{opacity:0}}
 .stats{display:grid;gap:14px;grid-template-rows:repeat(3,1fr)}
-.stat{display:flex;align-items:center;gap:16px;padding:18px 22px}.stat b{font:600 clamp(32px,3.4vw,44px)/1 var(--serif);color:var(--gold);min-width:118px;white-space:nowrap}.stat span{color:var(--dim);font-size:14.5px;line-height:1.4}
+.stat{display:flex;align-items:center;gap:16px;padding:18px 22px}.stat b{font:600 clamp(32px,3.4vw,44px)/1 var(--serif);color:var(--gold);min-width:118px;white-space:nowrap}.intro>*{min-width:0}.stat span{color:var(--dim);font-size:14.5px;line-height:1.4}
 .mix{display:flex;gap:4px;height:42px;margin-top:22px}.mix button{border:0;font:600 13.5px var(--sans);cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;transition:filter .2s}
 .mix button:hover{filter:brightness(1.1)}.mix button:first-child{border-radius:12px 4px 4px 12px;background:linear-gradient(135deg,#f2c879,#d9a948);color:#2c1d00}.mix button:last-child{border-radius:4px 12px 12px 4px;background:linear-gradient(135deg,#8fd0ae,#5fb68a);color:#032a19}
 .cap{font-size:13px;color:var(--dim);margin-top:8px}
@@ -125,6 +125,64 @@ main{display:grid;gap:24px;min-width:0}
 .xl i{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font:600 11px var(--sans);font-style:normal;background:rgba(111,224,166,.14);color:var(--mint)}.xl .on i{background:var(--gold);color:#2c1d00}
 .xl b{display:block;font-weight:600;font-size:15px}.xl small{display:block;color:var(--dim);font-size:12.5px;line-height:1.4}
 .xd{margin-top:14px;padding:18px;border-radius:16px;background:rgba(3,18,12,.55);border:1px solid var(--ln2)}.xd h3{font-size:19px;margin-bottom:6px}.xd p{color:var(--dim);font-size:14.5px}.xd .chips{margin-top:12px}
+
+/* LipiRx demo */
+.show{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:40px;align-items:center;margin-top:30px;padding:clamp(18px,3vw,34px);border-radius:28px;background:radial-gradient(120% 90% at 85% 40%,#126046 0%,#0a3a28 45%,#062016 100%);border:1px solid var(--ln)}
+.steps{display:grid;gap:10px}.stp{position:relative;overflow:hidden;text-align:left;padding:16px 18px 16px 18px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);color:var(--tx);font:inherit;cursor:pointer;transition:background .25s,border-color .25s}
+.stp b{display:block;font:600 17px var(--serif);margin-bottom:2px}.stp span{display:block;color:var(--dim);font-size:14px;line-height:1.45}
+.stp.on{background:rgba(111,224,166,.14);border-color:rgba(111,224,166,.4)}.stp.on span{color:#d3f1e0}
+.stp.on::after{content:"";position:absolute;left:0;bottom:0;height:3px;background:var(--gold);animation:fill var(--dur,4s) linear forwards}.steps.man .stp.on::after{animation:none;width:100%}
+@keyframes fill{from{width:0}to{width:100%}}
+.demo-col{display:flex;flex-direction:column;align-items:center;gap:12px}
+.now{display:flex;align-items:center;gap:8px;max-width:300px;padding:7px 14px;border-radius:999px;font-size:13px;color:#fff3dc;background:rgba(242,200,121,.12);border:1px solid rgba(242,200,121,.35)}.now i{width:8px;height:8px;border-radius:50%;background:var(--gold);flex:none;animation:pl 1.6s infinite}
+.phone{--pr:#1E7B45;--pc:#DDEFD9;--onpc:#144D2B;--ink:#223326;--mu:#5B6F5F;--su:#F9FBF6;--bg:#F2F6EE;--bd:#DDE8DA;--wl:#E5EDE1;--dg:#B5524A;--am:#F6ECD6;--onam:#7A5420;
+width:300px;height:620px;padding:8px;border-radius:40px;background:#04130c;box-shadow:0 30px 60px -20px #000,0 0 0 1px rgba(245,199,130,.25)}
+.phone[data-th=dark]{--pr:#6FC38B;--pc:#1F4130;--onpc:#CDEBD6;--ink:#DDE7DC;--mu:#93A995;--su:#192520;--bg:#111A14;--bd:#253829;--wl:#1F2D23;--dg:#E0908A;--am:#3A301E;--onam:#E8CC9A}
+.scr{position:relative;height:100%;border-radius:32px;overflow:hidden;background:var(--bg);color:var(--ink);display:flex;flex-direction:column;font-size:13px;line-height:1.4}
+.scr button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+.sb{flex:none;display:flex;justify-content:space-between;padding:9px 20px 4px;font-size:11px;font-weight:700}
+.v{display:none;flex:1;min-height:0;flex-direction:column}.v.on{display:flex}
+.lg{padding:4px 20px;font-weight:800;font-size:16px;color:var(--pr)}
+.hero2{margin:6px 18px;flex:1;min-height:120px;border-radius:26px;background:var(--pc);display:grid;place-items:center}
+.paper{width:92px;height:122px;background:#fff;border-radius:10px;box-shadow:0 8px 18px rgba(0,0,0,.15);padding:12px 10px;transform:rotate(-3deg)}.paper b{display:block;color:#1E7B45;font:700 18px Georgia,serif}.paper s{display:block;height:5px;border-radius:3px;background:#dfe8e6;margin:8px 0}.paper s:nth-of-type(2n){width:70%}
+.ht{padding:8px 20px 4px}.ht h4{font:800 20px/1.15 var(--sans);margin-bottom:6px}.ht p{color:var(--mu);font-size:12.5px}
+.acts{padding:8px 18px 14px;display:grid;gap:8px}.acts button{height:42px;border-radius:14px;font-weight:700;font-size:13.5px}
+.pb{background:var(--pr);color:var(--bg)!important}.sb2{background:var(--su);border:1.5px solid var(--bd)!important;color:var(--pr)!important}.qb{height:30px!important;color:var(--mu)!important;font-weight:600!important}
+.ah{display:flex;gap:10px;align-items:center;padding:6px 16px}.ah h4{font:800 16px var(--sans)}.sup{font-size:11px;color:var(--mu);min-height:15px}.sup b{color:var(--pr)}
+.thumb{width:40px;height:52px;border-radius:8px;background:#fff;border:1px solid var(--bd);padding:7px 6px;flex:none;position:relative;overflow:hidden}.thumb s{display:block;height:3px;background:#dfe8e6;margin:5px 0;border-radius:2px}
+.thumb.scan::after{content:"";position:absolute;left:0;right:0;height:2px;background:var(--pr);box-shadow:0 0 8px var(--pr);animation:scn 1.5s linear infinite}@keyframes scn{from{top:0}to{top:100%}}
+.tools{display:flex;gap:6px;flex-wrap:wrap;padding:2px 16px 6px;min-height:6px}
+.chp{padding:5px 10px;border-radius:99px;border:1px solid var(--bd);background:var(--su);font-size:11px;font-weight:700;color:var(--mu)}.chp.on{background:var(--pc);color:var(--onpc);border-color:transparent}.chp.go{background:var(--pr);color:var(--bg);border-color:transparent;animation:gr 1.8s infinite}@keyframes gr{0%{box-shadow:0 0 0 0 rgba(245,199,130,.8)}70%,100%{box-shadow:0 0 0 8px rgba(245,199,130,0)}}
+.lst{flex:1;min-height:0;overflow-y:auto;padding:2px 14px 10px;display:flex;flex-direction:column;gap:8px;scrollbar-width:none}.lst::-webkit-scrollbar{display:none}
+.med{background:var(--su);border:1px solid var(--bd);border-radius:14px;padding:10px 12px;flex:none}.med.fl{border:1.5px solid var(--dg)}.med.dp{border:1.5px solid #D99A1E}
+.mh{display:flex;justify-content:space-between;gap:6px;align-items:flex-start}.nm{font-weight:800;font-size:13.5px;min-height:18px}
+.pill{margin-left:5px;font-size:10.5px;font-weight:800;padding:1px 7px;border-radius:99px;background:var(--pc);color:var(--onpc)}
+.gen{font-size:11px;color:var(--mu);min-height:14px}
+.bdg{font-size:10px;font-weight:800;padding:2px 8px;border-radius:99px;white-space:nowrap}.b0{background:var(--wl);color:var(--mu)}.b1{background:var(--am);color:var(--onam)}.b2{background:var(--pc);color:var(--onpc)}.b3{background:color-mix(in srgb,var(--dg) 16%,transparent);color:var(--dg)}
+.slots{display:flex;gap:6px;margin:8px 0 4px}.slot{flex:1;border-radius:9px;background:var(--wl);text-align:center;padding:4px 0}.slot small{display:block;font-size:9px;color:var(--mu);font-weight:700}.slot b{font-size:15px}.slot.a{background:var(--pc);color:var(--onpc)}
+.meta{font-size:11px;color:var(--mu);min-height:14px}
+.bx{margin-top:8px;border-radius:10px;padding:8px 10px;font-size:11.5px}.bx.r{background:color-mix(in srgb,var(--dg) 12%,transparent)}.bx.y{background:var(--am);color:var(--onam)}
+.bx .row{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap}.bx button,.mk{padding:5px 9px;border-radius:8px;font-weight:700;font-size:11px;background:var(--su)!important;border:1px solid var(--bd)!important}.bx button.p{background:var(--pr)!important;color:var(--bg)!important;border-color:transparent!important}
+.sheet{flex:none;border-top:1px solid var(--bd);background:var(--su);padding:8px 14px 12px}.sheet .ln{text-align:center;font-size:11px;color:var(--mu);margin-bottom:6px}
+.sheet .row{display:flex;gap:8px}.sheet button{flex:1;height:40px;border-radius:12px;font-weight:700;font-size:13px}.sheet .p{background:var(--pr);color:var(--bg)}.sheet .s{border:1.5px solid var(--bd);color:var(--pr)}.sheet button[disabled]{opacity:.45;cursor:not-allowed}
+.snk{position:absolute;left:12px;right:12px;bottom:78px;background:#222;color:#fff;border-radius:10px;padding:8px 12px;display:flex;justify-content:space-between;font-size:12px;z-index:5}.snk[hidden]{display:none}.snk button{color:#7FE3D8;font-weight:800}
+.sbody{flex:1;overflow-y:auto;padding:4px 16px 16px;scrollbar-width:none;display:grid;gap:12px;align-content:start}.sbody::-webkit-scrollbar{display:none}
+.sbody h5{font:800 11px var(--sans);letter-spacing:.06em;color:var(--mu);margin-bottom:6px}
+.okc{border-radius:14px;padding:10px 12px;background:var(--pc);color:var(--onpc)}.okc b{display:block}
+.seg{display:flex;gap:3px;background:var(--wl);padding:3px;border-radius:12px}.seg button{flex:1;padding:7px 2px;border-radius:9px;font-weight:700;font-size:10.5px;color:var(--mu)}.seg button.on{background:var(--su);color:var(--pr);box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.ag{border:1px solid var(--bd);border-radius:12px;background:var(--su);margin-bottom:6px;overflow:hidden}.ag>button{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;padding:9px 12px;font-weight:700;font-size:12.5px}.ag small{display:block;color:var(--mu);font-weight:500;font-size:11px}.ag small.er{color:var(--dg)}.ag p{padding:0 12px 10px;color:var(--mu);font-size:11.5px}
+.mc{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--bd);border-radius:12px;background:var(--su);width:100%;text-align:left}.mc small{display:block;color:var(--mu);font-size:11px}
+.sw{width:40px;height:24px;border-radius:99px;background:#8AA28A;position:relative;flex:none;transition:.2s}.sw::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:.2s}.sw.on{background:var(--pr)}.sw.on::after{left:19px}
+.themes{display:flex;gap:4px;background:rgba(255,255,255,.07);padding:3px;border-radius:99px}.themes button{border:0;background:none;color:#cfe8d8;font:500 12px var(--sans);padding:6px 14px;border-radius:99px;cursor:pointer}.themes button.on{background:var(--gold);color:#0c3524}
+.demo-note{font-size:12px;color:var(--dim);text-align:center;max-width:290px}
+@media(max-width:900px){.show{grid-template-columns:minmax(0,1fr)}.demo-col{order:-1}.steps{display:flex;overflow-x:auto;gap:10px;scroll-snap-type:x mandatory}.stp{flex:0 0 80%;scroll-snap-align:start}}
+@media(prefers-reduced-motion:reduce){.stp.on::after{width:100%}}
+
+/* LipiRx replica frame */
+.phone{width:292px!important;height:620px!important;padding:8px!important}
+.phone .fr{width:276px;height:604px;border-radius:32px;overflow:hidden;position:relative;background:#F2F6EE}
+.phone[data-th=dark] .fr{background:#111A14}
+.phone iframe{position:absolute;left:0;top:0;width:390px;height:844px;border:0;transform:scale(.7156);transform-origin:0 0;left:-1.5px}
 /* Contact */
 .contact{background:radial-gradient(600px 320px at 90% 0%,rgba(242,200,121,.16),transparent 62%),radial-gradient(500px 340px at 0% 100%,rgba(111,224,166,.14),transparent 62%),linear-gradient(135deg,#0f4a31,#062016);border-color:rgba(242,200,121,.3);border-radius:32px}
 .contact h2{font-size:clamp(32px,4.6vw,50px)}
@@ -136,7 +194,7 @@ main{display:grid;gap:24px;min-width:0}
 footer{text-align:center;color:#7fa896;font-size:14px;padding:6px 0 18px}
 
 /* Responsive */
-@media(max-width:1080px){.ex{grid-template-columns:1fr}.intro,.feat{grid-template-columns:1fr}.stats{grid-template-rows:none;grid-template-columns:repeat(3,1fr)}.stat{flex-direction:column;align-items:flex-start;gap:6px}.pg{grid-template-columns:1fr 1fr}.edu{grid-template-columns:1fr}}
+@media(max-width:1080px){.ex{grid-template-columns:minmax(0,1fr)}.intro,.feat{grid-template-columns:minmax(0,1fr)}.stats{grid-template-rows:none;grid-template-columns:repeat(3,1fr)}.stat{flex-direction:column;align-items:flex-start;gap:6px}.pg{grid-template-columns:1fr 1fr}.edu{grid-template-columns:1fr}}
 @media(max-width:900px){
 .app{grid-template-columns:minmax(0,1fr);padding-top:12px}
 .rail{position:static;height:auto;padding:20px;border-radius:24px}
@@ -203,6 +261,436 @@ footer{text-align:center;color:#7fa896;font-size:14px;padding:6px 0 18px}
         <li><b>Telemetry, evals and self-update.</b> Every agent turn is traced to a Room database and shown in a dashboard. Also an on-device benchmark that scores accuracy against golden prescriptions, and SHA-256 verified updates from GitHub Releases.</li>
         <li><b>Privacy.</b> Cloud mode sends the image to your chosen provider. On-device only mode makes no external network calls.</li>
       </ul>
+    </div>
+
+    <div class="show" id="show">
+      <div class="steps" id="steps" role="tablist" aria-label="LipiRx walkthrough">
+        <button class="stp on" data-i="0"><b>1. Snap or upload</b><span>Take a photo or pick one from the gallery.</span></button>
+        <button class="stp" data-i="1"><b>2. Analyze and review</b><span>The medicine list fills in live as each agent finishes. Fix flagged strengths, resolve duplicates, check all clear and sign off.</span></button>
+        <button class="stp" data-i="2"><b>3. Choose models</b><span>Give each agent its own model, pick cloud or on-device, and toggle the MCP server.</span></button>
+      </div>
+      <div class="demo-col">
+        <div class="now" aria-live="polite"><i></i><span id="lxNow">Pick a photo or take one</span></div>
+        <div class="phone" id="ph" data-th="light"><div class="fr"><iframe id="lxFrame" title="LipiRx interactive demo" loading="lazy" srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1,viewport-fit=cover&quot;&gt;
+&lt;link rel=&quot;icon&quot; href=&quot;data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 108 108%27%3E%3Crect width=%27108%27 height=%27108%27 rx=%2724%27 fill=%27%230F6B43%27/%3E%3Cpath d=%27M36 22H62L77 37V79a5 5 0 0 1-5 5H36a5 5 0 0 1-5-5V27a5 5 0 0 1 5-5Z%27 fill=%27%23FCFDFC%27/%3E%3C/svg%3E&quot;&gt;
+&lt;title&gt;LipiRx demo&lt;/title&gt;
+&lt;meta name=&quot;description&quot; content=&quot;Interactive preview of LipiRx: AI prescription analysis with a supervisor agent, live results and clinician sign-off. Demo data only.&quot;&gt;
+&lt;style&gt;
+:root{
+  --primary:#1E7B45;--primary-c:#DDEFD9;--on-primary-c:#144D2B;--ink:#223326;--muted:#5B6F5F;
+  --surface:#F9FBF6;--bg:#F2F6EE;--border:#DDE8DA;--outline:#C8D9C6;--well:#E5EDE1;
+  --danger:#B5524A;--amber-c:#F6ECD6;--on-amber:#7A5420;--green:#2E8B57;--page:#E4EADF;
+}
+:root[data-theme=dark]{
+  --primary:#6FC38B;--primary-c:#1F4130;--on-primary-c:#CDEBD6;--ink:#DDE7DC;--muted:#93A995;
+  --surface:#192520;--bg:#111A14;--border:#253829;--outline:#38523F;--well:#1F2D23;
+  --danger:#E0908A;--amber-c:#3A301E;--on-amber:#E8CC9A;--green:#6FCB94;--page:#0B120D;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%}
+body{font-family:Inter,system-ui,-apple-system,&quot;Segoe UI&quot;,Roboto,sans-serif;background:var(--page);color:var(--ink);display:flex;align-items:center;justify-content:center;gap:48px;padding:16px}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+.side{max-width:300px}
+.side h1{font-size:26px;margin:0 0 8px}.side p{color:var(--muted);line-height:1.5;font-size:15px;margin:0 0 16px}
+.nav{display:flex;flex-direction:column;gap:6px}
+.nav button{text-align:left;padding:10px 14px;border-radius:12px;font-weight:600;color:var(--muted);border:1px solid transparent}
+.nav button.on{background:var(--surface);color:var(--primary);border-color:var(--border)}
+.note{font-size:12px;color:var(--muted);margin-top:16px}
+.phone{width:390px;height:800px;max-height:calc(100vh - 32px);border-radius:46px;background:#0b0f0e;padding:10px;box-shadow:0 30px 80px rgba(0,0,0,.25);flex:none}
+.screen{position:relative;width:100%;height:100%;border-radius:36px;overflow:hidden;background:var(--bg);display:flex;flex-direction:column}
+.status{height:34px;flex:none;display:flex;justify-content:space-between;align-items:center;padding:0 22px;font-size:12px;font-weight:700}
+.view{flex:1;min-height:0;display:none;flex-direction:column}
+.view.on{display:flex}
+.scroll{overflow-y:auto;flex:1;min-height:0;scrollbar-width:none}.scroll::-webkit-scrollbar{display:none}
+.bar{display:flex;align-items:center;gap:10px;padding:6px 16px 10px}
+.bar .back{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-size:20px}
+.bar h2{margin:0;font-size:20px;font-weight:800}.bar small{display:block;color:var(--muted);font-size:12px;font-weight:500}
+.btn{height:52px;border-radius:16px;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center;gap:8px;width:100%}
+.btn.p{background:var(--primary);color:#fff}.btn.s{background:var(--surface);border:1.5px solid var(--outline);color:var(--primary)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:16px}
+/* home */
+.hero{margin:12px 24px 0;flex:1;min-height:200px;border-radius:32px;background:var(--primary-c);position:relative;display:grid;place-items:center}
+.hero i{position:absolute;width:34px;height:34px;border:3.5px solid var(--primary);animation:pulse 1.4s ease-in-out infinite alternate}
+.hero i:nth-child(1){top:22px;left:22px;border-right:0;border-bottom:0;border-top-left-radius:16px}
+.hero i:nth-child(2){top:22px;right:22px;border-left:0;border-bottom:0;border-top-right-radius:16px}
+.hero i:nth-child(3){bottom:22px;left:22px;border-right:0;border-top:0;border-bottom-left-radius:16px}
+.hero i:nth-child(4){bottom:22px;right:22px;border-left:0;border-top:0;border-bottom-right-radius:16px}
+@keyframes pulse{from{opacity:.55}to{opacity:1}}
+.paper{width:130px;height:172px;background:#fff;border-radius:12px;box-shadow:0 10px 24px rgba(0,0,0,.15);padding:16px 14px;transform:rotate(-3deg)}
+.paper b{display:block;color:var(--primary);font-size:22px;font-family:Georgia,serif}
+.paper s{display:block;height:6px;border-radius:3px;background:#dfe8e6;margin:9px 0;text-decoration:none}
+.paper s:nth-of-type(2n){width:70%}
+.home-txt{padding:20px 24px 10px}.home-txt h1{font-size:28px;line-height:1.15;font-weight:800;margin:0 0 8px}
+.home-txt p{margin:0 0 10px;color:var(--muted);line-height:1.5;font-size:14.5px}
+.tip{font-size:12px;color:var(--muted);display:flex;gap:6px;align-items:center}
+.actions{padding:0 24px 14px;display:flex;flex-direction:column;gap:10px}
+.quiet{display:flex;gap:10px}.quiet button{flex:1;height:44px;font-weight:600;font-size:14px;border-radius:12px}
+/* analysis */
+.ah{padding:4px 16px 8px}
+.ah-top{display:flex;gap:12px;align-items:center}
+.thumb{width:54px;height:68px;border-radius:10px;background:#fff;border:1px solid var(--border);padding:8px 7px;flex:none;position:relative;overflow:hidden}
+.thumb s{display:block;height:4px;background:#dfe8e6;margin:5px 0;border-radius:2px;text-decoration:none}
+.thumb.scan:after{content:&quot;&quot;;position:absolute;left:0;right:0;height:2px;background:var(--primary);box-shadow:0 0 8px var(--primary);animation:scan 1.6s linear infinite}
+@keyframes scan{from{top:0}to{top:100%}}
+.ah h2{margin:0;font-size:20px;font-weight:800}
+.sup{font-size:12.5px;color:var(--muted);margin-top:2px;min-height:18px}
+.sup b{color:var(--primary)}
+.strip{display:flex;gap:6px;margin:12px 0 4px;align-items:center;font-size:11px;font-weight:700}
+.step{padding:5px 9px;border-radius:99px;background:var(--well);color:var(--muted);display:flex;gap:5px;align-items:center;white-space:nowrap}
+.step.run{background:var(--primary-c);color:var(--on-primary-c)}.step.run:before{content:&quot;&quot;;width:7px;height:7px;border-radius:50%;background:var(--primary);animation:blink .8s infinite alternate}
+.step.done{background:var(--primary-c);color:var(--on-primary-c)}.step.done:before{content:&quot;✓&quot;}
+.par{display:flex;flex-direction:column;gap:3px}.par .step{font-size:10px;padding:3px 8px}
+@keyframes blink{to{opacity:.2}}
+.tools{display:flex;gap:6px;align-items:center;padding:6px 16px;flex-wrap:wrap}
+.chip{padding:6px 12px;border-radius:99px;border:1px solid var(--border);background:var(--surface);font-size:12px;font-weight:700;color:var(--muted)}
+.chip.on{background:var(--primary-c);color:var(--on-primary-c);border-color:transparent}
+.chip.go{background:var(--primary);color:var(--bg);border-color:transparent}
+.list{padding:4px 16px 16px;display:flex;flex-direction:column;gap:10px}
+.med{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:14px;animation:pop .35s ease both}
+.med.flag{border-color:var(--danger);border-width:1.5px}.med.dup{border-color:#D99A1E;border-width:1.5px}
+@keyframes pop{from{opacity:0;transform:translateY(10px)}}
+.med-h{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.nm{font-weight:800;font-size:16px;min-height:21px}.caret{display:inline-block;width:2px;height:15px;background:var(--primary);vertical-align:-2px;animation:blink .6s infinite}
+.pill{display:inline-block;margin-left:6px;font-size:12px;font-weight:800;padding:2px 8px;border-radius:99px;background:var(--primary-c);color:var(--on-primary-c);animation:pop .3s both;vertical-align:1px}
+.gen{font-size:12.5px;color:var(--muted);margin-top:3px;min-height:16px}
+.badge{font-size:11px;font-weight:800;padding:3px 9px;border-radius:99px;white-space:nowrap}
+.b-run{background:var(--well);color:var(--muted)}.b-chk{background:var(--amber-c);color:var(--on-amber)}.b-ok{background:var(--primary-c);color:var(--on-primary-c)}.b-rev{background:color-mix(in srgb,var(--danger) 16%,transparent);color:var(--danger)}
+.slots{display:flex;gap:8px;margin:10px 0 6px}
+.slot{flex:1;border-radius:12px;background:var(--well);padding:7px 4px;text-align:center}
+.slot small{display:block;font-size:10px;color:var(--muted);font-weight:700}
+.slot .d{display:block;height:24px;overflow:hidden;font-size:18px;font-weight:800;line-height:24px}
+.slot.act{background:var(--primary-c);color:var(--on-primary-c)}
+.roll{display:block;animation:roll .5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes roll{from{transform:translateY(-100%)}}
+.meta{font-size:12px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 12px;min-height:16px}
+.box{margin-top:10px;border-radius:12px;padding:10px 12px;font-size:12.5px;line-height:1.4}
+.box.red{background:color-mix(in srgb,var(--danger) 12%,transparent)}.box.amb{background:var(--amber-c);color:var(--on-amber)}
+.box .row{display:flex;gap:8px;margin-top:8px}.box button{padding:7px 12px;border-radius:10px;font-weight:700;font-size:12px;background:var(--surface);border:1px solid var(--outline)}
+.box button.p{background:var(--primary);color:var(--bg);border-color:transparent}
+.compact .slots,.compact .meta{display:none}.compact .dose1{display:block!important}
+.dose1{display:none;font-size:12.5px;font-weight:700;margin-top:4px}
+.sheet{border-top:1px solid var(--border);background:var(--surface);padding:12px 16px 16px}
+.sheet .line{font-size:12.5px;color:var(--muted);text-align:center;margin-bottom:8px}
+.snack{position:absolute;left:16px;right:16px;bottom:96px;background:#222;color:#fff;border-radius:12px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;font-size:13px;z-index:5}
+.snack button{color:#7FE3D8;font-weight:800}
+.dlg{position:absolute;inset:0;background:rgba(0,0,0,.45);display:none;place-items:center;z-index:10;padding:24px}
+.dlg.on{display:grid}.dlg .card{width:100%}.dlg h3{margin:0 0 8px}.dlg p{margin:0 0 16px;color:var(--muted);font-size:14px;line-height:1.45}
+.dlg .row{display:flex;justify-content:flex-end;gap:8px}.dlg .row button{padding:10px 14px;font-weight:700;border-radius:10px;color:var(--primary)}
+/* history */
+.h-top{display:flex;justify-content:space-between;align-items:center;padding:4px 20px}
+.h-top span{font-size:13px;font-weight:700;color:var(--muted)}.h-top button{color:var(--danger);font-weight:700;font-size:13px;padding:8px}
+.hc{margin:0 20px 10px;cursor:pointer}.hc .t{display:flex;justify-content:space-between;font-weight:700;font-size:14px}
+.hc .t button{color:var(--muted)}.hc p{font-size:13px;margin:8px 0 10px;line-height:1.4}
+.empty{display:grid;place-items:center;text-align:center;flex:1;padding:32px;gap:12px}
+.empty .c{width:80px;height:80px;border-radius:50%;background:var(--primary-c);border:1px solid var(--border);display:grid;place-items:center;font-size:32px;margin:0 auto}
+/* settings */
+.sec{margin:0 20px 22px}.sec h4{margin:0 0 8px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.status-card{margin:0 20px 22px;border-radius:20px;padding:14px 16px;display:flex;gap:12px;align-items:center}
+.status-card.ok{background:var(--primary-c);color:var(--on-primary-c)}.status-card.bad{background:var(--amber-c);color:var(--on-amber)}
+.status-card b{display:block;font-size:14px}.status-card span{font-size:12px}
+.seg{display:flex;gap:4px;background:var(--well);padding:4px;border-radius:14px}
+.seg button{flex:1;padding:10px 4px;border-radius:10px;font-weight:700;font-size:13px;color:var(--muted)}.seg button.on{background:var(--surface);color:var(--primary);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.pick{width:100%;text-align:left;padding:12px 14px;border-radius:12px;background:var(--well);border:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:14px}
+.pick small{display:block;font-weight:500;color:var(--muted);font-size:11.5px}
+.menu{display:none;margin-top:6px;border:1px solid var(--border);border-radius:12px;overflow:hidden}.menu.on{display:block}
+.menu button{display:block;width:100%;text-align:left;padding:10px 14px;font-size:13.5px;font-weight:600;background:var(--surface);border-bottom:1px solid var(--border)}.menu button:last-child{border:0}.menu button.sel{color:var(--primary)}
+.field{margin-top:10px;display:flex;align-items:center;border:1.5px solid var(--outline);border-radius:12px;padding:0 12px;height:50px;gap:8px}
+.field input{flex:1;border:0;background:none;font:inherit;color:var(--ink);outline:0;min-width:0}.field button{color:var(--primary);font-weight:700;font-size:12px}
+.okline{font-size:12px;margin-top:8px;font-weight:600;color:var(--green)}
+.agent{border-top:1px solid var(--border);padding:12px 0}.agent:first-child{border:0}
+.agent .hd{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;font-weight:700;font-size:14px}.agent .hd small{display:block;color:var(--muted);font-weight:500;font-size:12px}
+.agent .bd{display:none;margin-top:10px;font-size:12.5px;color:var(--muted);line-height:1.6}.agent.open .bd{display:block}
+.sw{width:46px;height:28px;border-radius:99px;background:#8AA28A;position:relative;flex:none;transition:.2s}.sw:after{content:&quot;&quot;;position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:.2s}.sw.on{background:var(--primary)}.sw.on:after{left:21px}
+.mcp{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px}.mcp small{color:var(--muted);display:block;font-size:12px;margin-top:2px;line-height:1.4}
+code{background:var(--well);padding:2px 6px;border-radius:6px;font-size:12px}
+@media (max-width:860px){.side{display:none}body{padding:0}.phone{width:100%;height:100dvh;max-height:none;border-radius:0;padding:0;box-shadow:none}.screen{border-radius:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.ic{width:20px;height:20px;flex:none;vertical-align:middle}.logo{display:flex;align-items:center;gap:10px;padding:2px 24px 0;font-weight:800;font-size:18px}.logo .ic{width:34px;height:34px}.pick .l{display:flex;align-items:center;gap:10px}.pick .ic{color:var(--primary)}.agent .hd .l{display:flex;gap:10px;align-items:center}.agent .hd .ic{color:var(--primary);width:22px;height:22px}.sec h4{display:flex;align-items:center;gap:6px}.sec h4 .ic{width:16px;height:16px;color:var(--primary)}.seg button .ic{width:16px;height:16px;margin-right:4px}.sup .ic{width:14px;height:14px;color:var(--primary);margin-right:4px}.menu button .ic{width:18px;height:18px;margin-right:8px;color:var(--primary)}.field button .ic{width:18px;height:18px}
+
+.agentc{border:1px solid var(--border);border-radius:16px;background:var(--surface);margin-bottom:8px;overflow:hidden}.agentc.open{border-color:color-mix(in srgb,var(--primary) 40%,transparent)}
+.hd2,.mrow{display:flex;align-items:center;gap:12px;width:100%;padding:12px 14px;min-height:62px;text-align:left}
+.hd2 b,.mrow b{display:block;font-size:14px;font-weight:700}.hd2 small,.mrow small{display:block;font-size:12px;color:var(--muted);margin-top:2px;line-height:1.35}
+.hd2 small.er{color:var(--danger)}.grow{flex:1;min-width:0}.chev{color:var(--muted);font-size:20px;transition:.2s}
+.bdg{width:36px;height:36px;border-radius:10px;background:var(--primary-c);color:var(--primary);display:grid;place-items:center;flex:none}.bdg svg{width:20px;height:20px}
+.agbody{border-top:1px solid var(--border);padding:12px 14px;display:flex;flex-direction:column;gap:10px}.agbody p{margin:0;font-size:12px;line-height:1.45;color:var(--muted)}
+.pk{padding:9px 12px;border-radius:12px;background:var(--well);border:1px solid var(--border);font-size:13px;font-weight:600}.pk small{display:block;font-size:11px;color:var(--muted);font-weight:500}.pk.bad{border-color:var(--danger);color:var(--danger)}
+.dvd{border-top:1px solid color-mix(in srgb,var(--outline) 50%,transparent)}
+.abt{padding:14px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.sbtn{height:38px;padding:0 14px;border-radius:12px;border:1.5px solid var(--outline);background:var(--surface);color:var(--primary);font-size:12px;font-weight:700;white-space:nowrap}.sbtn[disabled]{opacity:.5}
+.ucon{padding:14px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.uh{width:56px;height:56px;border-radius:50%;background:var(--primary-c);color:var(--primary);display:grid;place-items:center;font-size:26px;position:relative}.uh svg{position:absolute;inset:-3px;width:62px;height:62px;transform:rotate(-90deg)}
+.spn{display:inline-block;animation:spin 1s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.uht{font-size:18px;line-height:1.3;font-weight:800}.ubt{font-size:14px;line-height:1.45;color:var(--muted)}
+.vchg{background:var(--primary-c);color:var(--on-primary-c);font-size:12px;font-weight:700;padding:5px 12px;border-radius:99px}
+.rnotes{width:100%;text-align:left;background:var(--well);border:1px solid var(--border);border-radius:14px;padding:12px 14px;font-size:12.5px;line-height:1.5}.rnotes b{display:block;margin-bottom:4px}.rnotes ul{margin:0;padding-left:18px;color:var(--muted)}
+.pbtn2{height:48px;width:100%;border-radius:14px;background:var(--primary);color:var(--bg);font-weight:700;font-size:14px}
+&lt;/style&gt;
+&lt;style&gt;.side{display:none!important}body{padding:0!important;display:block!important;background:transparent!important}.phone{width:390px!important;height:844px!important;max-height:none!important;border-radius:0!important;padding:0!important;box-shadow:none!important;background:transparent!important}.screen{border-radius:0!important}@keyframes gring{0%{box-shadow:0 0 0 0 rgba(245,199,130,.75)}70%,100%{box-shadow:0 0 0 9px rgba(245,199,130,0)}}.chip.go,.pbtn:not([disabled]){animation:gring 1.8s ease-out infinite}&lt;/style&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;svg width=&quot;0&quot; height=&quot;0&quot; style=&quot;position:absolute&quot; aria-hidden=&quot;true&quot;&gt;&lt;symbol id=&quot;i-camera&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M23 19A2 2 0 0 1 21 21L3 21A2 2 0 0 1 1 19L1 8A2 2 0 0 1 3 6L7 6L9 3L15 3L17 6L21 6A2 2 0 0 1 23 8Z&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;path d=&quot;M12 17A3.5 3.5 0 1 0 12 10A3.5 3.5 0 0 0 12 17Z&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-gallery&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M19 3L5 3A2 2 0 0 0 3 5L3 19A2 2 0 0 0 5 21L19 21A2 2 0 0 0 21 19L21 5A2 2 0 0 0 19 3Z&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;path d=&quot;M8.5 10A1.5 1.5 0 1 0 8.5 7A1.5 1.5 0 0 0 8.5 10Z&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;path d=&quot;M21 15L16 10L5 21&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-eyeshow&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M1 12C1 12 5 4 12 4C19 4 23 12 23 12C23 12 19 20 12 20C5 20 1 12 1 12Z&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;path d=&quot;M12 15A3 3 0 1 0 12 9A3 3 0 0 0 12 15Z&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-eyehide&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M17.94 17.94C16.22 19.26 14.19 20 12 20C5 20 1 12 1 12C2.13 9.87 3.82 8.01 5.86 6.78M9.9 4.24C10.58 4.08 11.28 4 12 4C19 4 23 12 23 12C22.19 13.54 21.07 14.96 19.66 16.14&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;path d=&quot;M14.12 14.12A3 3 0 1 1 9.88 9.88&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;path d=&quot;M1 1L23 23&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-hybridfallback&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M3 5.5L15 5.5L15 3L21 7.5L15 12L15 9.5L3 9.5ZM21 14.5L9 14.5L9 12L3 16.5L9 21L9 18.5L21 18.5Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-ondevicefirst&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M7 7L17 7L17 17L7 17ZM10 10L14 10L14 14L10 14ZM9 3.5L10.5 3.5L10.5 7L9 7ZM13.5 3.5L15 3.5L15 7L13.5 7ZM9 17L10.5 17L10.5 20.5L9 20.5ZM13.5 17L15 17L15 20.5L13.5 20.5ZM3.5 9L7 9L7 10.5L3.5 10.5ZM3.5 13.5L7 13.5L7 15L3.5 15ZM17 9L20.5 9L20.5 10.5L17 10.5ZM17 13.5L20.5 13.5L20.5 15L17 15Z&quot; fill=&quot;currentColor&quot; fill-rule=&quot;evenodd&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-ondeviceonly&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M12 2L4 5L4 11C4 16.5 7.4 20.7 12 22C16.6 20.7 20 16.5 20 11L20 5ZM8 12.4L9.4 11L11 12.6L14.8 8.8L16.2 10.2L11 15.4Z&quot; fill=&quot;currentColor&quot; fill-rule=&quot;evenodd&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-cloudonly&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M7 19C4.24 19 2 16.76 2 14C2 11.5 3.9 9.4 6.3 9.05C7.2 6.2 9.8 4 13 4C16.6 4 19.5 6.7 19.9 10.2C21.9 10.7 23 12.4 23 14.4C23 16.9 21 19 18.5 19Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-ondevicestrategy&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M12 1L3 5L3 11C3 16.55 6.84 21.74 12 23C17.16 21.74 21 16.55 21 11L21 5L12 1ZM12 11.99L19 11.99C18.47 16.11 15.72 19.78 12 20.93L12 12L5 12L5 6.3L12 3.19L12 11.99Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-mcpserver&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M16 7L16 3L14 3L14 7L10 7L10 3L8 3L8 7C6.9 7 6 7.9 6 9L6 14C6 16.21 7.79 18 10 18L11 18L11 21L13 21L13 18L14 18C16.21 18 18 16.21 18 14L18 9C18 7.9 17.1 7 16 7Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-providersettings&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M3 17V19H9V17H3ZM3 5V7H13V5H3ZM13 21V19H21V17H13V15H11V21H13ZM7 9V11H3V13H7V15H9V9H7ZM21 13V11H11V13H21ZM17 9H19V7H21V5H19V3H17V9Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-apikey&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M12.65 10C11.83 7.67 9.61 6 7 6C3.69 6 1 8.69 1 12C1 15.31 3.69 18 7 18C9.61 18 11.83 16.33 12.65 14L17 14L17 18L21 18L21 14L23 14L23 10L12.65 10ZM7 14C5.9 14 5 13.1 5 12C5 10.9 5.9 10 7 10C8.1 10 9 10.9 9 12C9 13.1 8.1 14 7 14Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-systemtheme&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M17 1.01L7 1C5.9 1 5 1.9 5 3L5 21C5 22.1 5.9 23 7 23L17 23C18.1 23 19 22.1 19 21L19 3C19 1.9 18.1 1.01 17 1.01ZM17 19L7 19L7 5L17 5L17 19Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-darktheme&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M12.3 2C6.58 2 2 6.58 2 12.3C2 18.02 6.58 22.6 12.3 22.6C17.52 22.6 21.79 18.77 22.5 13.7C20.91 14.54 19.1 15 17.18 15C11.56 15 7 10.44 7 4.82C7 3.84 7.14 2.89 7.4 2C9.02 2 10.66 2 12.3 2Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-lighttheme&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M12 7A5 5 0 1 1 12 17A5 5 0 0 1 12 7ZM12 1L12 3M12 21L12 23M4.22 4.22L5.64 5.64M18.36 18.36L19.78 19.78M1 12L3 12M21 12L23 12M4.22 19.78L5.64 18.36M18.36 5.64L19.78 4.22&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-supervisoragent&quot; viewBox=&quot;0 0 26 26&quot;&gt;&lt;path d=&quot;M13 13L5.5 5.5M13 13L20.5 5.5M13 13L20.5 20.5M13 13L5.5 20.5&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.5&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;path d=&quot;M9.4 13.0A3.6 3.6 0 1 1 16.6 13.0A3.6 3.6 0 1 1 9.4 13.0ZM2.9 5.5A2.6 2.6 0 1 1 8.1 5.5A2.6 2.6 0 1 1 2.9 5.5ZM17.9 5.5A2.6 2.6 0 1 1 23.1 5.5A2.6 2.6 0 1 1 17.9 5.5ZM17.9 20.5A2.6 2.6 0 1 1 23.1 20.5A2.6 2.6 0 1 1 17.9 20.5ZM2.9 20.5A2.6 2.6 0 1 1 8.1 20.5A2.6 2.6 0 1 1 2.9 20.5Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-visionocragent&quot; viewBox=&quot;0 0 26 26&quot;&gt;&lt;path d=&quot;M8 2H18A3 3 0 0 1 21 5V21A3 3 0 0 1 18 24H8A3 3 0 0 1 5 21V5A3 3 0 0 1 8 2ZM9 8H17M9 13H17M9 18H14&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-medicalparseragent&quot; viewBox=&quot;0 0 26 26&quot;&gt;&lt;g transform=&quot;rotate(-45 13 13)&quot;&gt;&lt;path d=&quot;M8 8.5H18A4.5 4.5 0 0 1 18 17.5H8A4.5 4.5 0 0 1 8 8.5Z&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;path d=&quot;M13 8.5H8A4.5 4.5 0 0 0 8 17.5H13Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/g&gt;&lt;path d=&quot;M1 7V4Q1 1 4 1H7M25 7V4Q25 1 22 1H19M1 19V22Q1 25 4 25H7M25 19V22Q25 25 22 25H19&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-genericsubstituteagent&quot; viewBox=&quot;0 0 26 26&quot;&gt;&lt;path d=&quot;M1.0 13.0A4.5 4.5 0 1 1 10.0 13.0A4.5 4.5 0 1 1 1.0 13.0Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;path d=&quot;M16.0 13.0A4.5 4.5 0 1 1 25.0 13.0A4.5 4.5 0 1 1 16.0 13.0ZM6 7C9 1 17 1 20 7M16.9 5.3L20 7L20.5 3.5M20 19C17 25 9 25 6 19M9.1 20.7L6 19L5.5 22.5&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-safetyauditoragent&quot; viewBox=&quot;0 0 26 26&quot;&gt;&lt;path d=&quot;M13 1.5L22.5 5L22.5 12.5C22.5 18.5 18.5 22.5 13 25C7.5 22.5 3.5 18.5 3.5 12.5L3.5 5ZM7.734 13.79L11.85 17.781L18.614 10.34L16.986 8.86L11.75 14.619L9.266 12.21Z&quot; fill=&quot;currentColor&quot; fill-rule=&quot;evenodd&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-sparkle&quot; viewBox=&quot;0 0 28.01 28&quot;&gt;&lt;path d=&quot;M14 28C14 26.06 13.63 24.24 12.88 22.54C12.16 20.84 11.16 19.35 9.9 18.09C8.64 16.83 7.16 15.84 5.46 15.12C3.76 14.37 1.94 14 0 14C1.94 14 3.76 13.64 5.46 12.91C7.16 12.16 8.65 11.16 9.9 9.9C11.16 8.64 12.15 7.16 12.88 5.46C13.63 3.76 14 1.94 14 0C14 1.94 14.36 3.76 15.09 5.46C15.84 7.16 16.84 8.65 18.1 9.9C19.36 11.16 20.84 12.16 22.55 12.91C24.25 13.63 26.07 14 28.01 14C26.07 14 24.25 14.37 22.55 15.12C20.85 15.84 19.36 16.84 18.1 18.1C16.84 19.36 15.84 20.84 15.09 22.55C14.36 24.25 14 26.07 14 28Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-lightning&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M13 2L4 14L11 14L9 22L20 9L13 9Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-openai&quot; viewBox=&quot;0 0 949.1 959.8&quot;&gt;&lt;path d=&quot;M925.8 456.3C936.2 479.5 942.8 504.3 945.5 529.6C948.1 554.9 946.8 580.5 941.4 605.4C936.1 630.3 926.9 654.2 914.1 676.2C905.7 690.9 895.8 704.7 884.4 717.4C873.1 730.0 860.5 741.4 846.8 751.4C833.0 761.4 818.3 769.8 802.7 776.7C787.2 783.5 771.0 788.7 754.4 792.1C746.6 816.3 735.0 839.2 720.0 859.8C705.1 880.4 687.0 898.5 666.4 913.4C645.8 928.4 623.0 940.0 598.8 947.8C574.6 955.7 549.3 959.6 523.8 959.6C506.9 959.7 489.9 957.9 473.3 954.5C456.8 951.0 440.6 945.7 425.1 938.8C409.6 931.9 394.9 923.3 381.2 913.3C367.6 903.3 355.0 891.8 343.8 879.1C318.8 884.5 293.2 885.8 267.9 883.2C242.6 880.5 217.8 873.9 194.5 863.5C171.3 853.2 149.8 839.2 130.9 822.1C112.0 805.1 95.9 785.2 83.2 763.2C74.7 748.5 67.7 733.0 62.4 716.9C57.1 700.8 53.6 684.2 51.8 667.3C50.0 650.5 50.1 633.5 51.9 616.6C53.7 599.8 57.4 583.2 62.7 567.1C45.7 548.2 31.7 526.7 21.3 503.5C11.0 480.2 4.3 455.5 1.7 430.2C-1.0 404.9 0.3 379.3 5.7 354.4C11.0 329.5 20.2 305.6 33.0 283.6C41.4 268.9 51.3 255.0 62.6 242.4C73.9 229.8 86.5 218.4 100.2 208.4C114.0 198.4 128.7 189.9 144.2 183.1C159.8 176.2 176.0 171.1 192.6 167.7C200.4 143.4 212.0 120.6 226.9 100.0C241.9 79.4 260.0 61.3 280.6 46.3C301.2 31.4 324.0 19.8 348.2 11.9C372.4 4.1 397.7 0.1 423.2 0.2C440.1 0.1 457.1 1.8 473.7 5.3C490.2 8.8 506.5 14.1 522.0 21.0C537.5 28.0 552.2 36.5 565.9 46.5C579.6 56.6 592.2 68.0 603.4 80.7C628.3 75.4 653.9 74.1 679.2 76.7C704.5 79.3 729.2 86.0 752.5 96.3C775.7 106.7 797.2 120.6 816.1 137.7C835.0 154.7 851.1 174.6 863.8 196.7C872.3 211.3 879.3 226.8 884.6 243.0C889.9 259.1 893.5 275.7 895.2 292.6C897.0 309.5 897.0 326.5 895.1 343.4C893.3 360.3 889.6 376.9 884.3 393.0C901.4 411.9 915.3 433.3 925.8 456.3ZM592.6 883.2C614.4 874.2 634.2 860.9 650.9 844.2C667.6 827.5 680.9 807.7 689.9 785.8C698.9 764.0 703.6 740.6 703.6 717.0L703.6 494.0L622.9 447.4L622.9 716.8C622.9 727.6 616.7 737.5 606.9 742.3L415.8 852.6C414.2 853.6 411.5 855.0 410.1 855.8C418.0 862.5 426.6 868.4 435.6 873.6C444.7 878.8 454.1 883.2 463.9 886.8C473.7 890.3 483.8 893.0 494.0 894.8C504.3 896.6 514.7 897.5 525.1 897.5C548.7 897.5 572.1 892.8 592.6 883.2ZM137.5 731.8C149.4 752.3 165.1 770.1 183.8 784.5C202.6 798.9 223.9 809.4 246.7 815.5C269.5 821.6 293.3 823.2 316.7 820.1C340.1 817.0 362.6 809.4 383.1 797.6L576.3 686.1L576.3 592.1L343.1 727.0C340.7 728.4 338.2 729.4 335.6 730.2C332.9 730.9 330.2 731.2 327.4 731.2C324.7 731.2 322.0 730.9 319.3 730.2C316.7 729.4 314.1 728.4 311.7 727.0L120.6 616.6C118.9 615.6 116.4 614.1 115.0 613.2C113.2 623.5 112.3 633.9 112.3 644.3C112.3 654.7 113.3 665.1 115.1 675.4C116.9 685.6 119.7 695.7 123.2 705.5C126.8 715.3 131.2 724.7 136.4 733.7ZM87.3 314.8C75.5 335.3 67.9 357.9 64.8 381.3C61.7 404.7 63.3 428.4 69.4 451.3C75.5 474.1 86.0 495.4 100.4 514.2C114.8 532.9 132.7 548.6 153.1 560.4L346.2 672.0L427.2 625.2L194.0 490.6C191.7 489.2 189.5 487.5 187.5 485.6C185.6 483.7 183.9 481.5 182.5 479.1C181.2 476.7 180.1 474.2 179.4 471.5C178.7 468.9 178.3 466.2 178.4 463.4L178.4 236.3C168.6 239.9 159.1 244.3 150.1 249.5C141.1 254.8 132.6 260.8 124.6 267.5C116.7 274.2 109.3 281.6 102.6 289.6C95.9 297.5 90.0 306.1 84.8 315.1ZM750.6 469.2C753.0 470.6 755.2 472.2 757.2 474.2C759.1 476.1 760.8 478.3 762.2 480.7C763.5 483.1 764.6 485.7 765.3 488.3C765.9 491.0 766.3 493.7 766.2 496.5L766.2 723.6C798.3 711.8 826.3 691.1 847.0 663.9C867.8 636.7 880.3 604.2 883.2 570.2C886.1 536.2 879.3 502.0 863.5 471.7C847.7 441.4 823.6 415.7 794.0 398.7L600.9 287.1L519.9 333.7L753.1 468.4ZM831.1 348.2C836.9 314.6 833.0 280.0 819.8 248.5C806.7 217.0 784.8 189.9 756.8 170.3C728.8 150.8 695.8 139.6 661.7 138.1C627.5 136.7 593.7 145.0 564.1 162.0L371.0 273.5L371.0 366.7L604.2 232.0C606.6 230.6 609.2 229.6 611.8 228.8C614.5 228.1 617.2 227.8 620.0 227.8C622.8 227.8 625.5 228.1 628.2 228.8C630.8 229.6 633.3 230.6 635.7 232.0L826.8 342.4C828.5 343.4 831.0 344.8 832.4 345.7ZM325.8 245.0C325.8 242.3 326.2 239.6 326.9 236.9C327.6 234.3 328.6 231.7 330.0 229.3C331.4 227.0 333.0 224.8 335.0 222.8C336.9 220.9 339.1 219.2 341.5 217.9L532.6 107.6C534.4 106.5 536.9 105.1 538.3 104.4C512.1 82.5 480.1 68.5 446.2 64.2C412.3 59.8 377.9 65.2 347.0 79.7C316.0 94.2 289.8 117.3 271.5 146.1C253.2 175.0 243.5 208.4 243.5 242.6L243.5 465.6L325.8 513.2ZM369.6 539.7L473.5 599.7L577.4 539.7L577.4 419.8L473.6 359.8L369.7 419.8Z&quot; fill=&quot;currentColor&quot; fill-rule=&quot;evenodd&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-claude&quot; viewBox=&quot;0 0 39.5 39.53&quot;&gt;&lt;path d=&quot;M7.75 26.27L15.52 21.91L15.65 21.53L15.52 21.32H15.14L13.84 21.24L9.4 21.12L5.55 20.96L1.82 20.76L0.88 20.56L0 19.4L0.09 18.82L0.88 18.29L2.01 18.39L4.51 18.56L8.26 18.82L10.98 18.98L15.01 19.4H15.65L15.74 19.14L15.52 18.98L15.35 18.82L11.47 16.19L7.27 13.41L5.07 11.81L3.88 11L3.28 10.24L3.02 8.58L4.1 7.39L5.55 7.49L5.92 7.59L7.39 8.72L10.53 11.15L14.63 14.17L15.23 14.67L15.47 14.5L15.5 14.38L15.23 13.93L13 9.9L10.62 5.8L9.56 4.1L9.28 3.08C9.18 2.66 9.11 2.31 9.11 1.88L10.34 0.21L11.02 0L12.66 0.22L13.35 0.82L14.37 3.15L16.02 6.82L18.58 11.81L19.33 13.29L19.73 14.66L19.88 15.08H20.14V14.84L20.35 12.03L20.74 8.58L21.12 4.14L21.25 2.89L21.87 1.39L23.1 0.58L24.06 1.04L24.85 2.17L24.74 2.9L24.27 5.95L23.35 10.73L22.75 13.93H23.1L23.5 13.53L25.12 11.38L27.84 7.98L29.04 6.63L30.44 5.14L31.34 4.43H33.04L34.29 6.29L33.73 8.21L31.98 10.43L30.53 12.31L28.45 15.11L27.15 17.35L27.27 17.53L27.58 17.5L32.28 16.5L34.82 16.04L37.85 15.52L39.22 16.16L39.37 16.81L38.83 18.14L35.59 18.94L31.79 19.7L26.13 21.04L26.06 21.09L26.14 21.19L28.69 21.43L29.78 21.49H32.45L37.42 21.86L38.72 22.72L39.5 23.77L39.37 24.57L37.37 25.59L34.67 24.95L28.37 23.45L26.21 22.91H25.91V23.09L27.71 24.85L31.01 27.83L35.14 31.67L35.35 32.62L34.82 33.37L34.26 33.29L30.63 30.56L29.23 29.33L26.06 26.66H25.85V26.94L26.58 28.01L30.44 33.81L30.64 35.59L30.36 36.17L29.36 36.52L28.26 36.32L26 33.15L23.67 29.58L21.79 26.38L21.56 26.51L20.45 38.46L19.93 39.07L18.73 39.53L17.73 38.77L17.2 37.54L17.73 35.11L18.37 31.94L18.89 29.42L19.36 26.29L19.64 25.25L19.62 25.18L19.39 25.21L17.03 28.45L13.44 33.3L10.6 36.34L9.92 36.61L8.74 36L8.85 34.91L9.51 33.94L13.44 28.94L15.81 25.84L17.34 24.05L17.33 23.79H17.24L6.8 30.57L4.94 30.81L4.14 30.06L4.24 28.83L4.62 28.43L7.76 26.27Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-customurl&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M19.14 12.94C19.19 12.63 19.22 12.32 19.22 12C19.22 11.68 19.19 11.37 19.14 11.06L21.16 9.48C21.34 9.34 21.39 9.08 21.28 8.87L19.38 5.58C19.26 5.37 19.01 5.29 18.79 5.37L16.41 6.33C15.92 5.95 15.38 5.64 14.8 5.4L14.44 2.87C14.4 2.64 14.21 2.47 13.98 2.47L10.18 2.47C9.95 2.47 9.76 2.64 9.72 2.87L9.36 5.4C8.78 5.64 8.24 5.96 7.75 6.33L5.37 5.37C5.15 5.29 4.9 5.37 4.78 5.58L2.88 8.87C2.77 9.08 2.82 9.34 3 9.48L5.02 11.06C4.97 11.37 4.94 11.69 4.94 12C4.94 12.31 4.97 12.63 5.02 12.94L3 14.52C2.82 14.66 2.77 14.92 2.88 15.13L4.78 18.42C4.9 18.63 5.15 18.71 5.37 18.63L7.75 17.67C8.24 18.05 8.78 18.36 9.36 18.6L9.72 21.13C9.76 21.36 9.95 21.53 10.18 21.53L13.98 21.53C14.21 21.53 14.4 21.36 14.44 21.13L14.8 18.6C15.38 18.36 15.92 18.05 16.41 17.67L18.79 18.63C19.01 18.71 19.26 18.63 19.38 18.42L21.28 15.13C21.39 14.92 21.34 14.66 21.16 14.52L19.14 12.94ZM12 15.5C10.07 15.5 8.5 13.93 8.5 12C8.5 10.07 10.07 8.5 12 8.5C13.93 8.5 15.5 10.07 15.5 12C15.5 13.93 13.93 15.5 12 15.5Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-ondevice&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M17 1.01L7 1C5.9 1 5 1.9 5 3L5 21C5 22.1 5.9 23 7 23L17 23C18.1 23 19 22.1 19 21L19 3C19 1.9 18.1 1.01 17 1.01ZM17 19L7 19L7 5L17 5L17 19Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;/svg&gt;&lt;svg width=&quot;0&quot; height=&quot;0&quot; style=&quot;position:absolute&quot; aria-hidden=&quot;true&quot;&gt;&lt;symbol id=&quot;i-logo&quot; viewBox=&quot;0 0 108 108&quot;&gt;&lt;defs&gt;&lt;linearGradient id=&quot;lg&quot; x1=&quot;0&quot; y1=&quot;0&quot; x2=&quot;1&quot; y2=&quot;1&quot;&gt;&lt;stop offset=&quot;0&quot; stop-color=&quot;#0F6B43&quot;/&gt;&lt;stop offset=&quot;1&quot; stop-color=&quot;#073822&quot;/&gt;&lt;/linearGradient&gt;&lt;/defs&gt;&lt;rect width=&quot;108&quot; height=&quot;108&quot; rx=&quot;24&quot; fill=&quot;url(#lg)&quot;/&gt;&lt;path d=&quot;M36 22H62L77 37V79a5 5 0 0 1-5 5H36a5 5 0 0 1-5-5V27a5 5 0 0 1 5-5Z&quot; fill=&quot;#FCFDFC&quot;/&gt;&lt;path d=&quot;M62 22V32a5 5 0 0 0 5 5H77Z&quot; fill=&quot;#C3D8CE&quot;/&gt;&lt;g fill=&quot;none&quot; stroke=&quot;#0F6B43&quot; stroke-width=&quot;4.2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;path d=&quot;M39 57V37H47a5 5 0 0 1 0 10H39&quot;/&gt;&lt;path d=&quot;M45 47L54 58&quot;/&gt;&lt;path d=&quot;M49 58L57 50&quot;/&gt;&lt;/g&gt;&lt;g stroke=&quot;#98B3A6&quot; stroke-width=&quot;2.6&quot; stroke-linecap=&quot;round&quot;&gt;&lt;path d=&quot;M39 67H62&quot;/&gt;&lt;path d=&quot;M39 74H54&quot;/&gt;&lt;/g&gt;&lt;path d=&quot;M74 64L76.4 71.6L84 74L76.4 76.4L74 84L71.6 76.4L64 74L71.6 71.6Z&quot; fill=&quot;#F5C782&quot; stroke=&quot;#073822&quot; stroke-width=&quot;1.6&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;/symbol&gt;&lt;/svg&gt;
+&lt;aside class=&quot;side&quot;&gt;
+  &lt;h1 style=&quot;display:flex;align-items:center;gap:10px&quot;&gt;&lt;svg class=&quot;ic&quot; style=&quot;width:36px;height:36px&quot;&gt;&lt;use href=&quot;#i-logo&quot;/&gt;&lt;/svg&gt;LipiRx&lt;/h1&gt;
+  &lt;p&gt;Interactive preview of the app. A supervisor agent coordinates reading, matching, generic substitution and safety checks, and a person signs off before anything is saved.&lt;/p&gt;
+  &lt;div class=&quot;nav&quot; id=&quot;nav&quot;&gt;&lt;/div&gt;
+  &lt;p class=&quot;note&quot;&gt;Demo data only. Every medicine, date and key shown here is invented. No real prescriptions or patient information.&lt;/p&gt;
+&lt;/aside&gt;
+
+&lt;div class=&quot;phone&quot;&gt;&lt;div class=&quot;screen&quot; id=&quot;screen&quot;&gt;
+  &lt;div class=&quot;status&quot;&gt;&lt;span&gt;9:41&lt;/span&gt;&lt;span&gt;●●● ▮&lt;/span&gt;&lt;/div&gt;
+
+  &lt;!-- HOME --&gt;
+  &lt;section class=&quot;view on&quot; id=&quot;v-home&quot;&gt;
+    &lt;div class=&quot;logo&quot;&gt;&lt;svg class=&quot;ic&quot;&gt;&lt;use href=&quot;#i-logo&quot;/&gt;&lt;/svg&gt;LipiRx&lt;/div&gt;
+    &lt;div class=&quot;hero&quot;&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;&lt;i&gt;&lt;/i&gt;
+      &lt;div class=&quot;paper&quot;&gt;&lt;b&gt;Rx&lt;/b&gt;&lt;s&gt;&lt;/s&gt;&lt;s&gt;&lt;/s&gt;&lt;s&gt;&lt;/s&gt;&lt;s&gt;&lt;/s&gt;&lt;s&gt;&lt;/s&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;home-txt&quot;&gt;
+      &lt;h1&gt;Read any prescription, safely.&lt;/h1&gt;
+      &lt;p&gt;Snap a photo. AI agents read it, match every medicine and check for risks, and you confirm the result.&lt;/p&gt;
+      &lt;div class=&quot;tip&quot;&gt;ⓘ Lay the page flat in good light for best results&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;actions&quot;&gt;
+      &lt;button class=&quot;btn p&quot; data-go=&quot;analysis&quot;&gt;&lt;svg class=&quot;ic&quot;&gt;&lt;use href=&quot;#i-camera&quot;/&gt;&lt;/svg&gt;Take photo&lt;/button&gt;
+      &lt;button class=&quot;btn s&quot; data-go=&quot;analysis&quot;&gt;&lt;svg class=&quot;ic&quot;&gt;&lt;use href=&quot;#i-gallery&quot;/&gt;&lt;/svg&gt;Choose from gallery&lt;/button&gt;
+      &lt;div class=&quot;quiet&quot;&gt;&lt;button style=&quot;color:var(--muted)&quot; data-go=&quot;settings&quot;&gt;Settings&lt;/button&gt;&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;!-- ANALYSIS --&gt;
+  &lt;section class=&quot;view&quot; id=&quot;v-analysis&quot;&gt;
+    &lt;div class=&quot;bar&quot;&gt;&lt;button class=&quot;back&quot; data-go=&quot;home&quot;&gt;←&lt;/button&gt;&lt;h2 id=&quot;a-bar&quot;&gt;Analysis&lt;/h2&gt;&lt;/div&gt;
+    &lt;div class=&quot;scroll&quot; id=&quot;a-scroll&quot;&gt;
+      &lt;div class=&quot;ah&quot;&gt;
+        &lt;div class=&quot;ah-top&quot;&gt;
+          &lt;div class=&quot;thumb scan&quot; id=&quot;thumb&quot;&gt;&lt;s&gt;&lt;/s&gt;&lt;s&gt;&lt;/s&gt;&lt;s&gt;&lt;/s&gt;&lt;s&gt;&lt;/s&gt;&lt;s&gt;&lt;/s&gt;&lt;s&gt;&lt;/s&gt;&lt;/div&gt;
+          &lt;div&gt;&lt;h2 id=&quot;a-title&quot;&gt;Reading prescription…&lt;/h2&gt;&lt;div class=&quot;sup&quot; id=&quot;a-sup&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;strip&quot; id=&quot;strip&quot;&gt;&lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;tools&quot; id=&quot;tools&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;list&quot; id=&quot;list&quot;&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;sheet&quot; id=&quot;sheet&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;snack&quot; id=&quot;snack&quot; style=&quot;display:none&quot;&gt;&lt;span id=&quot;snack-t&quot;&gt;&lt;/span&gt;&lt;button id=&quot;snack-u&quot;&gt;Undo&lt;/button&gt;&lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;!-- HISTORY --&gt;
+
+  &lt;!-- SETTINGS --&gt;
+  &lt;section class=&quot;view&quot; id=&quot;v-settings&quot;&gt;
+    &lt;div class=&quot;bar&quot;&gt;&lt;button class=&quot;back&quot; data-go=&quot;home&quot;&gt;←&lt;/button&gt;&lt;div&gt;&lt;h2&gt;AI Studio&lt;/h2&gt;&lt;small&gt;Models, keys and appearance&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
+    &lt;div class=&quot;scroll&quot; id=&quot;s-body&quot;&gt;&lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;div class=&quot;dlg&quot; id=&quot;dlg&quot;&gt;&lt;div class=&quot;card&quot;&gt;&lt;h3 id=&quot;d-t&quot;&gt;&lt;/h3&gt;&lt;p id=&quot;d-p&quot;&gt;&lt;/p&gt;&lt;div class=&quot;row&quot;&gt;&lt;button id=&quot;d-no&quot;&gt;Cancel&lt;/button&gt;&lt;button id=&quot;d-yes&quot;&gt;&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;/div&gt;
+
+&lt;script&gt;
+const $=s=&gt;document.querySelector(s),$$=s=&gt;[...document.querySelectorAll(s)];
+let FAST=false;const sleep=ms=&gt;new Promise(r=&gt;setTimeout(r,(FAST||matchMedia(&#x27;(prefers-reduced-motion:reduce)&#x27;).matches)?Math.min(ms,12):ms));
+const ic=(n,z)=&gt;`&lt;svg class=&quot;ic&quot;${z?` style=&quot;width:${z}px;height:${z}px&quot;`:&#x27;&#x27;}&gt;&lt;use href=&quot;#i-${n}&quot;/&gt;&lt;/svg&gt;`;
+const esc=s=&gt;String(s).replace(/[&amp;&lt;&gt;&quot;]/g,c=&gt;({&#x27;&amp;&#x27;:&#x27;&amp;amp;&#x27;,&#x27;&lt;&#x27;:&#x27;&amp;lt;&#x27;,&#x27;&gt;&#x27;:&#x27;&amp;gt;&#x27;,&#x27;&quot;&#x27;:&#x27;&amp;quot;&#x27;}[c]));
+
+/* ---------- navigation ---------- */
+const screens=[[&#x27;home&#x27;,&#x27;Home&#x27;],[&#x27;analysis&#x27;,&#x27;Analysis result&#x27;],[&#x27;settings&#x27;,&#x27;Settings&#x27;]];
+$(&#x27;#nav&#x27;).innerHTML=screens.map(([k,l])=&gt;`&lt;button data-go=&quot;${k}&quot;&gt;${l}&lt;/button&gt;`).join(&#x27;&#x27;);
+let current=&#x27;home&#x27;;
+function go(k){
+  current=k;
+  $$(&#x27;.view&#x27;).forEach(v=&gt;v.classList.toggle(&#x27;on&#x27;,v.id===&#x27;v-&#x27;+k));
+  $$(&#x27;#nav button&#x27;).forEach(b=&gt;b.classList.toggle(&#x27;on&#x27;,b.dataset.go===k));
+  if(k===&#x27;analysis&#x27;)startAnalysis();else stopAnalysis();
+  if(k===&#x27;settings&#x27;)renderSettings();
+}
+document.addEventListener(&#x27;click&#x27;,e=&gt;{const b=e.target.closest(&#x27;[data-go]&#x27;);if(b)go(b.dataset.go)});
+
+function dialog(title,text,yes,onYes){
+  $(&#x27;#d-t&#x27;).textContent=title;$(&#x27;#d-p&#x27;).textContent=text;$(&#x27;#d-yes&#x27;).textContent=yes;
+  $(&#x27;#dlg&#x27;).classList.add(&#x27;on&#x27;);
+  $(&#x27;#d-no&#x27;).onclick=()=&gt;$(&#x27;#dlg&#x27;).classList.remove(&#x27;on&#x27;);
+  $(&#x27;#d-yes&#x27;).onclick=()=&gt;{$(&#x27;#dlg&#x27;).classList.remove(&#x27;on&#x27;);onYes()};
+}
+
+/* ---------- demo data (invented) ---------- */
+const MEDS=[
+ {name:&#x27;Amoxicillin&#x27;,strength:&#x27;500 mg&#x27;,form:&#x27;Capsule&#x27;,dose:[1,0,1],days:&#x27;5 days&#x27;,inst:&#x27;After food&#x27;,generic:&#x27;Amoxicillin&#x27;,brands:&#x27;Mox, Novamox&#x27;},
+ {name:&#x27;Paracetamol&#x27;,strength:&#x27;650 mg&#x27;,form:&#x27;Tablet&#x27;,dose:[1,1,1],days:&#x27;If fever&#x27;,inst:&#x27;Max 3 per day&#x27;,generic:&#x27;Paracetamol&#x27;,brands:&#x27;Calpol, Dolo&#x27;},
+ {name:&#x27;Pantoprazole&#x27;,strength:&#x27;40 mg&#x27;,form:&#x27;Tablet&#x27;,dose:[1,0,0],days:&#x27;10 days&#x27;,inst:&#x27;Before breakfast&#x27;,generic:&#x27;Pantoprazole&#x27;,brands:&#x27;Pantocid&#x27;,flag:&#x27;strength&#x27;,alt:&#x27;10 mg&#x27;},
+ {name:&#x27;Cetirizine&#x27;,strength:&#x27;10 mg&#x27;,form:&#x27;Tablet&#x27;,dose:[0,0,1],days:&#x27;5 days&#x27;,inst:&#x27;At bedtime&#x27;,generic:&#x27;Cetirizine&#x27;,brands:&#x27;Cetzine&#x27;},
+ {name:&#x27;Metformin&#x27;,strength:&#x27;500 mg&#x27;,form:&#x27;Tablet&#x27;,dose:[1,0,1],days:&#x27;30 days&#x27;,inst:&#x27;With meals&#x27;,generic:&#x27;Metformin&#x27;,brands:&#x27;Glycomet&#x27;,dupWith:&#x27;Glycomet 500&#x27;},
+ {name:&#x27;Glycomet 500&#x27;,strength:&#x27;500 mg&#x27;,form:&#x27;Tablet&#x27;,dose:[1,0,0],days:&#x27;30 days&#x27;,inst:&#x27;With meals&#x27;,generic:&#x27;Metformin&#x27;,brands:&#x27;Glycomet&#x27;,dupWith:&#x27;Metformin&#x27;}
+];
+const AGENTS=[[&#x27;supervisor&#x27;,&#x27;Supervisor&#x27;,&#x27;Plans the run and hands work to the others&#x27;],[&#x27;vision&#x27;,&#x27;Vision transcriptor&#x27;,&#x27;Reads handwriting and print from the photo&#x27;],[&#x27;parser&#x27;,&#x27;Entity parser&#x27;,&#x27;Extracts strength, schedule, quantity and form&#x27;],[&#x27;generic&#x27;,&#x27;Generic substitute&#x27;,&#x27;Finds the generic name and brands&#x27;],[&#x27;safety&#x27;,&#x27;Safety auditor&#x27;,&#x27;Flags unclear values and duplicate ingredients&#x27;]];
+
+/* ---------- analysis ---------- */
+let run=0,st=null;
+function fresh(){return{phase:&#x27;live&#x27;,stage:0,cards:MEDS.map(m=&gt;({m,name:&#x27;&#x27;,typing:false,strength:false,dose:null,meta:false,gen:false,flag:false,dup:false,checked:false,flagDone:false,dupDone:false,edited:false})),compact:false,onlyCheck:false,undo:null,signed:false,sup:&#x27;&#x27;}}
+function stopAnalysis(){run++;}
+async function startAnalysis(){
+  const my=++run;st=fresh();render();
+  const alive=()=&gt;my===run;
+  say(&#x27;Planning the run&#x27;);await sleep(700);if(!alive())return;
+  st.stage=1;say(&#x27;Vision transcriptor is reading the page&#x27;);render();
+  for(const c of st.cards){c.typing=true;for(let i=1;i&lt;=c.m.name.length;i++){c.name=c.m.name.slice(0,i);paint();await sleep(38);if(!alive())return}c.typing=false;paint();await sleep(120)}
+  st.stage=2;say(&#x27;Entity parser is extracting strengths and schedules&#x27;);render();
+  for(const c of st.cards){c.strength=true;paint();await sleep(260);c.dose=c.m.dose;c.meta=true;paint();await sleep(320);if(!alive())return}
+  st.stage=3;say(&#x27;Generic substitute and Safety auditor are running in parallel&#x27;);render();
+  for(const c of st.cards){c.gen=true;paint();await sleep(220);if(!alive())return}
+  await sleep(500);
+  for(const c of st.cards){if(c.m.flag)c.flag=true;if(c.m.dupWith)c.dup=true}
+  st.stage=4;st.phase=&#x27;review&#x27;;say(&#x27;&#x27;);render();
+}
+function say(t){st&amp;&amp;(st.sup=t);const e=$(&#x27;#a-sup&#x27;);if(e)e.innerHTML=t?`${ic(&#x27;supervisoragent&#x27;)}&lt;b&gt;Supervisor&lt;/b&gt; · ${esc(t)}`:&#x27;&#x27;}
+function open(){return st.cards.filter(c=&gt;(c.flag&amp;&amp;!c.flagDone)||(c.dup&amp;&amp;!c.dupDone)).length}
+function clearUnchecked(){return st.cards.filter(c=&gt;!c.checked&amp;&amp;!(c.flag&amp;&amp;!c.flagDone)&amp;&amp;!(c.dup&amp;&amp;!c.dupDone))}
+function status(c){
+  if(st.phase===&#x27;live&#x27;)return[&#x27;b-run&#x27;,&#x27;Reading&#x27;];
+  if(c.flag&amp;&amp;!c.flagDone)return[&#x27;b-rev&#x27;,&#x27;Review&#x27;];
+  if(c.dup&amp;&amp;!c.dupDone)return[&#x27;b-chk&#x27;,&#x27;To check&#x27;];
+  return c.checked?[&#x27;b-ok&#x27;,&#x27;Checked&#x27;]:[&#x27;b-chk&#x27;,&#x27;Not checked&#x27;];
+}
+function cardHtml(c,i){
+  const m=c.m,[bc,bt]=status(c),dose=c.dose;
+  const cls=(c.flag&amp;&amp;!c.flagDone?&#x27;flag&#x27;:c.dup&amp;&amp;!c.dupDone?&#x27;dup&#x27;:&#x27;&#x27;);
+  const sName=c.edited&amp;&amp;m.alt?m.alt:m.strength;
+  const slots=[&#x27;Morning&#x27;,&#x27;Noon&#x27;,&#x27;Night&#x27;].map((l,k)=&gt;`&lt;div class=&quot;slot ${dose&amp;&amp;dose[k]?&#x27;act&#x27;:&#x27;&#x27;}&quot;&gt;&lt;small&gt;${l}&lt;/small&gt;&lt;span class=&quot;d&quot;&gt;${dose?`&lt;span class=&quot;roll&quot; style=&quot;${st.phase===&#x27;live&#x27;?`animation-delay:${k*90}ms`:&#x27;animation:none&#x27;}&quot;&gt;${dose[k]}&lt;/span&gt;`:&#x27;–&#x27;}&lt;/span&gt;&lt;/div&gt;`).join(&#x27;&#x27;);
+  let extra=&#x27;&#x27;;
+  if(c.flag&amp;&amp;!c.flagDone)extra+=`&lt;div class=&quot;box red&quot;&gt;&lt;b&gt;Check the strength.&lt;/b&gt; The handwriting could be ${esc(m.strength)} or ${esc(m.alt)}.&lt;div class=&quot;row&quot;&gt;&lt;button class=&quot;p&quot; data-act=&quot;flag&quot; data-i=&quot;${i}&quot;&gt;It&#x27;s ${esc(m.strength)}&lt;/button&gt;&lt;button data-act=&quot;alt&quot; data-i=&quot;${i}&quot;&gt;It&#x27;s ${esc(m.alt)}&lt;/button&gt;&lt;button data-act=&quot;src&quot; data-i=&quot;${i}&quot;&gt;Show on prescription&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;`;
+  if(c.dup&amp;&amp;!c.dupDone)extra+=`&lt;div class=&quot;box amb&quot;&gt;&lt;b&gt;Same ingredient as ${esc(m.dupWith)}.&lt;/b&gt; Both contain ${esc(m.generic)}. Taking both may double the dose.&lt;div class=&quot;row&quot;&gt;&lt;button class=&quot;p&quot; data-act=&quot;dup&quot; data-i=&quot;${i}&quot;&gt;Keep both&lt;/button&gt;&lt;button data-act=&quot;rm&quot; data-i=&quot;${i}&quot;&gt;Remove this one&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;`;
+  if(st.phase===&#x27;review&#x27;&amp;&amp;!c.checked&amp;&amp;!extra)extra=`&lt;div class=&quot;row&quot; style=&quot;display:flex;margin-top:10px&quot;&gt;&lt;button class=&quot;chip&quot; data-act=&quot;chk&quot; data-i=&quot;${i}&quot;&gt;Mark as checked&lt;/button&gt;&lt;/div&gt;`;
+  return `&lt;div class=&quot;med ${cls}&quot; id=&quot;m${i}&quot;&gt;&lt;div class=&quot;med-h&quot;&gt;&lt;div&gt;&lt;div class=&quot;nm&quot;&gt;${esc(c.name)}${c.typing?&#x27;&lt;span class=&quot;caret&quot;&gt;&lt;/span&gt;&#x27;:&#x27;&#x27;}${c.strength?`&lt;span class=&quot;pill&quot;&gt;${esc(sName)}&lt;/span&gt;`:&#x27;&#x27;}&lt;/div&gt;&lt;div class=&quot;gen&quot;&gt;${c.gen?`Generic: ${esc(m.generic)} · ${esc(m.brands)}`:&#x27;&#x27;}&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;badge ${bc}&quot;&gt;${bt}&lt;/span&gt;&lt;/div&gt;
+  ${c.dose?`&lt;div class=&quot;dose1&quot;&gt;${dose.join(&#x27; – &#x27;)} · ${esc(m.days)}&lt;/div&gt;`:&#x27;&#x27;}
+  &lt;div class=&quot;slots&quot;&gt;${slots}&lt;/div&gt;&lt;div class=&quot;meta&quot;&gt;${c.meta?`&lt;span&gt;🍽 ${esc(m.inst)}&lt;/span&gt;&lt;span&gt;📦 ${esc(m.days)}&lt;/span&gt;&lt;span&gt;💊 ${esc(m.form)}&lt;/span&gt;`:&#x27;&#x27;}&lt;/div&gt;${extra}&lt;/div&gt;`;
+}
+function paint(){
+  if(!st)return;const l=$(&#x27;#list&#x27;);
+  st.cards.forEach((c,i)=&gt;{
+    if(c.removed){const e=$(&#x27;#m&#x27;+i);e&amp;&amp;e.remove();return}
+    const old=$(&#x27;#m&#x27;+i),vis=!st.onlyCheck||(c.flag&amp;&amp;!c.flagDone)||(c.dup&amp;&amp;!c.dupDone);
+    if(!vis){old&amp;&amp;old.remove();return}
+    const wrap=document.createElement(&#x27;div&#x27;);wrap.innerHTML=cardHtml(c,i);const n=wrap.firstElementChild;
+    if(old){n.style.animation=&#x27;none&#x27;;old.replaceWith(n)}else{l.insertBefore(n,[...l.children].find(x=&gt;+x.id.slice(1)&gt;i)||null)}
+  });
+  l.classList.toggle(&#x27;compact&#x27;,st.compact);
+}
+function render(){
+  if(!st)return;
+  const live=st.phase===&#x27;live&#x27;,o=open();
+  $(&#x27;#a-bar&#x27;).textContent=st.signed?&#x27;Signed off&#x27;:&#x27;Analysis&#x27;;
+  $(&#x27;#a-title&#x27;).textContent=st.signed?&#x27;Signed off&#x27;:live?&#x27;Reading prescription…&#x27;:o?`Check ${o} ${o===1?&#x27;item&#x27;:&#x27;items&#x27;}`:&#x27;Ready to sign off&#x27;;
+  $(&#x27;#thumb&#x27;).classList.toggle(&#x27;scan&#x27;,live);
+  say(st.sup);
+  const S=[[&#x27;Read&#x27;,1],[&#x27;Match&#x27;,2]],step=(n,l)=&gt;`&lt;span class=&quot;step ${st.stage&gt;n?&#x27;done&#x27;:st.stage===n?&#x27;run&#x27;:&#x27;&#x27;}&quot;&gt;${l}&lt;/span&gt;`;
+  $(&#x27;#strip&#x27;).innerHTML=step(1,&#x27;Read&#x27;)+&#x27;›&#x27;+step(2,&#x27;Match&#x27;)+&#x27;›&#x27;+`&lt;span class=&quot;par&quot;&gt;${step(3,&#x27;Generics&#x27;)}&lt;span class=&quot;step ${st.stage&gt;3?&#x27;done&#x27;:st.stage===3?&#x27;run&#x27;:&#x27;&#x27;}&quot;&gt;Safety&lt;/span&gt;&lt;/span&gt;`;
+  const n=clearUnchecked().length;
+  $(&#x27;#tools&#x27;).innerHTML=live?&#x27;&#x27;:
+    `${n&gt;=2&amp;&amp;!st.signed?`&lt;button class=&quot;chip go&quot; data-act=&quot;all&quot;&gt;Check all clear (${n})&lt;/button&gt;`:&#x27;&#x27;}
+     &lt;button class=&quot;chip ${st.onlyCheck?&#x27;on&#x27;:&#x27;&#x27;}&quot; data-act=&quot;only&quot;&gt;To check ${o}&lt;/button&gt;
+     &lt;button class=&quot;chip ${st.compact?&#x27;&#x27;:&#x27;on&#x27;}&quot; data-act=&quot;det&quot;&gt;Detailed&lt;/button&gt;&lt;button class=&quot;chip ${st.compact?&#x27;on&#x27;:&#x27;&#x27;}&quot; data-act=&quot;cmp&quot;&gt;Compact&lt;/button&gt;`;
+  const total=st.cards.filter(c=&gt;!c.removed).length;
+  $(&#x27;#sheet&#x27;).innerHTML=live?`&lt;button class=&quot;btn s&quot; id=&quot;stop&quot;&gt;Stop analysis&lt;/button&gt;`:
+    st.signed?`&lt;div class=&quot;line&quot; style=&quot;color:var(--green);font-weight:700&quot;&gt;✦ Signed off and verified&lt;/div&gt;&lt;div style=&quot;display:flex;gap:8px&quot;&gt;&lt;button class=&quot;btn s&quot; id=&quot;copy&quot;&gt;Copy list&lt;/button&gt;&lt;button class=&quot;btn p&quot; data-go=&quot;home&quot;&gt;Done&lt;/button&gt;&lt;/div&gt;`:
+    `&lt;div class=&quot;line&quot;&gt;${o?`${o} to check before sign-off`:`${st.cards.filter(c=&gt;!c.removed&amp;&amp;c.checked).length} of ${total} checked`}&lt;/div&gt;&lt;button class=&quot;btn p&quot; id=&quot;sign&quot; ${o||st.cards.some(c=&gt;!c.removed&amp;&amp;!c.checked)?&#x27;disabled&#x27;:&#x27;&#x27;}&gt;Sign off ${total} medicines&lt;/button&gt;`;
+  const stop=$(&#x27;#stop&#x27;);if(stop)stop.onclick=()=&gt;dialog(&#x27;Stop analysis?&#x27;,&#x27;Partial results will be discarded.&#x27;,&#x27;Stop&#x27;,()=&gt;go(&#x27;home&#x27;));
+  const sg=$(&#x27;#sign&#x27;);if(sg)sg.onclick=()=&gt;dialog(&#x27;Sign off this list?&#x27;,`You confirm all ${total} medicines were checked against the prescription.`,&#x27;Sign off&#x27;,signOff);
+  const cp=$(&#x27;#copy&#x27;);if(cp)cp.onclick=()=&gt;{navigator.clipboard&amp;&amp;navigator.clipboard.writeText(st.cards.filter(c=&gt;!c.removed).map(c=&gt;`${c.m.name} ${c.m.strength}`).join(&#x27;\n&#x27;));cp.textContent=&#x27;Copied&#x27;};
+  const list=$(&#x27;#list&#x27;);if(!list.children.length||live&amp;&amp;false)list.innerHTML=&#x27;&#x27;;
+  if(st.stage===0)list.innerHTML=&#x27;&#x27;;
+  paint();
+}
+function signOff(){
+  st.signed=true;st.phase=&#x27;review&#x27;;
+  const live=st.cards.filter(c=&gt;!c.removed);
+  render();
+}
+let snackT;
+function snack(t,fn){$(&#x27;#snack-t&#x27;).textContent=t;$(&#x27;#snack&#x27;).style.display=&#x27;flex&#x27;;$(&#x27;#snack-u&#x27;).onclick=()=&gt;{fn();$(&#x27;#snack&#x27;).style.display=&#x27;none&#x27;;render()};clearTimeout(snackT);snackT=setTimeout(()=&gt;$(&#x27;#snack&#x27;).style.display=&#x27;none&#x27;,6000)}
+$(&#x27;#list&#x27;).addEventListener(&#x27;click&#x27;,e=&gt;{
+  const b=e.target.closest(&#x27;[data-act]&#x27;);if(!b)return;const c=st.cards[+b.dataset.i],a=b.dataset.act;
+  if(a===&#x27;flag&#x27;){c.flagDone=c.checked=true;snack(&#x27;Strength confirmed&#x27;,()=&gt;{c.flagDone=c.checked=false})}
+  if(a===&#x27;alt&#x27;){c.edited=true;c.flagDone=c.checked=true;snack(&#x27;Strength changed&#x27;,()=&gt;{c.edited=c.flagDone=c.checked=false})}
+  if(a===&#x27;dup&#x27;){const o=st.cards.find(x=&gt;x!==c&amp;&amp;x.m.name===c.m.dupWith);c.dupDone=c.checked=true;if(o)o.dupDone=o.checked=true;snack(&#x27;Both medicines kept&#x27;,()=&gt;{c.dupDone=c.checked=false;if(o)o.dupDone=o.checked=false})}
+  if(a===&#x27;rm&#x27;){c.removed=true;const o=st.cards.find(x=&gt;x.m.name===c.m.dupWith);if(o)o.dupDone=o.dup=false;snack(&#x27;Medicine removed&#x27;,()=&gt;{c.removed=false;if(o)o.dup=true})}
+  if(a===&#x27;chk&#x27;){c.checked=true;snack(&#x27;Marked as checked&#x27;,()=&gt;{c.checked=false})}
+  if(a===&#x27;src&#x27;){const t=$(&#x27;#thumb&#x27;);t.style.transform=&#x27;scale(1.15)&#x27;;setTimeout(()=&gt;t.style.transform=&#x27;&#x27;,900);$(&#x27;#a-scroll&#x27;).scrollTo({top:0,behavior:&#x27;smooth&#x27;})}
+  render();
+});
+$(&#x27;#tools&#x27;).addEventListener(&#x27;click&#x27;,e=&gt;{
+  const b=e.target.closest(&#x27;[data-act]&#x27;);if(!b)return;const a=b.dataset.act;
+  if(a===&#x27;all&#x27;){const t=clearUnchecked();t.forEach(c=&gt;c.checked=true);snack(`${t.length} medicines checked`,()=&gt;t.forEach(c=&gt;c.checked=false))}
+  if(a===&#x27;only&#x27;)st.onlyCheck=!st.onlyCheck;if(a===&#x27;cmp&#x27;)st.compact=true;if(a===&#x27;det&#x27;)st.compact=false;
+  render();
+});
+
+/* ---------- settings ---------- */
+const S={theme:&#x27;system&#x27;,strategy:0,provider:0,showKey:false,mcp:false,open:-1,menu:&#x27;&#x27;};
+const STRATS=[[&#x27;Hybrid fallback&#x27;,&#x27;Cloud first, on-device as backup&#x27;,&#x27;hybridfallback&#x27;],[&#x27;On-device first&#x27;,&#x27;Local model first, cloud if needed&#x27;,&#x27;ondevicefirst&#x27;],[&#x27;On-device only&#x27;,&#x27;Nothing leaves the phone&#x27;,&#x27;ondeviceonly&#x27;],[&#x27;Cloud only&#x27;,&#x27;Always use cloud models&#x27;,&#x27;cloudonly&#x27;]];
+const PROVS=[&#x27;Gemini&#x27;,&#x27;OpenAI&#x27;,&#x27;Claude&#x27;,&#x27;Groq&#x27;,&#x27;Custom endpoint&#x27;],PICON=[&#x27;sparkle&#x27;,&#x27;openai&#x27;,&#x27;claude&#x27;,&#x27;lightning&#x27;,&#x27;customurl&#x27;],AGM=[[&#x27;Gemini&#x27;,&#x27;gemini-2.0-flash&#x27;],[&#x27;Gemini&#x27;,&#x27;gemini-2.0-flash&#x27;],[&#x27;Gemini&#x27;,&#x27;gemini-1.5-pro&#x27;],[&#x27;Groq&#x27;,&#x27;llama-3.2-90b-vision-instruct&#x27;],[&#x27;OpenAI&#x27;,&#x27;gpt-4o-mini&#x27;]];
+const AICON=[&#x27;supervisoragent&#x27;,&#x27;visionocragent&#x27;,&#x27;medicalparseragent&#x27;,&#x27;genericsubstituteagent&#x27;,&#x27;safetyauditoragent&#x27;];
+function applyTheme(){const dark=S.theme===&#x27;dark&#x27;||(S.theme===&#x27;system&#x27;&amp;&amp;matchMedia(&#x27;(prefers-color-scheme:dark)&#x27;).matches);document.documentElement.dataset.theme=dark?&#x27;dark&#x27;:&#x27;light&#x27;}
+function renderSettings(){
+  const keyOk=true;
+  $(&#x27;#s-body&#x27;).innerHTML=`
+  &lt;div class=&quot;status-card ok&quot;&gt;&lt;span style=&quot;font-size:22px&quot;&gt;✓&lt;/span&gt;&lt;div&gt;&lt;b&gt;Ready to scan&lt;/b&gt;&lt;span&gt;Gemini connected · all 5 agents have a model&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;
+  &lt;div class=&quot;sec&quot;&gt;&lt;h4&gt;${ic(&#x27;systemtheme&#x27;)}Appearance&lt;/h4&gt;&lt;div class=&quot;card&quot; style=&quot;padding:4px&quot;&gt;&lt;div class=&quot;seg&quot;&gt;${[[&#x27;system&#x27;,&#x27;System&#x27;,&#x27;systemtheme&#x27;],[&#x27;light&#x27;,&#x27;Light&#x27;,&#x27;lighttheme&#x27;],[&#x27;dark&#x27;,&#x27;Dark&#x27;,&#x27;darktheme&#x27;]].map(([k,l,i])=&gt;`&lt;button class=&quot;${S.theme===k?&#x27;on&#x27;:&#x27;&#x27;}&quot; data-theme=&quot;${k}&quot;&gt;${ic(i)}${l}&lt;/button&gt;`).join(&#x27;&#x27;)}&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+  &lt;div class=&quot;sec&quot;&gt;&lt;h4&gt;${ic(&#x27;ondevicestrategy&#x27;)}On-device strategy&lt;/h4&gt;&lt;div class=&quot;card&quot;&gt;&lt;button class=&quot;pick&quot; data-menu=&quot;strat&quot;&gt;&lt;span class=&quot;l&quot;&gt;${ic(STRATS[S.strategy][2])}&lt;span&gt;${STRATS[S.strategy][0]}&lt;small&gt;${STRATS[S.strategy][1]}&lt;/small&gt;&lt;/span&gt;&lt;/span&gt;▾&lt;/button&gt;
+    &lt;div class=&quot;menu ${S.menu===&#x27;strat&#x27;?&#x27;on&#x27;:&#x27;&#x27;}&quot;&gt;${STRATS.map((s,i)=&gt;`&lt;button class=&quot;${i===S.strategy?&#x27;sel&#x27;:&#x27;&#x27;}&quot; data-strat=&quot;${i}&quot;&gt;${ic(s[2])}${s[0]}&lt;/button&gt;`).join(&#x27;&#x27;)}&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+  &lt;div class=&quot;sec&quot;&gt;&lt;h4&gt;${ic(&#x27;providersettings&#x27;)}Provider&lt;/h4&gt;&lt;div class=&quot;card&quot;&gt;&lt;button class=&quot;pick&quot; data-menu=&quot;prov&quot;&gt;&lt;span class=&quot;l&quot;&gt;${ic(PICON[S.provider])}&lt;span&gt;${PROVS[S.provider]}&lt;small&gt;${S.provider===4?&#x27;Ollama, vLLM or any OpenAI-compatible URL&#x27;:&#x27;42 models available&#x27;}&lt;/small&gt;&lt;/span&gt;&lt;/span&gt;▾&lt;/button&gt;
+    &lt;div class=&quot;menu ${S.menu===&#x27;prov&#x27;?&#x27;on&#x27;:&#x27;&#x27;}&quot;&gt;${PROVS.map((s,i)=&gt;`&lt;button class=&quot;${i===S.provider?&#x27;sel&#x27;:&#x27;&#x27;}&quot; data-prov=&quot;${i}&quot;&gt;${ic(PICON[i])}${s}&lt;/button&gt;`).join(&#x27;&#x27;)}&lt;/div&gt;
+    ${S.provider===4?&#x27;&#x27;:`&lt;div class=&quot;field&quot;&gt;&lt;input type=&quot;${S.showKey?&#x27;text&#x27;:&#x27;password&#x27;}&quot; value=&quot;demo-key-0000-not-real&quot; readonly&gt;&lt;button data-showkey aria-label=&quot;Show or hide key&quot;&gt;${ic(S.showKey?&#x27;eyehide&#x27;:&#x27;eyeshow&#x27;)}&lt;/button&gt;&lt;/div&gt;&lt;div class=&quot;okline&quot;&gt;● API key saved&lt;/div&gt;`}&lt;/div&gt;&lt;/div&gt;
+  &lt;div class=&quot;sec&quot;&gt;&lt;h4&gt;${ic(&#x27;apikey&#x27;)}Per-agent assignments&lt;/h4&gt;${AGENTS.map((a,i)=&gt;{const o=S.open===i,prob=i===3;return `&lt;div class=&quot;agentc ${o?&#x27;open&#x27;:&#x27;&#x27;}&quot;&gt;&lt;button class=&quot;hd2&quot; data-agent=&quot;${i}&quot;&gt;&lt;span class=&quot;bdg&quot;&gt;${ic(AICON[i])}&lt;/span&gt;&lt;span class=&quot;grow&quot;&gt;&lt;b&gt;${a[1]}&lt;/b&gt;&lt;small class=&quot;${prob?&#x27;er&#x27;:&#x27;&#x27;}&quot;&gt;${prob?&#x27;⚠ &#x27;:&#x27;&#x27;}${prob?&#x27;Groq · Configure a key to load models&#x27;:AGM[i][0]+&#x27; · &#x27;+AGM[i][1]}&lt;/small&gt;&lt;/span&gt;&lt;span class=&quot;chev&quot; style=&quot;transform:rotate(${o?180:0}deg)&quot;&gt;▾&lt;/span&gt;&lt;/button&gt;${o?`&lt;div class=&quot;agbody&quot;&gt;&lt;p&gt;${a[2]}&lt;/p&gt;&lt;div class=&quot;pk&quot;&gt;&lt;small&gt;Provider&lt;/small&gt;${AGM[i][0]}&lt;/div&gt;&lt;div class=&quot;pk ${prob?&#x27;bad&#x27;:&#x27;&#x27;}&quot;&gt;&lt;small&gt;Model&lt;/small&gt;${prob?&#x27;Configure a key to load models&#x27;:AGM[i][1]}&lt;/div&gt;&lt;/div&gt;`:&#x27;&#x27;}&lt;/div&gt;`}).join(&#x27;&#x27;)}&lt;/div&gt;
+  &lt;div class=&quot;sec&quot;&gt;&lt;h4&gt;${ic(&#x27;mcpserver&#x27;)}MCP server&lt;/h4&gt;&lt;div class=&quot;card&quot; style=&quot;padding:0&quot;&gt;&lt;button class=&quot;mrow&quot; data-mcp&gt;&lt;span class=&quot;bdg&quot;&gt;${ic(&#x27;mcpendpoint&#x27;)}&lt;/span&gt;&lt;span class=&quot;grow&quot;&gt;&lt;b&gt;MCP endpoint&lt;/b&gt;&lt;small style=&quot;${S.mcp?&#x27;color:var(--green);font-weight:600&#x27;:&#x27;&#x27;}&quot;&gt;${S.mcp?&#x27;Server running at localhost:8080/lipirx/mcp&#x27;:&#x27;Lets other tools call the analysis pipeline.&#x27;}&lt;/small&gt;&lt;/span&gt;&lt;span class=&quot;sw ${S.mcp?&#x27;on&#x27;:&#x27;&#x27;}&quot;&gt;&lt;/span&gt;&lt;/button&gt;&lt;div class=&quot;dvd&quot;&gt;&lt;/div&gt;&lt;button class=&quot;mrow&quot;&gt;&lt;span class=&quot;bdg&quot;&gt;${ic(&#x27;providersettings&#x27;)}&lt;/span&gt;&lt;span class=&quot;grow&quot;&gt;&lt;b&gt;View telemetry&lt;/b&gt;&lt;/span&gt;&lt;span class=&quot;chev&quot;&gt;›&lt;/span&gt;&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;
+  &lt;div class=&quot;sec&quot;&gt;&lt;h4&gt;About&lt;/h4&gt;&lt;div class=&quot;card&quot; style=&quot;padding:0&quot;&gt;&lt;div class=&quot;abt&quot;&gt;&lt;div&gt;&lt;b style=&quot;font-size:16px;font-weight:800&quot;&gt;LipiRx&lt;/b&gt;&lt;small style=&quot;display:block;color:var(--muted);font-size:12.5px&quot;&gt;Version 0.6.7&lt;/small&gt;&lt;/div&gt;&lt;button class=&quot;sbtn&quot; data-upd=&quot;check&quot; ${U===&#x27;checking&#x27;||U===&#x27;downloading&#x27;?&#x27;disabled&#x27;:&#x27;&#x27;}&gt;↻ Check for updates&lt;/button&gt;&lt;/div&gt;${U!==&#x27;idle&#x27;?`&lt;div class=&quot;dvd&quot;&gt;&lt;/div&gt;${updHtml()}`:&#x27;&#x27;}&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;height:20px&quot;&gt;&lt;/div&gt;`;
+}
+
+let U=&#x27;idle&#x27;,DL=0,UT=null;
+function updHero(){
+  if(U===&#x27;checking&#x27;)return &#x27;&lt;div class=&quot;uh&quot;&gt;&lt;span class=&quot;spn&quot;&gt;↻&lt;/span&gt;&lt;/div&gt;&#x27;;
+  if(U===&#x27;uptodate&#x27;)return &#x27;&lt;div class=&quot;uh&quot;&gt;✓&lt;/div&gt;&#x27;;
+  if(U===&#x27;available&#x27;)return &#x27;&lt;div class=&quot;uh&quot;&gt;✦&lt;/div&gt;&#x27;;
+  if(U===&#x27;ready&#x27;)return &#x27;&lt;div class=&quot;uh&quot;&gt;▣&lt;/div&gt;&#x27;;
+  const c=2*Math.PI*28;return `&lt;div class=&quot;uh&quot;&gt;↓&lt;svg viewBox=&quot;0 0 62 62&quot;&gt;&lt;circle cx=&quot;31&quot; cy=&quot;31&quot; r=&quot;28&quot; fill=&quot;none&quot; stroke=&quot;var(--border)&quot; stroke-width=&quot;3&quot;/&gt;&lt;circle cx=&quot;31&quot; cy=&quot;31&quot; r=&quot;28&quot; fill=&quot;none&quot; stroke=&quot;var(--primary)&quot; stroke-width=&quot;3&quot; stroke-linecap=&quot;round&quot; stroke-dasharray=&quot;${c}&quot; stroke-dashoffset=&quot;${c*(1-DL/38.4)}&quot;/&gt;&lt;/svg&gt;&lt;/div&gt;`;
+}
+function updHtml(){
+  let h=updHero();
+  if(U===&#x27;checking&#x27;)h+=&#x27;&lt;div class=&quot;uht&quot;&gt;Checking for updates…&lt;/div&gt;&#x27;;
+  if(U===&#x27;uptodate&#x27;)h+=&quot;&lt;div class=\&quot;uht\&quot;&gt;You&#x27;re on the latest version (0.6.7)&lt;/div&gt;&quot;;
+  if(U===&#x27;available&#x27;)h+=&#x27;&lt;div class=&quot;uht&quot;&gt;Version 0.6.8 is available&lt;/div&gt;&lt;div class=&quot;vchg&quot;&gt;0.6.7  →  0.6.8&lt;/div&gt;&lt;div class=&quot;ubt&quot;&gt;Update now to get the latest improvements and fixes.&lt;/div&gt;&lt;div class=&quot;rnotes&quot;&gt;&lt;b&gt;What\&#x27;s new&lt;/b&gt;&lt;ul&gt;&lt;li&gt;Faster medicine matching&lt;/li&gt;&lt;li&gt;Check all clear in the review step&lt;/li&gt;&lt;li&gt;Better dose reading on handwritten pages&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;button class=&quot;pbtn2&quot; data-upd=&quot;go&quot;&gt;Update now&lt;/button&gt;&#x27;;
+  if(U===&#x27;downloading&#x27;)h=`&lt;div style=&quot;font-size:13px;color:var(--muted)&quot;&gt;${DL.toFixed(1)} MB / 38.4 MB&lt;/div&gt;`+updHero()+&#x27;&lt;div class=&quot;uht&quot;&gt;Downloading update…&lt;/div&gt;&lt;div class=&quot;ubt&quot; style=&quot;font-size:12px&quot;&gt;Keep the app open until the download finishes.&lt;/div&gt;&#x27;;
+  if(U===&#x27;ready&#x27;)h+=&#x27;&lt;div class=&quot;uht&quot;&gt;Update ready to install&lt;/div&gt;&lt;div class=&quot;ubt&quot;&gt;Version 0.6.8 has been downloaded.&lt;/div&gt;&lt;button class=&quot;pbtn2&quot; data-upd=&quot;install&quot;&gt;Install now&lt;/button&gt;&#x27;;
+  return `&lt;div class=&quot;ucon&quot;&gt;${h}&lt;/div&gt;`;
+}
+function setU(x){U=x;renderSettings();const sb=$(&#x27;#s-body&#x27;);if(x===&#x27;checking&#x27;||x===&#x27;available&#x27;)sb.scrollTop=sb.scrollHeight}
+document.addEventListener(&#x27;click&#x27;,e=&gt;{
+  const b=e.target.closest(&#x27;[data-upd]&#x27;);if(!b)return;const a=b.dataset.upd;
+  if(a===&#x27;check&#x27;){setU(&#x27;checking&#x27;);clearTimeout(UT);UT=setTimeout(()=&gt;setU(&#x27;available&#x27;),1400)}
+  if(a===&#x27;go&#x27;){setU(&#x27;downloading&#x27;);DL=0;clearInterval(UT);UT=setInterval(()=&gt;{DL=Math.min(38.4,DL+1.6);renderSettings();if(DL&gt;=38.4){clearInterval(UT);setTimeout(()=&gt;setU(&#x27;ready&#x27;),400)}},280)}
+  if(a===&#x27;install&#x27;)setU(&#x27;idle&#x27;);
+});
+$(&#x27;#s-body&#x27;).addEventListener(&#x27;click&#x27;,e=&gt;{
+  const t=e.target.closest(&#x27;button&#x27;);if(!t)return;const d=t.dataset;
+  if(d.theme){S.theme=d.theme;applyTheme()}
+  if(&#x27;menu&#x27; in d)S.menu=S.menu===d.menu?&#x27;&#x27;:d.menu;
+  if(&#x27;strat&#x27; in d){S.strategy=+d.strat;S.menu=&#x27;&#x27;}
+  if(&#x27;prov&#x27; in d){S.provider=+d.prov;S.menu=&#x27;&#x27;}
+  if(&#x27;showkey&#x27; in d)S.showKey=!S.showKey;
+  if(&#x27;agent&#x27; in d)S.open=S.open===+d.agent?-1:+d.agent;
+  if(&#x27;mcp&#x27; in d)S.mcp=!S.mcp;
+  renderSettings();
+});
+matchMedia(&#x27;(prefers-color-scheme:dark)&#x27;).addEventListener(&#x27;change&#x27;,applyTheme);
+window.demo={go:function(k,fast){FAST=!!fast;go(k)},theme:function(t){S.theme=t;applyTheme()}};applyTheme();go(&#x27;home&#x27;);
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe></div></div>
+        <div class="themes" role="group" aria-label="Demo theme"><button class="on" data-t="light">Light</button><button data-t="dark">Dark</button></div>
+        <p class="demo-note">Interactive demo. Tap inside the phone. All data is invented and it is not a medical device.</p>
+      </div>
     </div>
     <div class="flow">
       <div><b>1. Scan</b><span>Photograph the prescription or pick one from the gallery.</span></div>
@@ -353,6 +841,26 @@ function tabs(L,D,data){var l=$(L),d=$(D);function show(k){[].forEach.call(l.chi
  d.innerHTML='';var h=document.createElement('h3');h.textContent=x[0];var p=document.createElement('p');p.textContent=x[2];var c=document.createElement('div');c.className='chips';x[3].forEach(function(t){var e=document.createElement('span');e.textContent=t;c.appendChild(e)});d.append(h,p,c)}
  data.forEach(function(x,k){var b=document.createElement('button');b.type='button';b.innerHTML='<i>'+String(k+1).padStart(2,'0')+'</i><span><b></b><small></small></span>';b.querySelector('b').textContent=x[0];b.querySelector('small').textContent=x[1];b.onclick=function(){show(k)};l.appendChild(b)});show(0)}
 tabs('#archL','#archD',AR);tabs('#jrL','#jrD',JR);
+// LipiRx interactive demo (replica app in an iframe)
+(function(){
+var fr=$('#lxFrame');if(!fr)return;
+var plan=[['home',4600],['analysis',17000],['settings',6500]];
+var say2=[[[0,'Pick a photo or take one']],[[0,'Supervisor agent is planning the run'],[3000,'Agents are filling in the medicine list'],[10000,'Flagged: strength unclear, duplicate found'],[14000,'Pharmacist reviews, then signs off']],[[0,'Per-agent models, cloud or on-device, MCP server']]];
+var stp=document.querySelectorAll('.stp'),box=$('#steps'),cur=0,man=false,tm,nt=[],ready=false,th='light';
+function demo(){try{return fr.contentWindow.demo}catch(e){return null}}
+function go(i){cur=i;stp.forEach(function(b,k){b.classList.toggle('on',k===i)});stp[i].style.setProperty('--dur',plan[i][1]+'ms');
+ nt.forEach(clearTimeout);nt=[];say2[i].forEach(function(p){nt.push(setTimeout(function(){$('#lxNow').textContent=p[1]},p[0]))});
+ var d=demo();if(d)d.go(plan[i][0],false)}
+function next(){go((cur+1)%3);tm=setTimeout(next,plan[cur][1])}
+function stop(){man=true;clearTimeout(tm);box.classList.add('man')}
+stp.forEach(function(b){b.addEventListener('click',function(){stop();go(+b.dataset.i)})});
+document.querySelectorAll('.themes button').forEach(function(b){b.onclick=function(){document.querySelectorAll('.themes button').forEach(function(x){x.classList.toggle('on',x===b)});th=b.dataset.t;$('#ph').dataset.th=th;var d=demo();if(d)d.theme(th)}});
+fr.addEventListener('load',function(){ready=true;var d=demo();if(d){d.theme(th);d.go(plan[cur][0],true)}
+ try{fr.contentWindow.addEventListener('pointerdown',stop,true)}catch(e){}});
+go(0);
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){var started=false;new IntersectionObserver(function(es){if(es[0].isIntersecting&&!started&&!man){started=true;tm=setTimeout(next,plan[0][1])}},{threshold:.4}).observe($('#show'))}
+})();
+
 // scroll spy
 var links=$$('.rail nav a'),secs=links.map(function(l){return $(l.getAttribute('href'))});
 function spy(){var b=0;secs.forEach(function(s,k){if(s.getBoundingClientRect().top<=innerHeight*.35)b=k});if(innerHeight+scrollY>=document.documentElement.scrollHeight-6)b=links.length-1;
