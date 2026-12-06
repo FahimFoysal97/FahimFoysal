@@ -118,6 +118,13 @@ main{display:grid;gap:24px;min-width:0}
 .edu h3{color:var(--gold);font-size:20px;margin-bottom:10px}.edu ul{padding:0 0 0 18px;margin:0}.edu li{color:var(--dim);font-size:14.5px;margin:0 0 8px}.edu li::marker{color:var(--gold)}.edu p{color:var(--dim);font-size:14.5px}
 .pl{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.pl a{padding:5px 12px;border-radius:999px;border:1px solid var(--ln2);font-size:13px}.pl a::after{content:" \2197";color:var(--gold)}.pl a:hover{border-color:var(--gold)}
 
+.ex{display:grid;grid-template-columns:1fr 1fr;gap:16px}.xc{padding:22px;border-radius:20px;background:rgba(3,18,12,.5);border:1px solid var(--ln2);min-width:0}
+.xh{font:600 12px var(--sans);letter-spacing:.8px;color:var(--gold);margin-bottom:12px}.xl{display:grid;gap:6px}
+.xl button{display:flex;gap:12px;align-items:center;text-align:left;padding:11px 14px;border-radius:14px;border:1px solid transparent;background:none;color:var(--tx);font:inherit;cursor:pointer;transition:background .2s}
+.xl button:hover{background:rgba(255,255,255,.04)}.xl button.on{background:rgba(242,200,121,.12);border-color:rgba(242,200,121,.35)}
+.xl i{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font:600 11px var(--sans);font-style:normal;background:rgba(111,224,166,.14);color:var(--mint)}.xl .on i{background:var(--gold);color:#2c1d00}
+.xl b{display:block;font-weight:600;font-size:15px}.xl small{display:block;color:var(--dim);font-size:12.5px;line-height:1.4}
+.xd{margin-top:14px;padding:18px;border-radius:16px;background:rgba(3,18,12,.55);border:1px solid var(--ln2)}.xd h3{font-size:19px;margin-bottom:6px}.xd p{color:var(--dim);font-size:14.5px}.xd .chips{margin-top:12px}
 /* Contact */
 .contact{background:radial-gradient(600px 320px at 90% 0%,rgba(242,200,121,.16),transparent 62%),radial-gradient(500px 340px at 0% 100%,rgba(111,224,166,.14),transparent 62%),linear-gradient(135deg,#0f4a31,#062016);border-color:rgba(242,200,121,.3);border-radius:32px}
 .contact h2{font-size:clamp(32px,4.6vw,50px)}
@@ -129,7 +136,7 @@ main{display:grid;gap:24px;min-width:0}
 footer{text-align:center;color:#7fa896;font-size:14px;padding:6px 0 18px}
 
 /* Responsive */
-@media(max-width:1080px){.intro,.feat{grid-template-columns:1fr}.stats{grid-template-rows:none;grid-template-columns:repeat(3,1fr)}.stat{flex-direction:column;align-items:flex-start;gap:6px}.pg{grid-template-columns:1fr 1fr}.edu{grid-template-columns:1fr}}
+@media(max-width:1080px){.ex{grid-template-columns:1fr}.intro,.feat{grid-template-columns:1fr}.stats{grid-template-rows:none;grid-template-columns:repeat(3,1fr)}.stat{flex-direction:column;align-items:flex-start;gap:6px}.pg{grid-template-columns:1fr 1fr}.edu{grid-template-columns:1fr}}
 @media(max-width:900px){
 .app{grid-template-columns:minmax(0,1fr);padding-top:12px}
 .rail{position:static;height:auto;padding:20px;border-radius:24px}
@@ -150,7 +157,7 @@ footer{text-align:center;color:#7fa896;font-size:14px;padding:6px 0 18px}
   </div>
   <div class="open"><i></i><span>Open to mobile roles and team lead positions</span></div>
   <nav aria-label="Sections">
-    <a href="#home">Home</a><a href="#lipirx">LipiRx</a><a href="#work">Experience</a><a href="#ai">Agentic AI</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    <a href="#home">Home</a><a href="#lipirx">LipiRx</a><a href="#work">Experience</a><a href="#ai">Agentic AI</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#explore">How I build</a><a href="#contact">Contact</a>
   </nav>
   <div class="foot">
     <a class="btn pri" href="#contact">Hire me</a>
@@ -181,18 +188,19 @@ footer{text-align:center;color:#7fa896;font-size:14px;padding:6px 0 18px}
     <div class="feat">
       <div>
         <p class="lead">A research and learning project to explore Kotlin Multiplatform, multi-agent AI, on-device models and the Model Context Protocol. Designed for retail pharmacies in Bangladesh: point the camera at a prescription and it fills in the details.</p>
-        <div class="chips"><span>Kotlin Multiplatform</span><span>Compose Multiplatform</span><span>JetBrains Koog</span><span>Multi-agent AI</span><span>On-device AI</span><span>MCP server</span><span>Gemini</span><span>Claude</span><span>OpenAI</span><span>Groq</span><span>Ollama</span></div>
+        <div class="chips"><span>Kotlin Multiplatform</span><span>Compose Multiplatform</span><span>JetBrains Koog</span><span>Multi-agent AI</span><span>On-device AI</span><span>MCP server</span><span>Gemini</span><span>Claude</span><span>OpenAI</span><span>Groq</span><span>Ollama</span><span>Google LiteRT-LM</span><span>ML Kit</span><span>Room 3</span><span>Navigation 3</span><span>StateFlow</span></div>
         <div class="btns"><a class="btn pri" href="https://github.com/FahimFoysal97/LipiRx">View on GitHub</a><a class="btn" href="https://github.com/FahimFoysal97/LipiRx/releases">Releases</a></div>
-        <p class="note">Not a medical device. A pharmacist must verify every result.</p>
+        <p class="note">Research project, v0.6.7. Not a medical device. A pharmacist must verify every result.</p>
       </div>
       <ul>
         <li><b>Supervisor-driven agents.</b> A manager agent on JetBrains Koog picks the next worker: handwriting OCR, entity parsing, generic lookup, safety audit.</li>
         <li><b>Per-agent model choice.</b> Each agent gets its own primary and fallback: Gemini, OpenAI, Claude, Groq or any OpenAI-compatible endpoint such as Ollama.</li>
         <li><b>Cloud or on-device.</b> Small models on the phone with LiteRT-LM (NPU, GPU, then CPU) and ML Kit pre-OCR.</li>
         <li><b>Guardrails.</b> Capped turns and retries, JSON self-healing, prompt-injection isolation, no invented dosages.</li>
-        <li><b>Pharmacist review.</b> Unclear doses and safety flags pause the flow for sign-off, with duplicate-ingredient detection and undo.</li>
+        <li><b>Brand, generic and schedule.</b> Finds each medicine, its active ingredient, the local dosing notation, the tablet quantity and similar Bangladeshi brands.</li>
+        <li><b>Pharmacist review.</b> Unclear doses and safety flags pause the flow for sign-off, with duplicate-ingredient detection, undo and pinch-to-zoom on the original photo.</li>
         <li><b>Embedded MCP server.</b> Exposes scan history and agent tools over JSON-RPC to a POS desktop, Claude Desktop or a script.</li>
-        <li><b>Telemetry, evals and self-update.</b> Agent turns traced to Room, an on-device benchmark, and SHA-256 verified updates from GitHub Releases.</li>
+        <li><b>Telemetry, evals and self-update.</b> Every agent turn is traced to a Room database and shown in a dashboard. Also an on-device benchmark that scores accuracy against golden prescriptions, and SHA-256 verified updates from GitHub Releases.</li>
         <li><b>Privacy.</b> Cloud mode sends the image to your chosen provider. On-device only mode makes no external network calls.</li>
       </ul>
     </div>
@@ -261,9 +269,9 @@ footer{text-align:center;color:#7fa896;font-size:14px;padding:6px 0 18px}
     <h2>Skills</h2>
     <p class="lead">Mobile development is my core: Android and iOS with Flutter and Kotlin Multiplatform, plus native Android with Kotlin. I also build agentic AI automation.</p>
     <div class="sk">
-      <div><h3>Mobile: Android and iOS</h3><div class="chips"><span>Flutter</span><span>Dart</span><span>Kotlin Multiplatform</span><span>Kotlin</span><span>Jetpack Compose</span><span>Compose Multiplatform</span><span>Android</span><span>iOS</span><span>Java</span></div><p>Used in AI Traveler Diary, CWASA, Sharjah PoC, JSDE Wallet, Pocketalk and LipiRx.</p></div>
-      <div><h3>Architecture and data</h3><div class="chips"><span>MVVM</span><span>Clean Architecture</span><span>Hilt</span><span>Koin</span><span>Retrofit</span><span>Ktor</span><span>Room</span><span>SQLite</span><span>MySQL</span><span>Firebase</span><span>WebRTC</span><span>BLoC</span><span>Riverpod</span></div><p>Used in CWASA, Sharjah PoC, JSDE Wallet and AI Traveler Diary.</p></div>
-      <div><h3>AI and automation</h3><div class="chips"><span>LLM tool calling and agents</span><span>JetBrains Koog</span><span>MCP</span><span>LiteRT-LM</span><span>n8n</span><span>Gemini API</span><span>Ollama</span><span>Whisper</span><span>FastAPI</span><span>Telegram Bot API</span><span>Python</span></div><p>Used in Jarvis, Job Application Assistant and LipiRx.</p></div>
+      <div><h3>Mobile: Android and iOS</h3><div class="chips"><span>Flutter</span><span>Dart</span><span>Kotlin Multiplatform</span><span>Kotlin</span><span>Jetpack Compose</span><span>Compose Multiplatform</span><span>Navigation 3</span><span>StateFlow</span><span>Android</span><span>iOS</span><span>Java</span></div><p>Used in AI Traveler Diary, CWASA, Sharjah PoC, JSDE Wallet, Pocketalk and LipiRx.</p></div>
+      <div><h3>Architecture and data</h3><div class="chips"><span>MVVM</span><span>Clean Architecture</span><span>Hilt</span><span>Koin</span><span>Retrofit</span><span>Ktor</span><span>Room 3</span><span>SQLite</span><span>MySQL</span><span>Firebase</span><span>WebRTC</span><span>BLoC</span><span>Riverpod</span></div><p>Used in CWASA, Sharjah PoC, JSDE Wallet and AI Traveler Diary.</p></div>
+      <div><h3>AI and automation</h3><div class="chips"><span>LLM tool calling and agents</span><span>JetBrains Koog</span><span>MCP</span><span>LiteRT-LM</span><span>ML Kit</span><span>n8n</span><span>Gemini API</span><span>Ollama</span><span>Whisper</span><span>FastAPI</span><span>Telegram Bot API</span><span>Python</span></div><p>Used in Jarvis, Job Application Assistant and LipiRx.</p></div>
       <div><h3>Supporting skills</h3><div class="chips"><span>ReactJS</span><span>Mendix</span><span>Unity and Unreal Engine</span><span>TensorFlow</span><span>Swift (basic)</span></div><p>Used in AI Traveler Diary, the autonomous platform PoC, Training_4IR, Desa_VR and the Manipulated Image Detector.</p></div>
     </div>
   </section>
@@ -277,6 +285,15 @@ footer{text-align:center;color:#7fa896;font-size:14px;padding:6px 0 18px}
         <div class="pl"><a href="https://leetcode.com/fahimfoysal97/" target="_blank" rel="noopener">LeetCode</a><a href="https://www.hackerrank.com/profile/Fahim_Foysal" target="_blank" rel="noopener">HackerRank</a><a href="https://www.beecrowd.com.br/judge/en/profile/59519" target="_blank" rel="noopener">BeeCrowd</a></div></div>
       <div><h3>Training and courses</h3><ul><li>BJIT Academy: Android Development, Project Management, Japanese Business Culture, Business Finance and Communication, Workplace Etiquette</li><li>iOS development training</li><li>VR/AR with Unity and Unreal (basic)</li><li>Master Machine Learning for Data Science &amp; AI</li></ul>
         <div class="pl"><a href="https://learn.unity.com/u/64fef836edbc2a0407e3f640" target="_blank" rel="noopener">Unity Learn</a></div></div>
+    </div>
+  </section>
+
+  <section id="explore" class="card sec">
+    <h2>How I build</h2>
+    <p class="lead">A closer look at the layers and decisions behind my mobile work, and how my career has grown.</p>
+    <div class="ex">
+      <div class="xc"><div class="xh">LIPIRX ARCHITECTURE</div><div class="xl" id="archL"></div><div class="xd" id="archD" aria-live="polite"></div></div>
+      <div class="xc"><div class="xh">CAREER JOURNEY</div><div class="xl" id="jrL"></div><div class="xd" id="jrD" aria-live="polite"></div></div>
     </div>
   </section>
 
@@ -322,6 +339,20 @@ var m=cnt('m'),a=cnt('a'),mix=$('#mix');
 $('#mixSub').textContent=(m[1]+a[1])+' of '+jobs.length+' BJIT projects led by me. Select a bar to filter.';
 // show all projects
 var sa=$('#showAll'),mp=$('#moreProj');sa.onclick=function(){var o=mp.hasAttribute('hidden');o?mp.removeAttribute('hidden'):mp.setAttribute('hidden','');sa.setAttribute('aria-expanded',o);sa.textContent=o?'Show fewer projects':'Show all 7 projects'};
+// How I build
+var AR=[['Presentation','Compose · Navigation 3 · MVVM','Compose Multiplatform screens follow pure MVVM with immutable StateFlow UI state per feature, Navigation 3 for routing, and a live feed that shows what each agent is doing.',['Compose Multiplatform','Navigation 3','StateFlow']],
+['Domain','Supervisor agent · tools · use cases','A supervisor agent built on JetBrains Koog picks the next worker tool each turn, with turn caps, retries, JSON self-healing and a pharmacist approval gate. Use cases launch the pipeline.',['Koog supervisor','Worker agents','Pharmacist gate']],
+['Data','Room 3 · provider router','Room 3 KMP stores scan history and agent traces as Flow streams. A composite router tries the primary AI provider up to three times, then switches to its fallback.',['Room 3 KMP','Provider router','Fallback']],
+['Platform & AI','KMP · on-device AI · MCP','Kotlin Multiplatform shares the logic. On Android it adds ML Kit pre-OCR, LiteRT-LM on-device models, an embedded MCP server and launcher App Actions. Results remain subject to pharmacist review.',['KMP','LiteRT-LM','MCP','ML Kit']]];
+var JR=[['Software foundations','Computer Science · problem solving','Building a strong foundation in software engineering and problem solving.',['BSc in CSE','Problem solving','300+ problems']],
+['Android engineering','Kotlin · architecture · production apps','Growing into Android development with Kotlin, maintainable architecture, and production-focused implementation.',['Kotlin','Jetpack Compose','MVVM','Hilt']],
+['Technical leadership','Team lead · delivery · technical decisions','Taking ownership of technical decisions, collaboration, and delivery as a team lead.',['Team lead','Delivery','Technical decisions']],
+['Cross-platform exploration','Flutter · KMP · Compose · AI experiences','Building for Android and iOS from one codebase with Flutter and Kotlin Multiplatform, and exploring AI-enabled product experiences.',['Flutter','Kotlin Multiplatform','Compose','Multi-agent AI']],
+['Agentic AI automation','LLM agents · n8n · local models · approval','Building assistants that connect LLMs to real APIs and local actions, with allowlists, local-only control and human approval before anything is sent.',['n8n','Gemini','Ollama','FastAPI']]];
+function tabs(L,D,data){var l=$(L),d=$(D);function show(k){[].forEach.call(l.children,function(b,q){b.classList.toggle('on',q===k)});var x=data[k];
+ d.innerHTML='';var h=document.createElement('h3');h.textContent=x[0];var p=document.createElement('p');p.textContent=x[2];var c=document.createElement('div');c.className='chips';x[3].forEach(function(t){var e=document.createElement('span');e.textContent=t;c.appendChild(e)});d.append(h,p,c)}
+ data.forEach(function(x,k){var b=document.createElement('button');b.type='button';b.innerHTML='<i>'+String(k+1).padStart(2,'0')+'</i><span><b></b><small></small></span>';b.querySelector('b').textContent=x[0];b.querySelector('small').textContent=x[1];b.onclick=function(){show(k)};l.appendChild(b)});show(0)}
+tabs('#archL','#archD',AR);tabs('#jrL','#jrD',JR);
 // scroll spy
 var links=$$('.rail nav a'),secs=links.map(function(l){return $(l.getAttribute('href'))});
 function spy(){var b=0;secs.forEach(function(s,k){if(s.getBoundingClientRect().top<=innerHeight*.35)b=k});if(innerHeight+scrollY>=document.documentElement.scrollHeight-6)b=links.length-1;
