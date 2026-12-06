@@ -325,11 +325,11 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 .paper b{display:block;color:var(--primary);font-size:22px;font-family:Georgia,serif}
 .paper s{display:block;height:6px;border-radius:3px;background:#dfe8e6;margin:9px 0;text-decoration:none}
 .paper s:nth-of-type(2n){width:70%}
-.home-txt{padding:20px 24px 10px}.home-txt h1{font-size:28px;line-height:1.15;font-weight:800;margin:0 0 8px}
+.home-txt{padding:20px 24px 10px}.home-txt h1{font-size:30px;line-height:1.2;font-weight:800;margin:0 0 8px}
 .home-txt p{margin:0 0 10px;color:var(--muted);line-height:1.5;font-size:14.5px}
 .tip{font-size:12px;color:var(--muted);display:flex;gap:6px;align-items:center}
 .actions{padding:0 24px 14px;display:flex;flex-direction:column;gap:10px}
-.quiet{display:flex;gap:10px}.quiet button{flex:1;height:44px;font-weight:600;font-size:14px;border-radius:12px}
+.quiet{display:flex;gap:10px}.quiet button{flex:1;height:48px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:14px;border-radius:12px}
 /* analysis */
 .ah{padding:4px 16px 8px}
 .ah-top{display:flex;gap:12px;align-items:center}
@@ -429,8 +429,79 @@ code{background:var(--well);padding:2px 6px;border-radius:6px;font-size:12px}
 .vchg{background:var(--primary-c);color:var(--on-primary-c);font-size:12px;font-weight:700;padding:5px 12px;border-radius:99px}
 .rnotes{width:100%;text-align:left;background:var(--well);border:1px solid var(--border);border-radius:14px;padding:12px 14px;font-size:12.5px;line-height:1.5}.rnotes b{display:block;margin-bottom:4px}.rnotes ul{margin:0;padding-left:18px;color:var(--muted)}
 .pbtn2{height:48px;width:100%;border-radius:14px;background:var(--primary);color:var(--bg);font-weight:700;font-size:14px}
+
+/* real-app analysis */
+.hchip{display:flex;align-items:center;gap:6px;padding:8px 12px;border-radius:99px;border:1px solid var(--outline);font-size:13px;font-weight:700;color:var(--primary);background:var(--surface)}
+.ahc{margin:0 20px 14px;background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:14px}
+.ah-top{display:flex;gap:12px;align-items:center}
+.thumb{width:48px;height:60px;padding:7px 6px}.thumb s{height:3px;margin:4px 0}
+.ah-main{flex:1;display:flex;align-items:center;gap:8px;text-align:left;min-width:0;padding:4px 0;border-radius:10px}
+.ah-main b{display:block;font-size:15px;font-weight:700}.ah-main small{display:block;font-size:12px;color:var(--muted);margin-top:1px}
+.grow{flex:1;min-width:0}
+.pct{font-size:15px;font-weight:800;color:var(--primary)}
+.rp{display:inline-flex;align-items:center;gap:4px;padding:4px 9px;border-radius:99px;font-size:12px;font-weight:800;background:var(--primary-c);color:var(--on-primary-c)}.rp.w{background:var(--amber-c);color:var(--on-amber)}
+.chv{color:var(--muted);transition:transform .2s;font-size:18px}.chv.up{transform:rotate(180deg)}
+.pbar{display:none;margin-top:12px;height:6px;border-radius:99px;background:var(--well);overflow:hidden}.pbar.on{display:block}
+.pbar i{display:block;height:100%;width:0;background:var(--primary);border-radius:99px;transition:width .4s}
+.supl{display:none;margin-top:12px;background:var(--bg);border-radius:12px;padding:8px 10px;gap:10px}.supl.on{display:flex}
+.supl .sc{width:26px;height:26px;border-radius:50%;background:var(--primary);color:#fff;display:grid;place-items:center;flex:none}.supl .sc .ic{width:16px;height:16px}
+.supl b{font-size:12px;font-weight:700}.supl .tn{font-size:11px;font-weight:600;color:var(--muted);background:var(--well);border-radius:99px;padding:1px 7px;margin-left:6px}
+.supl p{margin:1px 0 0;font-size:12px;line-height:16px;color:var(--muted)}
+.supl .fd{display:flex;align-items:center;gap:6px;margin-top:4px;font-size:11.5px;font-weight:600;color:var(--primary);animation:pop .25s both}.supl .fd .ai{--s:14px}
+.strip{display:flex;align-items:flex-start;margin-top:12px;gap:0}
+.sn{width:56px;display:flex;flex-direction:column;align-items:center;gap:4px;flex:none}.sn small{font-size:10px;line-height:12px;font-weight:500;color:var(--ink);text-align:center}.sn small.wait{color:var(--muted);opacity:.6}.sn small.run{font-weight:700}
+.sn.top{padding-top:4px}
+.cn{flex:1;height:42px;position:relative;color:var(--border);margin-top:4px}.cn.ok{color:color-mix(in srgb,var(--primary) 55%,transparent)}
+.cn:before{content:&quot;&quot;;position:absolute;left:2px;right:3px;top:50%;height:2px;background:currentColor;border-radius:2px;margin-top:-1px}
+.cn:after{content:&quot;&quot;;position:absolute;right:3px;top:50%;width:7px;height:7px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:translateY(-50%) rotate(45deg);border-radius:1px}
+.bcol{display:flex;flex-direction:column;align-items:center}
+.brk{display:flex;align-items:flex-start;padding:4px;border-radius:14px;border:1px solid var(--border)}.brk.ok{border-color:color-mix(in srgb,var(--primary) 55%,transparent)}.brk.pr{border:1px dashed color-mix(in srgb,var(--primary) 60%,transparent)}
+.brk .lk{width:8px;height:2px;border-radius:99px;margin-top:21px;background:var(--border)}.brk.pr .lk,.brk.ok .lk{background:color-mix(in srgb,var(--primary) 60%,transparent)}
+.rt{font-size:10px;font-weight:600;color:var(--primary);margin-top:2px}
+.ai{--s:34px;width:var(--s);height:var(--s);border-radius:50%;display:grid;place-items:center;flex:none;position:relative;background:var(--primary-c);color:var(--primary)}
+.ai .ic{width:calc(var(--s)*.58);height:calc(var(--s)*.58)}
+.ai.wait{background:var(--well);color:var(--muted);opacity:.7}
+.ai.run:after{content:&quot;&quot;;position:absolute;inset:-3px;border-radius:50%;border:2px solid var(--primary);animation:ring 1s ease-in-out infinite alternate}
+@keyframes ring{from{opacity:.25;transform:scale(.92)}to{opacity:1;transform:scale(1.04)}}
+.ai.done .bd{display:grid}.ai .bd{display:none;position:absolute;right:-3px;bottom:-3px;width:14px;height:14px;border-radius:50%;background:var(--primary);color:#fff;place-items:center;font-size:9px;font-weight:900;line-height:1}
+.xp{display:none;margin-top:12px;border-top:1px solid var(--border);padding-top:10px;flex-direction:column;gap:10px}.xp.on{display:flex}
+.xr{display:flex;gap:10px;align-items:flex-start}.xr b{font-size:13px;font-weight:700;display:block}.xr small{font-size:12px;color:var(--muted);display:block;line-height:1.35}.xr small.rs{color:var(--primary);font-weight:600}
+.tools{display:flex;flex-direction:column;gap:12px;padding:0 20px;margin-bottom:12px}.tools:empty{display:none}
+.frow{display:flex;gap:8px;align-items:center}
+.fp{min-height:40px;padding:8px 14px;border-radius:99px;border:1px solid var(--outline);background:var(--surface);color:var(--muted);font-size:13px;font-weight:600;display:flex;align-items:center;gap:6px}
+.fp.on{background:color-mix(in srgb,var(--primary) 15%,transparent);border-color:var(--primary);color:var(--primary);font-weight:700}
+.fp.amb.on{background:color-mix(in srgb,var(--on-amber) 15%,transparent);border-color:var(--on-amber);color:var(--on-amber)}.fp.amb svg{color:var(--on-amber)}
+.ckall{height:48px!important;font-size:14px!important}
+.list{padding:0 20px 8px;gap:14px}
+.med{border-radius:22px;padding:14px}
+.mh{display:flex;gap:8px;align-items:flex-start;width:100%;text-align:left}
+.num{width:24px;height:24px;border-radius:50%;background:var(--primary-c);color:var(--on-primary-c);display:grid;place-items:center;font-size:12px;font-weight:800;flex:none;margin-top:1px}
+.nm{font-size:15px;font-weight:800;min-height:20px}.pill{font-size:11.5px;padding:1px 7px}
+.gen{font-size:12px;min-height:0;margin-top:2px}.gen:empty{display:none}
+.st{display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:99px;font-size:11px;font-weight:800;white-space:nowrap;flex:none}
+.st.w{background:var(--amber-c);color:var(--on-amber)}.st.k{background:var(--primary-c);color:var(--on-primary-c)}.st.n{background:var(--well);color:var(--muted)}
+.sc3{display:flex;gap:4px;flex:none}.sc3 .ai{--s:22px}
+.csum{font-size:12px;color:var(--muted);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cnote{font-size:12px;font-weight:600;color:var(--on-amber);margin-top:1px}
+.pend{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted);margin:10px 0 4px;animation:sh 1.2s ease-in-out infinite alternate}
+.pend i{height:8px;border-radius:99px;background:var(--well);flex:1}
+@keyframes sh{from{opacity:.55}to{opacity:1}}
+.ub{margin-top:10px;border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px;font-size:12.5px;line-height:17px;font-weight:700}
+.ub.a{background:var(--amber-c);color:var(--on-amber)}.ub.d{background:var(--well);color:var(--ink);font-weight:600}
+.ub .r{display:flex;gap:8px}.ub .r svg{flex:none}
+.acs{display:flex;flex-wrap:wrap;gap:6px}
+.ac{display:inline-flex;align-items:center;gap:5px;padding:7px 11px;border-radius:99px;border:1px solid color-mix(in srgb,currentColor 35%,transparent);background:var(--surface);color:var(--ink);font-size:12px;font-weight:700}
+.rv{display:flex;align-items:center;margin-top:10px;font-size:13px;font-weight:700}.rv button{display:inline-flex;gap:5px;align-items:center;font-size:13px;font-weight:700;padding:4px 2px}
+.disc{margin:6px 28px 16px;text-align:center;font-size:11px;color:var(--muted)}
+.sheet{border-radius:24px 24px 0 0;border:1px solid var(--border);border-bottom:0;box-shadow:0 -6px 24px rgba(0,0,0,.12);padding:14px 20px 18px;display:flex;flex-direction:column;gap:10px}
+.sheet p{margin:0}.sheet .line{text-align:left;font-size:14px;font-weight:600;color:var(--ink);margin:0}
+.sheet .sub{font-size:12px;color:var(--muted);line-height:16px}.sheet .err{font-size:13px;color:var(--danger)}
+.sheet .stopb{height:52px;color:var(--danger);font-size:15px;font-weight:600}
+.sheet .vrf{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:800;color:var(--on-primary-c)}
+.sheet .two{display:flex;gap:10px}.sheet .two .btn{flex:1}
+.snack{background:var(--ink);color:var(--surface);bottom:150px;border-radius:14px}.snack button{color:var(--surface);font-weight:800}
 &lt;/style&gt;
-&lt;style&gt;.side{display:none!important}body{padding:0!important;display:block!important;background:transparent!important}.phone{width:390px!important;height:844px!important;max-height:none!important;border-radius:0!important;padding:0!important;box-shadow:none!important;background:transparent!important}.screen{border-radius:0!important}@keyframes gring{0%{box-shadow:0 0 0 0 rgba(245,199,130,.75)}70%,100%{box-shadow:0 0 0 9px rgba(245,199,130,0)}}.chip.go,.pbtn:not([disabled]){animation:gring 1.8s ease-out infinite}&lt;/style&gt;&lt;/head&gt;
+&lt;style&gt;.side{display:none!important}body{padding:0!important;display:block!important;background:transparent!important}.phone{width:390px!important;height:844px!important;max-height:none!important;border-radius:0!important;padding:0!important;box-shadow:none!important;background:transparent!important}.screen{border-radius:0!important}@keyframes gring{0%{box-shadow:0 0 0 0 rgba(245,199,130,.75)}70%,100%{box-shadow:0 0 0 9px rgba(245,199,130,0)}}.chip.go,.ckall,.pbtn:not([disabled]){animation:gring 1.8s ease-out infinite}&lt;/style&gt;&lt;/head&gt;
 &lt;body&gt;
 &lt;svg width=&quot;0&quot; height=&quot;0&quot; style=&quot;position:absolute&quot; aria-hidden=&quot;true&quot;&gt;&lt;symbol id=&quot;i-camera&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M23 19A2 2 0 0 1 21 21L3 21A2 2 0 0 1 1 19L1 8A2 2 0 0 1 3 6L7 6L9 3L15 3L17 6L21 6A2 2 0 0 1 23 8Z&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;path d=&quot;M12 17A3.5 3.5 0 1 0 12 10A3.5 3.5 0 0 0 12 17Z&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-gallery&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M19 3L5 3A2 2 0 0 0 3 5L3 19A2 2 0 0 0 5 21L19 21A2 2 0 0 0 21 19L21 5A2 2 0 0 0 19 3Z&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;path d=&quot;M8.5 10A1.5 1.5 0 1 0 8.5 7A1.5 1.5 0 0 0 8.5 10Z&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;path d=&quot;M21 15L16 10L5 21&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-eyeshow&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M1 12C1 12 5 4 12 4C19 4 23 12 23 12C23 12 19 20 12 20C5 20 1 12 1 12Z&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;path d=&quot;M12 15A3 3 0 1 0 12 9A3 3 0 0 0 12 15Z&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-eyehide&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M17.94 17.94C16.22 19.26 14.19 20 12 20C5 20 1 12 1 12C2.13 9.87 3.82 8.01 5.86 6.78M9.9 4.24C10.58 4.08 11.28 4 12 4C19 4 23 12 23 12C22.19 13.54 21.07 14.96 19.66 16.14&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;path d=&quot;M14.12 14.12A3 3 0 1 1 9.88 9.88&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;path d=&quot;M1 1L23 23&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-hybridfallback&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M3 5.5L15 5.5L15 3L21 7.5L15 12L15 9.5L3 9.5ZM21 14.5L9 14.5L9 12L3 16.5L9 21L9 18.5L21 18.5Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-ondevicefirst&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M7 7L17 7L17 17L7 17ZM10 10L14 10L14 14L10 14ZM9 3.5L10.5 3.5L10.5 7L9 7ZM13.5 3.5L15 3.5L15 7L13.5 7ZM9 17L10.5 17L10.5 20.5L9 20.5ZM13.5 17L15 17L15 20.5L13.5 20.5ZM3.5 9L7 9L7 10.5L3.5 10.5ZM3.5 13.5L7 13.5L7 15L3.5 15ZM17 9L20.5 9L20.5 10.5L17 10.5ZM17 13.5L20.5 13.5L20.5 15L17 15Z&quot; fill=&quot;currentColor&quot; fill-rule=&quot;evenodd&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-ondeviceonly&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M12 2L4 5L4 11C4 16.5 7.4 20.7 12 22C16.6 20.7 20 16.5 20 11L20 5ZM8 12.4L9.4 11L11 12.6L14.8 8.8L16.2 10.2L11 15.4Z&quot; fill=&quot;currentColor&quot; fill-rule=&quot;evenodd&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-cloudonly&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M7 19C4.24 19 2 16.76 2 14C2 11.5 3.9 9.4 6.3 9.05C7.2 6.2 9.8 4 13 4C16.6 4 19.5 6.7 19.9 10.2C21.9 10.7 23 12.4 23 14.4C23 16.9 21 19 18.5 19Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-ondevicestrategy&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M12 1L3 5L3 11C3 16.55 6.84 21.74 12 23C17.16 21.74 21 16.55 21 11L21 5L12 1ZM12 11.99L19 11.99C18.47 16.11 15.72 19.78 12 20.93L12 12L5 12L5 6.3L12 3.19L12 11.99Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-mcpserver&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M16 7L16 3L14 3L14 7L10 7L10 3L8 3L8 7C6.9 7 6 7.9 6 9L6 14C6 16.21 7.79 18 10 18L11 18L11 21L13 21L13 18L14 18C16.21 18 18 16.21 18 14L18 9C18 7.9 17.1 7 16 7Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-providersettings&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M3 17V19H9V17H3ZM3 5V7H13V5H3ZM13 21V19H21V17H13V15H11V21H13ZM7 9V11H3V13H7V15H9V9H7ZM21 13V11H11V13H21ZM17 9H19V7H21V5H19V3H17V9Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-apikey&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M12.65 10C11.83 7.67 9.61 6 7 6C3.69 6 1 8.69 1 12C1 15.31 3.69 18 7 18C9.61 18 11.83 16.33 12.65 14L17 14L17 18L21 18L21 14L23 14L23 10L12.65 10ZM7 14C5.9 14 5 13.1 5 12C5 10.9 5.9 10 7 10C8.1 10 9 10.9 9 12C9 13.1 8.1 14 7 14Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-systemtheme&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M17 1.01L7 1C5.9 1 5 1.9 5 3L5 21C5 22.1 5.9 23 7 23L17 23C18.1 23 19 22.1 19 21L19 3C19 1.9 18.1 1.01 17 1.01ZM17 19L7 19L7 5L17 5L17 19Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-darktheme&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M12.3 2C6.58 2 2 6.58 2 12.3C2 18.02 6.58 22.6 12.3 22.6C17.52 22.6 21.79 18.77 22.5 13.7C20.91 14.54 19.1 15 17.18 15C11.56 15 7 10.44 7 4.82C7 3.84 7.14 2.89 7.4 2C9.02 2 10.66 2 12.3 2Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-lighttheme&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M12 7A5 5 0 1 1 12 17A5 5 0 0 1 12 7ZM12 1L12 3M12 21L12 23M4.22 4.22L5.64 5.64M18.36 18.36L19.78 19.78M1 12L3 12M21 12L23 12M4.22 19.78L5.64 18.36M18.36 5.64L19.78 4.22&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-supervisoragent&quot; viewBox=&quot;0 0 26 26&quot;&gt;&lt;path d=&quot;M13 13L5.5 5.5M13 13L20.5 5.5M13 13L20.5 20.5M13 13L5.5 20.5&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.5&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;path d=&quot;M9.4 13.0A3.6 3.6 0 1 1 16.6 13.0A3.6 3.6 0 1 1 9.4 13.0ZM2.9 5.5A2.6 2.6 0 1 1 8.1 5.5A2.6 2.6 0 1 1 2.9 5.5ZM17.9 5.5A2.6 2.6 0 1 1 23.1 5.5A2.6 2.6 0 1 1 17.9 5.5ZM17.9 20.5A2.6 2.6 0 1 1 23.1 20.5A2.6 2.6 0 1 1 17.9 20.5ZM2.9 20.5A2.6 2.6 0 1 1 8.1 20.5A2.6 2.6 0 1 1 2.9 20.5Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-visionocragent&quot; viewBox=&quot;0 0 26 26&quot;&gt;&lt;path d=&quot;M8 2H18A3 3 0 0 1 21 5V21A3 3 0 0 1 18 24H8A3 3 0 0 1 5 21V5A3 3 0 0 1 8 2ZM9 8H17M9 13H17M9 18H14&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-medicalparseragent&quot; viewBox=&quot;0 0 26 26&quot;&gt;&lt;g transform=&quot;rotate(-45 13 13)&quot;&gt;&lt;path d=&quot;M8 8.5H18A4.5 4.5 0 0 1 18 17.5H8A4.5 4.5 0 0 1 8 8.5Z&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;path d=&quot;M13 8.5H8A4.5 4.5 0 0 0 8 17.5H13Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/g&gt;&lt;path d=&quot;M1 7V4Q1 1 4 1H7M25 7V4Q25 1 22 1H19M1 19V22Q1 25 4 25H7M25 19V22Q25 25 22 25H19&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-genericsubstituteagent&quot; viewBox=&quot;0 0 26 26&quot;&gt;&lt;path d=&quot;M1.0 13.0A4.5 4.5 0 1 1 10.0 13.0A4.5 4.5 0 1 1 1.0 13.0Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;path d=&quot;M16.0 13.0A4.5 4.5 0 1 1 25.0 13.0A4.5 4.5 0 1 1 16.0 13.0ZM6 7C9 1 17 1 20 7M16.9 5.3L20 7L20.5 3.5M20 19C17 25 9 25 6 19M9.1 20.7L6 19L5.5 22.5&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-safetyauditoragent&quot; viewBox=&quot;0 0 26 26&quot;&gt;&lt;path d=&quot;M13 1.5L22.5 5L22.5 12.5C22.5 18.5 18.5 22.5 13 25C7.5 22.5 3.5 18.5 3.5 12.5L3.5 5ZM7.734 13.79L11.85 17.781L18.614 10.34L16.986 8.86L11.75 14.619L9.266 12.21Z&quot; fill=&quot;currentColor&quot; fill-rule=&quot;evenodd&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-sparkle&quot; viewBox=&quot;0 0 28.01 28&quot;&gt;&lt;path d=&quot;M14 28C14 26.06 13.63 24.24 12.88 22.54C12.16 20.84 11.16 19.35 9.9 18.09C8.64 16.83 7.16 15.84 5.46 15.12C3.76 14.37 1.94 14 0 14C1.94 14 3.76 13.64 5.46 12.91C7.16 12.16 8.65 11.16 9.9 9.9C11.16 8.64 12.15 7.16 12.88 5.46C13.63 3.76 14 1.94 14 0C14 1.94 14.36 3.76 15.09 5.46C15.84 7.16 16.84 8.65 18.1 9.9C19.36 11.16 20.84 12.16 22.55 12.91C24.25 13.63 26.07 14 28.01 14C26.07 14 24.25 14.37 22.55 15.12C20.85 15.84 19.36 16.84 18.1 18.1C16.84 19.36 15.84 20.84 15.09 22.55C14.36 24.25 14 26.07 14 28Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-lightning&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M13 2L4 14L11 14L9 22L20 9L13 9Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-openai&quot; viewBox=&quot;0 0 949.1 959.8&quot;&gt;&lt;path d=&quot;M925.8 456.3C936.2 479.5 942.8 504.3 945.5 529.6C948.1 554.9 946.8 580.5 941.4 605.4C936.1 630.3 926.9 654.2 914.1 676.2C905.7 690.9 895.8 704.7 884.4 717.4C873.1 730.0 860.5 741.4 846.8 751.4C833.0 761.4 818.3 769.8 802.7 776.7C787.2 783.5 771.0 788.7 754.4 792.1C746.6 816.3 735.0 839.2 720.0 859.8C705.1 880.4 687.0 898.5 666.4 913.4C645.8 928.4 623.0 940.0 598.8 947.8C574.6 955.7 549.3 959.6 523.8 959.6C506.9 959.7 489.9 957.9 473.3 954.5C456.8 951.0 440.6 945.7 425.1 938.8C409.6 931.9 394.9 923.3 381.2 913.3C367.6 903.3 355.0 891.8 343.8 879.1C318.8 884.5 293.2 885.8 267.9 883.2C242.6 880.5 217.8 873.9 194.5 863.5C171.3 853.2 149.8 839.2 130.9 822.1C112.0 805.1 95.9 785.2 83.2 763.2C74.7 748.5 67.7 733.0 62.4 716.9C57.1 700.8 53.6 684.2 51.8 667.3C50.0 650.5 50.1 633.5 51.9 616.6C53.7 599.8 57.4 583.2 62.7 567.1C45.7 548.2 31.7 526.7 21.3 503.5C11.0 480.2 4.3 455.5 1.7 430.2C-1.0 404.9 0.3 379.3 5.7 354.4C11.0 329.5 20.2 305.6 33.0 283.6C41.4 268.9 51.3 255.0 62.6 242.4C73.9 229.8 86.5 218.4 100.2 208.4C114.0 198.4 128.7 189.9 144.2 183.1C159.8 176.2 176.0 171.1 192.6 167.7C200.4 143.4 212.0 120.6 226.9 100.0C241.9 79.4 260.0 61.3 280.6 46.3C301.2 31.4 324.0 19.8 348.2 11.9C372.4 4.1 397.7 0.1 423.2 0.2C440.1 0.1 457.1 1.8 473.7 5.3C490.2 8.8 506.5 14.1 522.0 21.0C537.5 28.0 552.2 36.5 565.9 46.5C579.6 56.6 592.2 68.0 603.4 80.7C628.3 75.4 653.9 74.1 679.2 76.7C704.5 79.3 729.2 86.0 752.5 96.3C775.7 106.7 797.2 120.6 816.1 137.7C835.0 154.7 851.1 174.6 863.8 196.7C872.3 211.3 879.3 226.8 884.6 243.0C889.9 259.1 893.5 275.7 895.2 292.6C897.0 309.5 897.0 326.5 895.1 343.4C893.3 360.3 889.6 376.9 884.3 393.0C901.4 411.9 915.3 433.3 925.8 456.3ZM592.6 883.2C614.4 874.2 634.2 860.9 650.9 844.2C667.6 827.5 680.9 807.7 689.9 785.8C698.9 764.0 703.6 740.6 703.6 717.0L703.6 494.0L622.9 447.4L622.9 716.8C622.9 727.6 616.7 737.5 606.9 742.3L415.8 852.6C414.2 853.6 411.5 855.0 410.1 855.8C418.0 862.5 426.6 868.4 435.6 873.6C444.7 878.8 454.1 883.2 463.9 886.8C473.7 890.3 483.8 893.0 494.0 894.8C504.3 896.6 514.7 897.5 525.1 897.5C548.7 897.5 572.1 892.8 592.6 883.2ZM137.5 731.8C149.4 752.3 165.1 770.1 183.8 784.5C202.6 798.9 223.9 809.4 246.7 815.5C269.5 821.6 293.3 823.2 316.7 820.1C340.1 817.0 362.6 809.4 383.1 797.6L576.3 686.1L576.3 592.1L343.1 727.0C340.7 728.4 338.2 729.4 335.6 730.2C332.9 730.9 330.2 731.2 327.4 731.2C324.7 731.2 322.0 730.9 319.3 730.2C316.7 729.4 314.1 728.4 311.7 727.0L120.6 616.6C118.9 615.6 116.4 614.1 115.0 613.2C113.2 623.5 112.3 633.9 112.3 644.3C112.3 654.7 113.3 665.1 115.1 675.4C116.9 685.6 119.7 695.7 123.2 705.5C126.8 715.3 131.2 724.7 136.4 733.7ZM87.3 314.8C75.5 335.3 67.9 357.9 64.8 381.3C61.7 404.7 63.3 428.4 69.4 451.3C75.5 474.1 86.0 495.4 100.4 514.2C114.8 532.9 132.7 548.6 153.1 560.4L346.2 672.0L427.2 625.2L194.0 490.6C191.7 489.2 189.5 487.5 187.5 485.6C185.6 483.7 183.9 481.5 182.5 479.1C181.2 476.7 180.1 474.2 179.4 471.5C178.7 468.9 178.3 466.2 178.4 463.4L178.4 236.3C168.6 239.9 159.1 244.3 150.1 249.5C141.1 254.8 132.6 260.8 124.6 267.5C116.7 274.2 109.3 281.6 102.6 289.6C95.9 297.5 90.0 306.1 84.8 315.1ZM750.6 469.2C753.0 470.6 755.2 472.2 757.2 474.2C759.1 476.1 760.8 478.3 762.2 480.7C763.5 483.1 764.6 485.7 765.3 488.3C765.9 491.0 766.3 493.7 766.2 496.5L766.2 723.6C798.3 711.8 826.3 691.1 847.0 663.9C867.8 636.7 880.3 604.2 883.2 570.2C886.1 536.2 879.3 502.0 863.5 471.7C847.7 441.4 823.6 415.7 794.0 398.7L600.9 287.1L519.9 333.7L753.1 468.4ZM831.1 348.2C836.9 314.6 833.0 280.0 819.8 248.5C806.7 217.0 784.8 189.9 756.8 170.3C728.8 150.8 695.8 139.6 661.7 138.1C627.5 136.7 593.7 145.0 564.1 162.0L371.0 273.5L371.0 366.7L604.2 232.0C606.6 230.6 609.2 229.6 611.8 228.8C614.5 228.1 617.2 227.8 620.0 227.8C622.8 227.8 625.5 228.1 628.2 228.8C630.8 229.6 633.3 230.6 635.7 232.0L826.8 342.4C828.5 343.4 831.0 344.8 832.4 345.7ZM325.8 245.0C325.8 242.3 326.2 239.6 326.9 236.9C327.6 234.3 328.6 231.7 330.0 229.3C331.4 227.0 333.0 224.8 335.0 222.8C336.9 220.9 339.1 219.2 341.5 217.9L532.6 107.6C534.4 106.5 536.9 105.1 538.3 104.4C512.1 82.5 480.1 68.5 446.2 64.2C412.3 59.8 377.9 65.2 347.0 79.7C316.0 94.2 289.8 117.3 271.5 146.1C253.2 175.0 243.5 208.4 243.5 242.6L243.5 465.6L325.8 513.2ZM369.6 539.7L473.5 599.7L577.4 539.7L577.4 419.8L473.6 359.8L369.7 419.8Z&quot; fill=&quot;currentColor&quot; fill-rule=&quot;evenodd&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-claude&quot; viewBox=&quot;0 0 39.5 39.53&quot;&gt;&lt;path d=&quot;M7.75 26.27L15.52 21.91L15.65 21.53L15.52 21.32H15.14L13.84 21.24L9.4 21.12L5.55 20.96L1.82 20.76L0.88 20.56L0 19.4L0.09 18.82L0.88 18.29L2.01 18.39L4.51 18.56L8.26 18.82L10.98 18.98L15.01 19.4H15.65L15.74 19.14L15.52 18.98L15.35 18.82L11.47 16.19L7.27 13.41L5.07 11.81L3.88 11L3.28 10.24L3.02 8.58L4.1 7.39L5.55 7.49L5.92 7.59L7.39 8.72L10.53 11.15L14.63 14.17L15.23 14.67L15.47 14.5L15.5 14.38L15.23 13.93L13 9.9L10.62 5.8L9.56 4.1L9.28 3.08C9.18 2.66 9.11 2.31 9.11 1.88L10.34 0.21L11.02 0L12.66 0.22L13.35 0.82L14.37 3.15L16.02 6.82L18.58 11.81L19.33 13.29L19.73 14.66L19.88 15.08H20.14V14.84L20.35 12.03L20.74 8.58L21.12 4.14L21.25 2.89L21.87 1.39L23.1 0.58L24.06 1.04L24.85 2.17L24.74 2.9L24.27 5.95L23.35 10.73L22.75 13.93H23.1L23.5 13.53L25.12 11.38L27.84 7.98L29.04 6.63L30.44 5.14L31.34 4.43H33.04L34.29 6.29L33.73 8.21L31.98 10.43L30.53 12.31L28.45 15.11L27.15 17.35L27.27 17.53L27.58 17.5L32.28 16.5L34.82 16.04L37.85 15.52L39.22 16.16L39.37 16.81L38.83 18.14L35.59 18.94L31.79 19.7L26.13 21.04L26.06 21.09L26.14 21.19L28.69 21.43L29.78 21.49H32.45L37.42 21.86L38.72 22.72L39.5 23.77L39.37 24.57L37.37 25.59L34.67 24.95L28.37 23.45L26.21 22.91H25.91V23.09L27.71 24.85L31.01 27.83L35.14 31.67L35.35 32.62L34.82 33.37L34.26 33.29L30.63 30.56L29.23 29.33L26.06 26.66H25.85V26.94L26.58 28.01L30.44 33.81L30.64 35.59L30.36 36.17L29.36 36.52L28.26 36.32L26 33.15L23.67 29.58L21.79 26.38L21.56 26.51L20.45 38.46L19.93 39.07L18.73 39.53L17.73 38.77L17.2 37.54L17.73 35.11L18.37 31.94L18.89 29.42L19.36 26.29L19.64 25.25L19.62 25.18L19.39 25.21L17.03 28.45L13.44 33.3L10.6 36.34L9.92 36.61L8.74 36L8.85 34.91L9.51 33.94L13.44 28.94L15.81 25.84L17.34 24.05L17.33 23.79H17.24L6.8 30.57L4.94 30.81L4.14 30.06L4.24 28.83L4.62 28.43L7.76 26.27Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-customurl&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M19.14 12.94C19.19 12.63 19.22 12.32 19.22 12C19.22 11.68 19.19 11.37 19.14 11.06L21.16 9.48C21.34 9.34 21.39 9.08 21.28 8.87L19.38 5.58C19.26 5.37 19.01 5.29 18.79 5.37L16.41 6.33C15.92 5.95 15.38 5.64 14.8 5.4L14.44 2.87C14.4 2.64 14.21 2.47 13.98 2.47L10.18 2.47C9.95 2.47 9.76 2.64 9.72 2.87L9.36 5.4C8.78 5.64 8.24 5.96 7.75 6.33L5.37 5.37C5.15 5.29 4.9 5.37 4.78 5.58L2.88 8.87C2.77 9.08 2.82 9.34 3 9.48L5.02 11.06C4.97 11.37 4.94 11.69 4.94 12C4.94 12.31 4.97 12.63 5.02 12.94L3 14.52C2.82 14.66 2.77 14.92 2.88 15.13L4.78 18.42C4.9 18.63 5.15 18.71 5.37 18.63L7.75 17.67C8.24 18.05 8.78 18.36 9.36 18.6L9.72 21.13C9.76 21.36 9.95 21.53 10.18 21.53L13.98 21.53C14.21 21.53 14.4 21.36 14.44 21.13L14.8 18.6C15.38 18.36 15.92 18.05 16.41 17.67L18.79 18.63C19.01 18.71 19.26 18.63 19.38 18.42L21.28 15.13C21.39 14.92 21.34 14.66 21.16 14.52L19.14 12.94ZM12 15.5C10.07 15.5 8.5 13.93 8.5 12C8.5 10.07 10.07 8.5 12 8.5C13.93 8.5 15.5 10.07 15.5 12C15.5 13.93 13.93 15.5 12 15.5Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;symbol id=&quot;i-ondevice&quot; viewBox=&quot;0 0 24 24&quot;&gt;&lt;path d=&quot;M17 1.01L7 1C5.9 1 5 1.9 5 3L5 21C5 22.1 5.9 23 7 23L17 23C18.1 23 19 22.1 19 21L19 3C19 1.9 18.1 1.01 17 1.01ZM17 19L7 19L7 5L17 5L17 19Z&quot; fill=&quot;currentColor&quot;/&gt;&lt;/symbol&gt;&lt;/svg&gt;&lt;svg width=&quot;0&quot; height=&quot;0&quot; style=&quot;position:absolute&quot; aria-hidden=&quot;true&quot;&gt;&lt;symbol id=&quot;i-logo&quot; viewBox=&quot;0 0 108 108&quot;&gt;&lt;defs&gt;&lt;linearGradient id=&quot;lg&quot; x1=&quot;0&quot; y1=&quot;0&quot; x2=&quot;1&quot; y2=&quot;1&quot;&gt;&lt;stop offset=&quot;0&quot; stop-color=&quot;#0F6B43&quot;/&gt;&lt;stop offset=&quot;1&quot; stop-color=&quot;#073822&quot;/&gt;&lt;/linearGradient&gt;&lt;/defs&gt;&lt;rect width=&quot;108&quot; height=&quot;108&quot; rx=&quot;24&quot; fill=&quot;url(#lg)&quot;/&gt;&lt;path d=&quot;M36 22H62L77 37V79a5 5 0 0 1-5 5H36a5 5 0 0 1-5-5V27a5 5 0 0 1 5-5Z&quot; fill=&quot;#FCFDFC&quot;/&gt;&lt;path d=&quot;M62 22V32a5 5 0 0 0 5 5H77Z&quot; fill=&quot;#C3D8CE&quot;/&gt;&lt;g fill=&quot;none&quot; stroke=&quot;#0F6B43&quot; stroke-width=&quot;4.2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;&gt;&lt;path d=&quot;M39 57V37H47a5 5 0 0 1 0 10H39&quot;/&gt;&lt;path d=&quot;M45 47L54 58&quot;/&gt;&lt;path d=&quot;M49 58L57 50&quot;/&gt;&lt;/g&gt;&lt;g stroke=&quot;#98B3A6&quot; stroke-width=&quot;2.6&quot; stroke-linecap=&quot;round&quot;&gt;&lt;path d=&quot;M39 67H62&quot;/&gt;&lt;path d=&quot;M39 74H54&quot;/&gt;&lt;/g&gt;&lt;path d=&quot;M74 64L76.4 71.6L84 74L76.4 76.4L74 84L71.6 76.4L64 74L71.6 71.6Z&quot; fill=&quot;#F5C782&quot; stroke=&quot;#073822&quot; stroke-width=&quot;1.6&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;/symbol&gt;&lt;/svg&gt;
 &lt;aside class=&quot;side&quot;&gt;
@@ -456,23 +527,27 @@ code{background:var(--well);padding:2px 6px;border-radius:6px;font-size:12px}
     &lt;div class=&quot;actions&quot;&gt;
       &lt;button class=&quot;btn p&quot; data-go=&quot;analysis&quot;&gt;&lt;svg class=&quot;ic&quot;&gt;&lt;use href=&quot;#i-camera&quot;/&gt;&lt;/svg&gt;Take photo&lt;/button&gt;
       &lt;button class=&quot;btn s&quot; data-go=&quot;analysis&quot;&gt;&lt;svg class=&quot;ic&quot;&gt;&lt;use href=&quot;#i-gallery&quot;/&gt;&lt;/svg&gt;Choose from gallery&lt;/button&gt;
-      &lt;div class=&quot;quiet&quot;&gt;&lt;button style=&quot;color:var(--muted)&quot; data-go=&quot;settings&quot;&gt;Settings&lt;/button&gt;&lt;/div&gt;
+      &lt;div class=&quot;quiet&quot;&gt;&lt;button style=&quot;color:var(--primary)&quot; data-hist&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;18&quot; height=&quot;18&quot; fill=&quot;currentColor&quot;&gt;&lt;path d=&quot;M9 11H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm2-7h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z&quot;/&gt;&lt;/svg&gt;History&lt;/button&gt;&lt;button style=&quot;color:var(--muted)&quot; data-go=&quot;settings&quot;&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;18&quot; height=&quot;18&quot; fill=&quot;currentColor&quot;&gt;&lt;path d=&quot;M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z&quot;/&gt;&lt;/svg&gt;Settings&lt;/button&gt;&lt;/div&gt;
     &lt;/div&gt;
   &lt;/section&gt;
 
   &lt;!-- ANALYSIS --&gt;
   &lt;section class=&quot;view&quot; id=&quot;v-analysis&quot;&gt;
-    &lt;div class=&quot;bar&quot;&gt;&lt;button class=&quot;back&quot; data-go=&quot;home&quot;&gt;←&lt;/button&gt;&lt;h2 id=&quot;a-bar&quot;&gt;Analysis&lt;/h2&gt;&lt;/div&gt;
+    &lt;div class=&quot;bar&quot;&gt;&lt;button class=&quot;back&quot; data-back&gt;←&lt;/button&gt;&lt;h2 id=&quot;a-bar&quot;&gt;Analysis&lt;/h2&gt;&lt;span style=&quot;flex:1&quot;&gt;&lt;/span&gt;&lt;button class=&quot;hchip&quot; data-hist&gt;&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;16&quot; height=&quot;16&quot; fill=&quot;currentColor&quot;&gt;&lt;path d=&quot;M9 11H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm2-7h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z&quot;/&gt;&lt;/svg&gt;History&lt;/button&gt;&lt;/div&gt;
     &lt;div class=&quot;scroll&quot; id=&quot;a-scroll&quot;&gt;
-      &lt;div class=&quot;ah&quot;&gt;
+      &lt;div class=&quot;ahc&quot; id=&quot;ahc&quot;&gt;
         &lt;div class=&quot;ah-top&quot;&gt;
           &lt;div class=&quot;thumb scan&quot; id=&quot;thumb&quot;&gt;&lt;s&gt;&lt;/s&gt;&lt;s&gt;&lt;/s&gt;&lt;s&gt;&lt;/s&gt;&lt;s&gt;&lt;/s&gt;&lt;s&gt;&lt;/s&gt;&lt;s&gt;&lt;/s&gt;&lt;/div&gt;
-          &lt;div&gt;&lt;h2 id=&quot;a-title&quot;&gt;Reading prescription…&lt;/h2&gt;&lt;div class=&quot;sup&quot; id=&quot;a-sup&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+          &lt;button class=&quot;ah-main&quot; data-act=&quot;xp&quot;&gt;&lt;span class=&quot;grow&quot;&gt;&lt;b id=&quot;a-title&quot;&gt;&lt;/b&gt;&lt;small id=&quot;a-sub&quot;&gt;&lt;/small&gt;&lt;/span&gt;&lt;span id=&quot;a-right&quot;&gt;&lt;/span&gt;&lt;span class=&quot;chv&quot; id=&quot;a-chv&quot;&gt;▾&lt;/span&gt;&lt;/button&gt;
         &lt;/div&gt;
+        &lt;div class=&quot;pbar&quot; id=&quot;pbar&quot;&gt;&lt;i id=&quot;pfill&quot;&gt;&lt;/i&gt;&lt;/div&gt;
+        &lt;div class=&quot;supl&quot; id=&quot;a-sup&quot;&gt;&lt;/div&gt;
         &lt;div class=&quot;strip&quot; id=&quot;strip&quot;&gt;&lt;/div&gt;
+        &lt;div class=&quot;xp&quot; id=&quot;xp&quot;&gt;&lt;/div&gt;
       &lt;/div&gt;
       &lt;div class=&quot;tools&quot; id=&quot;tools&quot;&gt;&lt;/div&gt;
       &lt;div class=&quot;list&quot; id=&quot;list&quot;&gt;&lt;/div&gt;
+      &lt;p class=&quot;disc&quot;&gt;AI can make mistakes. A pharmacist must verify every result. This is not a medical device.&lt;/p&gt;
     &lt;/div&gt;
     &lt;div class=&quot;sheet&quot; id=&quot;sheet&quot;&gt;&lt;/div&gt;
     &lt;div class=&quot;snack&quot; id=&quot;snack&quot; style=&quot;display:none&quot;&gt;&lt;span id=&quot;snack-t&quot;&gt;&lt;/span&gt;&lt;button id=&quot;snack-u&quot;&gt;Undo&lt;/button&gt;&lt;/div&gt;
@@ -508,8 +583,8 @@ function go(k){
 }
 document.addEventListener(&#x27;click&#x27;,e=&gt;{const b=e.target.closest(&#x27;[data-go]&#x27;);if(b)go(b.dataset.go)});
 
-function dialog(title,text,yes,onYes){
-  $(&#x27;#d-t&#x27;).textContent=title;$(&#x27;#d-p&#x27;).textContent=text;$(&#x27;#d-yes&#x27;).textContent=yes;
+function dialog(title,text,yes,onYes,no){
+  $(&#x27;#d-no&#x27;).textContent=no||&#x27;Cancel&#x27;;$(&#x27;#d-t&#x27;).textContent=title;$(&#x27;#d-p&#x27;).textContent=text;$(&#x27;#d-yes&#x27;).textContent=yes;
   $(&#x27;#dlg&#x27;).classList.add(&#x27;on&#x27;);
   $(&#x27;#d-no&#x27;).onclick=()=&gt;$(&#x27;#dlg&#x27;).classList.remove(&#x27;on&#x27;);
   $(&#x27;#d-yes&#x27;).onclick=()=&gt;{$(&#x27;#dlg&#x27;).classList.remove(&#x27;on&#x27;);onYes()};
@@ -528,103 +603,140 @@ const AGENTS=[[&#x27;supervisor&#x27;,&#x27;Supervisor&#x27;,&#x27;Plans the run
 
 /* ---------- analysis ---------- */
 let run=0,st=null;
-function fresh(){return{phase:&#x27;live&#x27;,stage:0,cards:MEDS.map(m=&gt;({m,name:&#x27;&#x27;,typing:false,strength:false,dose:null,meta:false,gen:false,flag:false,dup:false,checked:false,flagDone:false,dupDone:false,edited:false})),compact:false,onlyCheck:false,undo:null,signed:false,sup:&#x27;&#x27;}}
+const WK=[[&#x27;visionocragent&#x27;,&#x27;Read&#x27;,&#x27;Reads the handwriting from the photo&#x27;],[&#x27;medicalparseragent&#x27;,&#x27;Match&#x27;,&#x27;Matches names, doses and strengths&#x27;],[&#x27;genericsubstituteagent&#x27;,&#x27;Generics&#x27;,&#x27;Finds equivalent alternatives&#x27;],[&#x27;safetyauditoragent&#x27;,&#x27;Safety&#x27;,&#x27;Checks for mistakes and interactions&#x27;]];
+const CHK=&#x27;&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;14&quot; height=&quot;14&quot; fill=&quot;currentColor&quot;&gt;&lt;path d=&quot;M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z&quot;/&gt;&lt;/svg&gt;&#x27;;
+const WARN=&#x27;&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;14&quot; height=&quot;14&quot; fill=&quot;currentColor&quot;&gt;&lt;path d=&quot;M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z&quot;/&gt;&lt;/svg&gt;&#x27;;
+const SRCH=&#x27;&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;14&quot; height=&quot;14&quot; fill=&quot;currentColor&quot;&gt;&lt;path d=&quot;M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z&quot;/&gt;&lt;/svg&gt;&#x27;;
+const EDIT=&#x27;&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;14&quot; height=&quot;14&quot; fill=&quot;currentColor&quot;&gt;&lt;path d=&quot;M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z&quot;/&gt;&lt;/svg&gt;&#x27;;
+const INFO=&#x27;&lt;svg viewBox=&quot;0 0 24 24&quot; width=&quot;18&quot; height=&quot;18&quot; fill=&quot;currentColor&quot;&gt;&lt;path d=&quot;M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z&quot;/&gt;&lt;/svg&gt;&#x27;;
+function fresh(){return{phase:&#x27;live&#x27;,stage:0,pct:0,turn:0,reason:&#x27;&#x27;,feed:null,gc:0,cards:MEDS.map(m=&gt;({m,name:&#x27;&#x27;,show:false,typing:false,strength:false,dose:null,meta:false,gen:false,flag:false,dup:false,checked:false,flagDone:false,dupDone:false,edited:false,open:false})),compact:false,onlyCheck:false,signed:false,signErr:false,expanded:false}}
 function stopAnalysis(){run++;}
+function feedSet(agent,text){st.feed={agent,text};const e=$(&#x27;#a-feed&#x27;);if(e){e.outerHTML=feedHtml()}}
+function feedHtml(){const f=st.feed;return `&lt;div class=&quot;fd&quot; id=&quot;a-feed&quot;&gt;${f&amp;&amp;f.agent!=null?`&lt;span class=&quot;ai done&quot; style=&quot;--s:14px&quot;&gt;${ic(WK[f.agent][0])}&lt;/span&gt;`:&#x27;&#x27;}${f?esc(f.text):&#x27;&#x27;}&lt;/div&gt;`}
 async function startAnalysis(){
   const my=++run;st=fresh();render();
   const alive=()=&gt;my===run;
-  say(&#x27;Planning the run&#x27;);await sleep(700);if(!alive())return;
-  st.stage=1;say(&#x27;Vision transcriptor is reading the page&#x27;);render();
-  for(const c of st.cards){c.typing=true;for(let i=1;i&lt;=c.m.name.length;i++){c.name=c.m.name.slice(0,i);paint();await sleep(38);if(!alive())return}c.typing=false;paint();await sleep(120)}
-  st.stage=2;say(&#x27;Entity parser is extracting strengths and schedules&#x27;);render();
-  for(const c of st.cards){c.strength=true;paint();await sleep(260);c.dose=c.m.dose;c.meta=true;paint();await sleep(320);if(!alive())return}
-  st.stage=3;say(&#x27;Generic substitute and Safety auditor are running in parallel&#x27;);render();
-  for(const c of st.cards){c.gen=true;paint();await sleep(220);if(!alive())return}
-  await sleep(500);
+  st.turn=1;st.reason=&#x27;Planning the run&#x27;;render();await sleep(700);if(!alive())return;
+  st.stage=1;st.pct=8;st.reason=&#x27;Vision transcriptor is reading the page&#x27;;feedSet(0,&#x27;Read started&#x27;);render();
+  const N=st.cards.length;
+  for(let k=0;k&lt;N;k++){const c=st.cards[k];c.show=true;c.typing=true;for(let i=1;i&lt;=c.m.name.length;i++){c.name=c.m.name.slice(0,i);paint();await sleep(38);if(!alive())return}c.typing=false;st.pct=8+Math.round((k+1)/N*30);paint();render();await sleep(120)}
+  feedSet(0,`Read finished · ${N} found`);
+  st.stage=2;st.pct=40;st.reason=&#x27;Entity parser is extracting strengths and schedules&#x27;;feedSet(1,&#x27;Match started&#x27;);render();
+  for(let k=0;k&lt;N;k++){const c=st.cards[k];c.strength=true;paint();await sleep(260);c.dose=c.m.dose;c.meta=true;st.pct=40+Math.round((k+1)/N*28);paint();render();await sleep(320);if(!alive())return}
+  feedSet(1,`Match finished · ${N} found`);
+  st.stage=3;st.pct=70;st.reason=&#x27;Generic substitute and Safety auditor are running in parallel&#x27;;feedSet(2,&#x27;Generics started&#x27;);render();
+  for(let k=0;k&lt;N;k++){const c=st.cards[k];c.gen=true;st.pct=70+Math.round((k+1)/N*26);paint();render();await sleep(220);if(!alive())return}
+  st.gc=st.cards.reduce((a,c)=&gt;a+c.m.brands.split(&#x27;, &#x27;).length,0);
+  feedSet(2,`Generics finished · ${st.gc} found`);await sleep(350);if(!alive())return;
+  const fl=st.cards.filter(c=&gt;c.m.flag||c.m.dupWith).length;
+  feedSet(3,`Safety flagged ${fl}`);await sleep(500);if(!alive())return;
   for(const c of st.cards){if(c.m.flag)c.flag=true;if(c.m.dupWith)c.dup=true}
-  st.stage=4;st.phase=&#x27;review&#x27;;say(&#x27;&#x27;);render();
+  st.stage=4;st.pct=100;st.phase=&#x27;review&#x27;;st.reason=&#x27;&#x27;;st.feed=null;render();
 }
-function say(t){st&amp;&amp;(st.sup=t);const e=$(&#x27;#a-sup&#x27;);if(e)e.innerHTML=t?`${ic(&#x27;supervisoragent&#x27;)}&lt;b&gt;Supervisor&lt;/b&gt; · ${esc(t)}`:&#x27;&#x27;}
-function open(){return st.cards.filter(c=&gt;(c.flag&amp;&amp;!c.flagDone)||(c.dup&amp;&amp;!c.dupDone)).length}
-function clearUnchecked(){return st.cards.filter(c=&gt;!c.checked&amp;&amp;!(c.flag&amp;&amp;!c.flagDone)&amp;&amp;!(c.dup&amp;&amp;!c.dupDone))}
-function status(c){
-  if(st.phase===&#x27;live&#x27;)return[&#x27;b-run&#x27;,&#x27;Reading&#x27;];
-  if(c.flag&amp;&amp;!c.flagDone)return[&#x27;b-rev&#x27;,&#x27;Review&#x27;];
-  if(c.dup&amp;&amp;!c.dupDone)return[&#x27;b-chk&#x27;,&#x27;To check&#x27;];
-  return c.checked?[&#x27;b-ok&#x27;,&#x27;Checked&#x27;]:[&#x27;b-chk&#x27;,&#x27;Not checked&#x27;];
+const flagOpen=c=&gt;c.flag&amp;&amp;!c.flagDone,dupOpen=c=&gt;c.dup&amp;&amp;!c.dupDone,attn=c=&gt;flagOpen(c)||dupOpen(c);
+const live_=()=&gt;st.cards.filter(c=&gt;!c.removed);
+function pending(){return live_().filter(c=&gt;!c.checked).length}
+function clearUnchecked(){return live_().filter(c=&gt;!c.checked&amp;&amp;!attn(c))}
+function wstate(n){return st.stage&gt;n?&#x27;done&#x27;:st.stage===n?&#x27;run&#x27;:&#x27;wait&#x27;}
+function aic(k,state,size,badge){return `&lt;span class=&quot;ai ${state}&quot; style=&quot;--s:${size}px&quot;&gt;${ic(k)}${badge?&#x27;&lt;i class=&quot;bd&quot;&gt;✓&lt;/i&gt;&#x27;:&#x27;&#x27;}&lt;/span&gt;`}
+function statusCorner(c){
+  if(st.phase===&#x27;live&#x27;){
+    const d=c.dose?&#x27;done&#x27;:st.stage===2?&#x27;run&#x27;:&#x27;wait&#x27;,g=c.gen?&#x27;done&#x27;:st.stage===3?&#x27;run&#x27;:&#x27;wait&#x27;;
+    return `&lt;span class=&quot;sc3&quot;&gt;${aic(&#x27;medicalparseragent&#x27;,d,22)}${aic(&#x27;genericsubstituteagent&#x27;,g,22)}${aic(&#x27;safetyauditoragent&#x27;,st.stage&gt;3?&#x27;done&#x27;:g===&#x27;done&#x27;?&#x27;run&#x27;:&#x27;wait&#x27;,22)}&lt;/span&gt;`}
+  if(attn(c))return `&lt;span class=&quot;st w&quot;&gt;${WARN}To check&lt;/span&gt;`;
+  if(c.checked)return `&lt;span class=&quot;st k&quot;&gt;${CHK}Checked&lt;/span&gt;`;
+  return `&lt;span class=&quot;st n&quot;&gt;Not checked&lt;/span&gt;`;
 }
 function cardHtml(c,i){
-  const m=c.m,[bc,bt]=status(c),dose=c.dose;
-  const cls=(c.flag&amp;&amp;!c.flagDone?&#x27;flag&#x27;:c.dup&amp;&amp;!c.dupDone?&#x27;dup&#x27;:&#x27;&#x27;);
-  const sName=c.edited&amp;&amp;m.alt?m.alt:m.strength;
-  const slots=[&#x27;Morning&#x27;,&#x27;Noon&#x27;,&#x27;Night&#x27;].map((l,k)=&gt;`&lt;div class=&quot;slot ${dose&amp;&amp;dose[k]?&#x27;act&#x27;:&#x27;&#x27;}&quot;&gt;&lt;small&gt;${l}&lt;/small&gt;&lt;span class=&quot;d&quot;&gt;${dose?`&lt;span class=&quot;roll&quot; style=&quot;${st.phase===&#x27;live&#x27;?`animation-delay:${k*90}ms`:&#x27;animation:none&#x27;}&quot;&gt;${dose[k]}&lt;/span&gt;`:&#x27;–&#x27;}&lt;/span&gt;&lt;/div&gt;`).join(&#x27;&#x27;);
-  let extra=&#x27;&#x27;;
-  if(c.flag&amp;&amp;!c.flagDone)extra+=`&lt;div class=&quot;box red&quot;&gt;&lt;b&gt;Check the strength.&lt;/b&gt; The handwriting could be ${esc(m.strength)} or ${esc(m.alt)}.&lt;div class=&quot;row&quot;&gt;&lt;button class=&quot;p&quot; data-act=&quot;flag&quot; data-i=&quot;${i}&quot;&gt;It&#x27;s ${esc(m.strength)}&lt;/button&gt;&lt;button data-act=&quot;alt&quot; data-i=&quot;${i}&quot;&gt;It&#x27;s ${esc(m.alt)}&lt;/button&gt;&lt;button data-act=&quot;src&quot; data-i=&quot;${i}&quot;&gt;Show on prescription&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;`;
-  if(c.dup&amp;&amp;!c.dupDone)extra+=`&lt;div class=&quot;box amb&quot;&gt;&lt;b&gt;Same ingredient as ${esc(m.dupWith)}.&lt;/b&gt; Both contain ${esc(m.generic)}. Taking both may double the dose.&lt;div class=&quot;row&quot;&gt;&lt;button class=&quot;p&quot; data-act=&quot;dup&quot; data-i=&quot;${i}&quot;&gt;Keep both&lt;/button&gt;&lt;button data-act=&quot;rm&quot; data-i=&quot;${i}&quot;&gt;Remove this one&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;`;
-  if(st.phase===&#x27;review&#x27;&amp;&amp;!c.checked&amp;&amp;!extra)extra=`&lt;div class=&quot;row&quot; style=&quot;display:flex;margin-top:10px&quot;&gt;&lt;button class=&quot;chip&quot; data-act=&quot;chk&quot; data-i=&quot;${i}&quot;&gt;Mark as checked&lt;/button&gt;&lt;/div&gt;`;
-  return `&lt;div class=&quot;med ${cls}&quot; id=&quot;m${i}&quot;&gt;&lt;div class=&quot;med-h&quot;&gt;&lt;div&gt;&lt;div class=&quot;nm&quot;&gt;${esc(c.name)}${c.typing?&#x27;&lt;span class=&quot;caret&quot;&gt;&lt;/span&gt;&#x27;:&#x27;&#x27;}${c.strength?`&lt;span class=&quot;pill&quot;&gt;${esc(sName)}&lt;/span&gt;`:&#x27;&#x27;}&lt;/div&gt;&lt;div class=&quot;gen&quot;&gt;${c.gen?`Generic: ${esc(m.generic)} · ${esc(m.brands)}`:&#x27;&#x27;}&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;badge ${bc}&quot;&gt;${bt}&lt;/span&gt;&lt;/div&gt;
-  ${c.dose?`&lt;div class=&quot;dose1&quot;&gt;${dose.join(&#x27; – &#x27;)} · ${esc(m.days)}&lt;/div&gt;`:&#x27;&#x27;}
-  &lt;div class=&quot;slots&quot;&gt;${slots}&lt;/div&gt;&lt;div class=&quot;meta&quot;&gt;${c.meta?`&lt;span&gt;🍽 ${esc(m.inst)}&lt;/span&gt;&lt;span&gt;📦 ${esc(m.days)}&lt;/span&gt;&lt;span&gt;💊 ${esc(m.form)}&lt;/span&gt;`:&#x27;&#x27;}&lt;/div&gt;${extra}&lt;/div&gt;`;
+  const m=c.m,live=st.phase===&#x27;live&#x27;,dose=c.dose,sName=c.edited&amp;&amp;m.alt?m.alt:m.strength;
+  const cls=attn(c)?(flagOpen(c)?&#x27;flag&#x27;:&#x27;dup&#x27;):&#x27;&#x27;;
+  const sum=c.dose?`${dose.join(&#x27;+&#x27;)}${m.inst?&#x27; · &#x27;+esc(m.inst):&#x27;&#x27;}`:&#x27;&#x27;;
+  const compact=st.compact&amp;&amp;!live&amp;&amp;!c.open;
+  const head=`&lt;button class=&quot;mh&quot; data-act=&quot;tog&quot; data-i=&quot;${i}&quot;&gt;&lt;span class=&quot;num&quot;&gt;${i+1}&lt;/span&gt;&lt;div class=&quot;grow&quot;&gt;&lt;div class=&quot;nm&quot;&gt;${esc(c.name)}${c.typing?&#x27;&lt;span class=&quot;caret&quot;&gt;&lt;/span&gt;&#x27;:&#x27;&#x27;}${c.strength?`&lt;span class=&quot;pill&quot;&gt;${esc(sName)}&lt;/span&gt;`:&#x27;&#x27;}&lt;/div&gt;${compact?`&lt;div class=&quot;csum&quot;&gt;${sum}&lt;/div&gt;${attn(c)?`&lt;div class=&quot;cnote&quot;&gt;Needs review${flagOpen(c)?&#x27;: strength unclear&#x27;:&#x27;&#x27;}&lt;/div&gt;`:&#x27;&#x27;}`:`&lt;div class=&quot;gen&quot;&gt;${c.gen?`Generic: ${esc(m.generic)} · ${esc(m.brands)}`:&#x27;&#x27;}&lt;/div&gt;`}&lt;/div&gt;${statusCorner(c)}${st.compact&amp;&amp;!live?`&lt;span class=&quot;chv ${c.open?&#x27;up&#x27;:&#x27;&#x27;}&quot;&gt;▾&lt;/span&gt;`:&#x27;&#x27;}&lt;/button&gt;`;
+  if(compact)return `&lt;div class=&quot;med ${cls}&quot; id=&quot;m${i}&quot;&gt;${head}&lt;/div&gt;`;
+  const slots=!dose?&#x27;&#x27;:[&#x27;Morning&#x27;,&#x27;Noon&#x27;,&#x27;Night&#x27;].map((l,k)=&gt;`&lt;div class=&quot;slot ${dose&amp;&amp;dose[k]?&#x27;act&#x27;:&#x27;&#x27;}&quot;&gt;&lt;small&gt;${l}&lt;/small&gt;&lt;span class=&quot;d&quot;&gt;&lt;span class=&quot;roll&quot; style=&quot;${live?`animation-delay:${k*90}ms`:&#x27;animation:none&#x27;}&quot;&gt;${dose[k]}&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;`).join(&#x27;&#x27;);
+  let body=&#x27;&#x27;;
+  if(c.dose)body+=`&lt;div class=&quot;slots&quot;&gt;${slots}&lt;/div&gt;&lt;div class=&quot;meta&quot;&gt;&lt;span&gt;🍽 ${esc(m.inst)}&lt;/span&gt;&lt;span&gt;📦 ${esc(m.days)}&lt;/span&gt;&lt;span&gt;💊 ${esc(m.form)}&lt;/span&gt;&lt;/div&gt;`;
+  else if(live&amp;&amp;c.strength)body+=`&lt;div class=&quot;pend&quot;&gt;&lt;i&gt;&lt;/i&gt;Reading dose and schedule…&lt;/div&gt;`;
+  if(live&amp;&amp;c.dose&amp;&amp;!c.gen)body+=`&lt;div class=&quot;pend&quot;&gt;&lt;i&gt;&lt;/i&gt;Finding generic name…&lt;/div&gt;`;
+  if(flagOpen(c))body+=`&lt;div class=&quot;ub a&quot;&gt;&lt;div class=&quot;r&quot;&gt;${WARN.replace(&#x27;14&#x27;,&#x27;18&#x27;).replace(&#x27;14&#x27;,&#x27;18&#x27;)}&lt;span&gt;Strength unclear: the handwriting could be ${esc(m.strength)} or ${esc(m.alt)}.&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;acs&quot;&gt;&lt;button class=&quot;ac&quot; data-act=&quot;flag&quot; data-i=&quot;${i}&quot;&gt;${CHK}It is correct&lt;/button&gt;&lt;button class=&quot;ac&quot; data-act=&quot;alt&quot; data-i=&quot;${i}&quot;&gt;${EDIT}Change&lt;/button&gt;&lt;button class=&quot;ac&quot; data-act=&quot;src&quot; data-i=&quot;${i}&quot;&gt;${SRCH}See source&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;`;
+  if(dupOpen(c))body+=`&lt;div class=&quot;ub d&quot;&gt;&lt;div class=&quot;r&quot;&gt;${INFO}&lt;span&gt;Same ingredient as ${esc(m.dupWith)} (${esc(m.generic)}). Check the combined daily amount.&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;acs&quot;&gt;&lt;button class=&quot;ac&quot; data-act=&quot;dup&quot; data-i=&quot;${i}&quot;&gt;${CHK}I reviewed this&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;`;
+  if(st.phase===&#x27;review&#x27;){const can=!c.checked&amp;&amp;!attn(c);body+=`&lt;div class=&quot;rv&quot;&gt;&lt;button style=&quot;color:var(--muted)&quot; data-act=&quot;src&quot; data-i=&quot;${i}&quot;&gt;${SRCH}Show on prescription&lt;/button&gt;&lt;span style=&quot;flex:1&quot;&gt;&lt;/span&gt;${can?`&lt;button style=&quot;color:var(--primary)&quot; data-act=&quot;chk&quot; data-i=&quot;${i}&quot;&gt;${CHK}Mark checked&lt;/button&gt;`:&#x27;&#x27;}&lt;/div&gt;`}
+  return `&lt;div class=&quot;med ${cls}&quot; id=&quot;m${i}&quot;&gt;${head}${body}&lt;/div&gt;`;
 }
 function paint(){
   if(!st)return;const l=$(&#x27;#list&#x27;);
   st.cards.forEach((c,i)=&gt;{
-    if(c.removed){const e=$(&#x27;#m&#x27;+i);e&amp;&amp;e.remove();return}
-    const old=$(&#x27;#m&#x27;+i),vis=!st.onlyCheck||(c.flag&amp;&amp;!c.flagDone)||(c.dup&amp;&amp;!c.dupDone);
+    const old=$(&#x27;#m&#x27;+i);
+    const vis=c.show&amp;&amp;!c.removed&amp;&amp;(!st.onlyCheck||!c.checked||st.phase===&#x27;live&#x27;);
     if(!vis){old&amp;&amp;old.remove();return}
     const wrap=document.createElement(&#x27;div&#x27;);wrap.innerHTML=cardHtml(c,i);const n=wrap.firstElementChild;
-    if(old){n.style.animation=&#x27;none&#x27;;old.replaceWith(n)}else{l.insertBefore(n,[...l.children].find(x=&gt;+x.id.slice(1)&gt;i)||null)}
+    if(old){n.style.animation=&#x27;none&#x27;;old.replaceWith(n)}else{l.insertBefore(n,[...l.children].find(x=&gt;x.id&amp;&amp;+x.id.slice(1)&gt;i)||null)}
   });
-  l.classList.toggle(&#x27;compact&#x27;,st.compact);
+  const rp=$(&#x27;#rph&#x27;),any=st.cards.some(c=&gt;c.show);
+  if(!any&amp;&amp;st.phase===&#x27;live&#x27;&amp;&amp;st.stage&lt;=1){if(!rp){l.insertAdjacentHTML(&#x27;afterbegin&#x27;,`&lt;div class=&quot;med&quot; id=&quot;rph&quot;&gt;&lt;div class=&quot;mh&quot; style=&quot;align-items:center&quot;&gt;${aic(&#x27;visionocragent&#x27;,st.stage===1?&#x27;run&#x27;:&#x27;wait&#x27;,32)}&lt;b style=&quot;font-size:14px;color:var(--muted);font-weight:600&quot;&gt;Reading the handwriting…&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;`)}}else if(rp)rp.remove();
 }
 function render(){
   if(!st)return;
-  const live=st.phase===&#x27;live&#x27;,o=open();
-  $(&#x27;#a-bar&#x27;).textContent=st.signed?&#x27;Signed off&#x27;:&#x27;Analysis&#x27;;
-  $(&#x27;#a-title&#x27;).textContent=st.signed?&#x27;Signed off&#x27;:live?&#x27;Reading prescription…&#x27;:o?`Check ${o} ${o===1?&#x27;item&#x27;:&#x27;items&#x27;}`:&#x27;Ready to sign off&#x27;;
+  const live=st.phase===&#x27;live&#x27;,pend=pending(),tot=live_().length,gc=st.gc||st.cards.reduce((a,c)=&gt;a+c.m.brands.split(&#x27;, &#x27;).length,0);
+  $(&#x27;#a-bar&#x27;).textContent=&#x27;Analysis&#x27;;
+  const title=live?&#x27;Analyzing prescription&#x27;:st.signed?&#x27;Signed off&#x27;:pend===1?&#x27;Check 1 medicine&#x27;:pend&gt;1?`Check ${pend} medicines`:&#x27;Ready to sign off&#x27;;
+  const done=Math.max(0,Math.min(4,st.stage===4?4:st.stage===3?2:st.stage===2?1:0));
+  $(&#x27;#a-title&#x27;).textContent=title;
+  $(&#x27;#a-sub&#x27;).textContent=live?`${done} of 4 checks`:(pend&gt;0?`${tot} medicines · ${gc} generic options · ${pend} to review`:`${tot} medicines · ${gc} generic options · no problems`);
+  $(&#x27;#a-right&#x27;).innerHTML=live?`&lt;span class=&quot;pct&quot;&gt;${st.pct}%&lt;/span&gt;`:(pend&gt;0?`&lt;span class=&quot;rp w&quot;&gt;${WARN.replace(/14/g,&#x27;12&#x27;)}${pend}&lt;/span&gt;`:`&lt;span class=&quot;rp&quot;&gt;${CHK.replace(/14/g,&#x27;12&#x27;)}Clear&lt;/span&gt;`);
+  $(&#x27;#a-chv&#x27;).classList.toggle(&#x27;up&#x27;,st.expanded);
   $(&#x27;#thumb&#x27;).classList.toggle(&#x27;scan&#x27;,live);
-  say(st.sup);
-  const S=[[&#x27;Read&#x27;,1],[&#x27;Match&#x27;,2]],step=(n,l)=&gt;`&lt;span class=&quot;step ${st.stage&gt;n?&#x27;done&#x27;:st.stage===n?&#x27;run&#x27;:&#x27;&#x27;}&quot;&gt;${l}&lt;/span&gt;`;
-  $(&#x27;#strip&#x27;).innerHTML=step(1,&#x27;Read&#x27;)+&#x27;›&#x27;+step(2,&#x27;Match&#x27;)+&#x27;›&#x27;+`&lt;span class=&quot;par&quot;&gt;${step(3,&#x27;Generics&#x27;)}&lt;span class=&quot;step ${st.stage&gt;3?&#x27;done&#x27;:st.stage===3?&#x27;run&#x27;:&#x27;&#x27;}&quot;&gt;Safety&lt;/span&gt;&lt;/span&gt;`;
+  $(&#x27;#pbar&#x27;).classList.toggle(&#x27;on&#x27;,live);$(&#x27;#pfill&#x27;).style.width=st.pct+&#x27;%&#x27;;
+  const sp=$(&#x27;#a-sup&#x27;),hasRun=st.turn&gt;0;sp.classList.toggle(&#x27;on&#x27;,hasRun);
+  const reason=live?st.reason:(!st.signed&amp;&amp;pend&gt;0?&#x27;A pharmacist needs to confirm before you continue.&#x27;:&#x27;All checks finished. Review and sign off.&#x27;);
+  if(hasRun)sp.innerHTML=`&lt;span class=&quot;sc&quot;&gt;${ic(&#x27;supervisoragent&#x27;)}&lt;/span&gt;&lt;div class=&quot;grow&quot;&gt;&lt;b&gt;Supervisor&lt;/b&gt;&lt;span class=&quot;tn&quot;&gt;Turn ${st.turn}&lt;/span&gt;&lt;p&gt;${esc(reason)}&lt;/p&gt;${live?feedHtml():&#x27;&#x27;}&lt;/div&gt;`;
+  const par=st.stage===3,mOk=st.stage&gt;2;
+  const node=(k,state,label,top)=&gt;`&lt;div class=&quot;sn ${top?&#x27;top&#x27;:&#x27;&#x27;}&quot;&gt;${aic(WK[k][0],state,34,true)}&lt;small class=&quot;${state}&quot;&gt;${label}&lt;/small&gt;&lt;/div&gt;`;
+  $(&#x27;#strip&#x27;).style.display=hasRun?&#x27;flex&#x27;:&#x27;none&#x27;;
+  $(&#x27;#strip&#x27;).innerHTML=node(0,wstate(1),&#x27;Read&#x27;,1)+`&lt;div class=&quot;cn ${st.stage&gt;1?&#x27;ok&#x27;:&#x27;&#x27;}&quot;&gt;&lt;/div&gt;`+node(1,wstate(2),&#x27;Match&#x27;,1)+`&lt;div class=&quot;cn ${st.stage&gt;2?&#x27;ok&#x27;:&#x27;&#x27;}&quot;&gt;&lt;/div&gt;`+`&lt;div class=&quot;bcol&quot;&gt;&lt;div class=&quot;brk ${par?&#x27;pr&#x27;:mOk?&#x27;ok&#x27;:&#x27;&#x27;}&quot;&gt;${node(2,wstate(3),&#x27;Generics&#x27;)}&lt;i class=&quot;lk&quot;&gt;&lt;/i&gt;${node(3,wstate(3),&#x27;Safety&#x27;)}&lt;/div&gt;${par?&#x27;&lt;span class=&quot;rt&quot;&gt;Running together&lt;/span&gt;&#x27;:&#x27;&#x27;}&lt;/div&gt;`;
+  const xp=$(&#x27;#xp&#x27;);xp.classList.toggle(&#x27;on&#x27;,st.expanded&amp;&amp;hasRun);
+  if(st.expanded&amp;&amp;hasRun){const res=[`${tot} medicines found`,&#x27;Names and doses cleaned up&#x27;,`${gc} generic options found`,pend&gt;0&amp;&amp;st.stage===4?`Needs review: ${st.cards.filter(c=&gt;c.m.flag||c.m.dupWith).map(c=&gt;c.m.name).join(&#x27;, &#x27;)}`:&#x27;No problems found&#x27;];
+    xp.innerHTML=WK.map((w,k)=&gt;{const sx=wstate(k===3?3:k+1);return `&lt;div class=&quot;xr&quot;&gt;${aic(w[0],sx,28,true)}&lt;div&gt;&lt;b&gt;${w[1]===&#x27;Read&#x27;?&#x27;Read the prescription&#x27;:w[1]===&#x27;Match&#x27;?&#x27;Match medicines&#x27;:w[1]===&#x27;Generics&#x27;?&#x27;Find generics&#x27;:&#x27;Safety check&#x27;}&lt;/b&gt;&lt;small&gt;${w[2]}&lt;/small&gt;${sx===&#x27;done&#x27;?`&lt;small class=&quot;rs&quot;&gt;${esc(res[k])}&lt;/small&gt;`:sx===&#x27;run&#x27;?&#x27;&lt;small&gt;In progress…&lt;/small&gt;&#x27;:&#x27;&#x27;}&lt;/div&gt;&lt;/div&gt;`}).join(&#x27;&#x27;)}
   const n=clearUnchecked().length;
   $(&#x27;#tools&#x27;).innerHTML=live?&#x27;&#x27;:
-    `${n&gt;=2&amp;&amp;!st.signed?`&lt;button class=&quot;chip go&quot; data-act=&quot;all&quot;&gt;Check all clear (${n})&lt;/button&gt;`:&#x27;&#x27;}
-     &lt;button class=&quot;chip ${st.onlyCheck?&#x27;on&#x27;:&#x27;&#x27;}&quot; data-act=&quot;only&quot;&gt;To check ${o}&lt;/button&gt;
-     &lt;button class=&quot;chip ${st.compact?&#x27;&#x27;:&#x27;on&#x27;}&quot; data-act=&quot;det&quot;&gt;Detailed&lt;/button&gt;&lt;button class=&quot;chip ${st.compact?&#x27;on&#x27;:&#x27;&#x27;}&quot; data-act=&quot;cmp&quot;&gt;Compact&lt;/button&gt;`;
-  const total=st.cards.filter(c=&gt;!c.removed).length;
-  $(&#x27;#sheet&#x27;).innerHTML=live?`&lt;button class=&quot;btn s&quot; id=&quot;stop&quot;&gt;Stop analysis&lt;/button&gt;`:
-    st.signed?`&lt;div class=&quot;line&quot; style=&quot;color:var(--green);font-weight:700&quot;&gt;✦ Signed off and verified&lt;/div&gt;&lt;div style=&quot;display:flex;gap:8px&quot;&gt;&lt;button class=&quot;btn s&quot; id=&quot;copy&quot;&gt;Copy list&lt;/button&gt;&lt;button class=&quot;btn p&quot; data-go=&quot;home&quot;&gt;Done&lt;/button&gt;&lt;/div&gt;`:
-    `&lt;div class=&quot;line&quot;&gt;${o?`${o} to check before sign-off`:`${st.cards.filter(c=&gt;!c.removed&amp;&amp;c.checked).length} of ${total} checked`}&lt;/div&gt;&lt;button class=&quot;btn p&quot; id=&quot;sign&quot; ${o||st.cards.some(c=&gt;!c.removed&amp;&amp;!c.checked)?&#x27;disabled&#x27;:&#x27;&#x27;}&gt;Sign off ${total} medicines&lt;/button&gt;`;
-  const stop=$(&#x27;#stop&#x27;);if(stop)stop.onclick=()=&gt;dialog(&#x27;Stop analysis?&#x27;,&#x27;Partial results will be discarded.&#x27;,&#x27;Stop&#x27;,()=&gt;go(&#x27;home&#x27;));
-  const sg=$(&#x27;#sign&#x27;);if(sg)sg.onclick=()=&gt;dialog(&#x27;Sign off this list?&#x27;,`You confirm all ${total} medicines were checked against the prescription.`,&#x27;Sign off&#x27;,signOff);
-  const cp=$(&#x27;#copy&#x27;);if(cp)cp.onclick=()=&gt;{navigator.clipboard&amp;&amp;navigator.clipboard.writeText(st.cards.filter(c=&gt;!c.removed).map(c=&gt;`${c.m.name} ${c.m.strength}`).join(&#x27;\n&#x27;));cp.textContent=&#x27;Copied&#x27;};
-  const list=$(&#x27;#list&#x27;);if(!list.children.length||live&amp;&amp;false)list.innerHTML=&#x27;&#x27;;
-  if(st.stage===0)list.innerHTML=&#x27;&#x27;;
+    ((tot&gt;1?`&lt;div class=&quot;frow&quot;&gt;${pend&gt;0?`&lt;button class=&quot;fp ${st.onlyCheck?&#x27;&#x27;:&#x27;on&#x27;}&quot; data-act=&quot;allf&quot;&gt;All ${tot}&lt;/button&gt;&lt;button class=&quot;fp amb ${st.onlyCheck?&#x27;on&#x27;:&#x27;&#x27;}&quot; data-act=&quot;only&quot;&gt;${WARN.replace(/14/g,&#x27;14&#x27;)}To check ${pend}&lt;/button&gt;`:&#x27;&#x27;}&lt;span style=&quot;flex:1&quot;&gt;&lt;/span&gt;&lt;button class=&quot;fp ${st.compact?&#x27;on&#x27;:&#x27;&#x27;}&quot; data-act=&quot;cmp&quot;&gt;${st.compact?&#x27;Detailed&#x27;:&#x27;Compact&#x27;}&lt;/button&gt;&lt;/div&gt;`:&#x27;&#x27;)+
+    (n&gt;=2&amp;&amp;!st.signed?`&lt;button class=&quot;btn s ckall&quot; data-act=&quot;all&quot;&gt;${CHK}Check all clear (${n})&lt;/button&gt;`:&#x27;&#x27;));
+  if(pend===0)st.signErr=false;
+  $(&#x27;#sheet&#x27;).innerHTML=live?`&lt;button class=&quot;stopb&quot; id=&quot;stop&quot;&gt;Stop analysis&lt;/button&gt;`:
+    st.signed?`&lt;div class=&quot;vrf&quot;&gt;${CHK.replace(/14/g,&#x27;20&#x27;)}Pharmacist verified&lt;/div&gt;&lt;div class=&quot;two&quot;&gt;&lt;button class=&quot;btn s&quot; id=&quot;copy&quot;&gt;Copy summary&lt;/button&gt;&lt;button class=&quot;btn p&quot; id=&quot;done&quot;&gt;${CHK}Done&lt;/button&gt;&lt;/div&gt;`:
+    `&lt;p class=&quot;line&quot;&gt;${pend&gt;0?`${pend} to check before sign off`:`All ${tot} checked`}&lt;/p&gt;${pend&gt;0?&#x27;&lt;p class=&quot;sub&quot;&gt;A pharmacist needs to confirm before you continue.&lt;/p&gt;&#x27;:&#x27;&#x27;}${st.signErr&amp;&amp;pend&gt;0?`&lt;p class=&quot;err&quot;&gt;${pend} still need your check.&lt;/p&gt;`:&#x27;&#x27;}&lt;button class=&quot;btn p&quot; id=&quot;sign&quot;&gt;${CHK}Sign off and finish&lt;/button&gt;`;
+  const stop=$(&#x27;#stop&#x27;);if(stop)stop.onclick=askStop;
+  const sg=$(&#x27;#sign&#x27;);if(sg)sg.onclick=()=&gt;{if(pending()&gt;0){st.signErr=true;render()}else dialog(&#x27;Sign off this list?&#x27;,`You confirm all ${tot} medicines were checked against the prescription.`,&#x27;Sign off&#x27;,signOff)};
+  const dn=$(&#x27;#done&#x27;);if(dn)dn.onclick=()=&gt;go(&#x27;home&#x27;);
+  const cp=$(&#x27;#copy&#x27;);if(cp)cp.onclick=()=&gt;{navigator.clipboard&amp;&amp;navigator.clipboard.writeText(live_().map(c=&gt;`${c.m.name} ${c.m.strength}`).join(&#x27;\n&#x27;));cp.textContent=&#x27;Copied&#x27;};
+  if(st.stage===0)$(&#x27;#list&#x27;).innerHTML=&#x27;&#x27;;
   paint();
 }
-function signOff(){
-  st.signed=true;st.phase=&#x27;review&#x27;;
-  const live=st.cards.filter(c=&gt;!c.removed);
-  render();
-}
+function askStop(){dialog(&#x27;Stop analysis?&#x27;,&#x27;Partial results will be discarded.&#x27;,&#x27;Stop&#x27;,()=&gt;go(&#x27;home&#x27;),&#x27;Keep waiting&#x27;)}
+document.addEventListener(&#x27;click&#x27;,e=&gt;{if(e.target.closest(&#x27;[data-back]&#x27;)){if(!st||st.phase===&#x27;live&#x27;)askStop();else if(!st.signed)dialog(&#x27;Leave without signing off?&#x27;,&#x27;Some items are not verified yet. If you leave now this scan will not be marked as verified.&#x27;,&#x27;Leave&#x27;,()=&gt;go(&#x27;home&#x27;),&#x27;Stay&#x27;);else go(&#x27;home&#x27;)}
+  if(e.target.closest(&#x27;[data-hist]&#x27;))toast(&#x27;History is not part of this demo&#x27;)});
+function signOff(){st.signed=true;st.phase=&#x27;review&#x27;;render()}
 let snackT;
-function snack(t,fn){$(&#x27;#snack-t&#x27;).textContent=t;$(&#x27;#snack&#x27;).style.display=&#x27;flex&#x27;;$(&#x27;#snack-u&#x27;).onclick=()=&gt;{fn();$(&#x27;#snack&#x27;).style.display=&#x27;none&#x27;;render()};clearTimeout(snackT);snackT=setTimeout(()=&gt;$(&#x27;#snack&#x27;).style.display=&#x27;none&#x27;,6000)}
+function snack(t,fn){$(&#x27;#snack-t&#x27;).textContent=t;$(&#x27;#snack-u&#x27;).style.display=&#x27;&#x27;;$(&#x27;#snack&#x27;).style.display=&#x27;flex&#x27;;$(&#x27;#snack-u&#x27;).onclick=()=&gt;{fn();$(&#x27;#snack&#x27;).style.display=&#x27;none&#x27;;render()};clearTimeout(snackT);snackT=setTimeout(()=&gt;$(&#x27;#snack&#x27;).style.display=&#x27;none&#x27;,6000)}
+function toast(t){$(&#x27;#snack-t&#x27;).textContent=t;$(&#x27;#snack-u&#x27;).style.display=&#x27;none&#x27;;$(&#x27;#snack&#x27;).style.display=&#x27;flex&#x27;;clearTimeout(snackT);snackT=setTimeout(()=&gt;$(&#x27;#snack&#x27;).style.display=&#x27;none&#x27;,2200)}
 $(&#x27;#list&#x27;).addEventListener(&#x27;click&#x27;,e=&gt;{
-  const b=e.target.closest(&#x27;[data-act]&#x27;);if(!b)return;const c=st.cards[+b.dataset.i],a=b.dataset.act;
-  if(a===&#x27;flag&#x27;){c.flagDone=c.checked=true;snack(&#x27;Strength confirmed&#x27;,()=&gt;{c.flagDone=c.checked=false})}
-  if(a===&#x27;alt&#x27;){c.edited=true;c.flagDone=c.checked=true;snack(&#x27;Strength changed&#x27;,()=&gt;{c.edited=c.flagDone=c.checked=false})}
-  if(a===&#x27;dup&#x27;){const o=st.cards.find(x=&gt;x!==c&amp;&amp;x.m.name===c.m.dupWith);c.dupDone=c.checked=true;if(o)o.dupDone=o.checked=true;snack(&#x27;Both medicines kept&#x27;,()=&gt;{c.dupDone=c.checked=false;if(o)o.dupDone=o.checked=false})}
-  if(a===&#x27;rm&#x27;){c.removed=true;const o=st.cards.find(x=&gt;x.m.name===c.m.dupWith);if(o)o.dupDone=o.dup=false;snack(&#x27;Medicine removed&#x27;,()=&gt;{c.removed=false;if(o)o.dup=true})}
-  if(a===&#x27;chk&#x27;){c.checked=true;snack(&#x27;Marked as checked&#x27;,()=&gt;{c.checked=false})}
-  if(a===&#x27;src&#x27;){const t=$(&#x27;#thumb&#x27;);t.style.transform=&#x27;scale(1.15)&#x27;;setTimeout(()=&gt;t.style.transform=&#x27;&#x27;,900);$(&#x27;#a-scroll&#x27;).scrollTo({top:0,behavior:&#x27;smooth&#x27;})}
+  const b=e.target.closest(&#x27;[data-act]&#x27;);if(!b)return;const c=st.cards[+b.dataset.i],a=b.dataset.act,nm=c.m.name;
+  if(a===&#x27;tog&#x27;){if(st.phase===&#x27;review&#x27;||st.compact)c.open=!c.open}
+  if(a===&#x27;flag&#x27;){c.flagDone=c.checked=true;snack(`Confirmed ${nm}`,()=&gt;{c.flagDone=c.checked=false})}
+  if(a===&#x27;alt&#x27;){c.edited=true;c.flagDone=c.checked=true;snack(`Updated ${nm}`,()=&gt;{c.edited=c.flagDone=c.checked=false})}
+  if(a===&#x27;dup&#x27;){const o=st.cards.find(x=&gt;x!==c&amp;&amp;x.m.name===c.m.dupWith);c.dupDone=c.checked=true;snack(`Reviewed ${nm}`,()=&gt;{c.dupDone=c.checked=false})}
+  if(a===&#x27;chk&#x27;){c.checked=true;snack(`${nm} marked checked`,()=&gt;{c.checked=false})}
+  if(a===&#x27;src&#x27;){const t=$(&#x27;#thumb&#x27;);t.style.transform=&#x27;scale(1.2)&#x27;;setTimeout(()=&gt;t.style.transform=&#x27;&#x27;,900);$(&#x27;#a-scroll&#x27;).scrollTo({top:0,behavior:&#x27;smooth&#x27;})}
   render();
 });
 $(&#x27;#tools&#x27;).addEventListener(&#x27;click&#x27;,e=&gt;{
   const b=e.target.closest(&#x27;[data-act]&#x27;);if(!b)return;const a=b.dataset.act;
-  if(a===&#x27;all&#x27;){const t=clearUnchecked();t.forEach(c=&gt;c.checked=true);snack(`${t.length} medicines checked`,()=&gt;t.forEach(c=&gt;c.checked=false))}
-  if(a===&#x27;only&#x27;)st.onlyCheck=!st.onlyCheck;if(a===&#x27;cmp&#x27;)st.compact=true;if(a===&#x27;det&#x27;)st.compact=false;
+  if(a===&#x27;all&#x27;){const t=clearUnchecked();t.forEach(c=&gt;c.checked=true);snack(`${t.length} medicines marked checked`,()=&gt;t.forEach(c=&gt;c.checked=false))}
+  if(a===&#x27;only&#x27;)st.onlyCheck=true;if(a===&#x27;allf&#x27;)st.onlyCheck=false;if(a===&#x27;cmp&#x27;)st.compact=!st.compact;
   render();
 });
+$(&#x27;#ahc&#x27;).addEventListener(&#x27;click&#x27;,e=&gt;{if(e.target.closest(&#x27;[data-act=xp]&#x27;)&amp;&amp;st&amp;&amp;st.turn&gt;0){st.expanded=!st.expanded;render()}});
 
 /* ---------- settings ---------- */
 const S={theme:&#x27;system&#x27;,strategy:0,provider:0,showKey:false,mcp:false,open:-1,menu:&#x27;&#x27;};
